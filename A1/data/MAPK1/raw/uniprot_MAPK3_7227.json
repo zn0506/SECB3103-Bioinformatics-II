@@ -1,0 +1,12 @@
+{
+  "retrieved_utc": "2026-12-09T13:18:19.983625+00:00",
+  "url": "https://rest.uniprot.org/uniprotkb/search",
+  "params": {
+    "query": "(gene_exact:MAPK3) AND (organism_id:7227) AND (reviewed:true)",
+    "format": "json",
+    "size": 100
+  },
+  "response": {
+    "results": []
+  }
+}

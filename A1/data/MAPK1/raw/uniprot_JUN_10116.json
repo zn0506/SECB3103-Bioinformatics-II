@@ -1,0 +1,3648 @@
+{
+  "retrieved_utc": "2026-12-09T13:18:33.877181+00:00",
+  "url": "https://rest.uniprot.org/uniprotkb/search",
+  "params": {
+    "query": "(gene_exact:JUN) AND (organism_id:10116) AND (reviewed:true)",
+    "format": "json",
+    "size": 100
+  },
+  "response": {
+    "results": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P17325",
+        "uniProtkbId": "JUN_RAT",
+        "entryAudit": {
+          "firstPublicDate": "1990-08-01",
+          "lastAnnotationUpdateDate": "2026-11-04",
+          "lastSequenceUpdateDate": "1990-08-01",
+          "entryVersion": 212,
+          "sequenceVersion": 1
+        },
+        "annotationScore": 5.0,
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "proteinExistence": "1: Evidence at protein level",
+        "proteinDescription": {
+          "recommendedName": {
+            "fullName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000305"
+                }
+              ],
+              "value": "Transcription factor Jun"
+            }
+          },
+          "alternativeNames": [
+            {
+              "fullName": {
+                "value": "Activator protein 1"
+              },
+              "shortNames": [
+                {
+                  "value": "AP1"
+                }
+              ]
+            },
+            {
+              "fullName": {
+                "value": "Proto-oncogene c-Jun"
+              }
+            },
+            {
+              "fullName": {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000305"
+                  }
+                ],
+                "value": "Transcription factor AP-1 subunit Jun"
+              }
+            },
+            {
+              "fullName": {
+                "value": "V-jun avian sarcoma virus 17 oncogene homolog"
+              }
+            }
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Jun"
+            },
+            "synonyms": [
+              {
+                "value": "Rjg-9"
+              }
+            ]
+          }
+        ],
+        "comments": [
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P05412"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P05627"
+                  }
+                ],
+                "value": "Transcription factor that recognizes and binds to the AP-1 consensus motif 5'-TGA[GC]TCA-3' (By similarity). Heterodimerizes with proteins of the FOS family to form an AP-1 transcription complex, thereby enhancing its DNA binding activity to the AP-1 consensus sequence 5'-TGA[GC]TCA-3' and enhancing its transcriptional activity (By similarity). Together with FOSB, plays a role in activation-induced cell death of T cells by binding to the AP-1 promoter site of FASLG/CD95L, and inducing its transcription in response to activation of the TCR/CD3 signaling pathway (By similarity). Promotes activity of NR5A1 when phosphorylated by HIPK3 leading to increased steroidogenic gene expression upon cAMP signaling pathway stimulation. Involved in activated KRAS-mediated transcriptional activation of USP28. Binds to the USP28 promoter (By similarity)"
+              }
+            ],
+            "commentType": "FUNCTION"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P05412"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P05627"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "20852630"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "27458189"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "9154808"
+                  }
+                ],
+                "value": "Heterodimer with either BATF3 or ATF7 (PubMed:9154808). Heterodimer with FOS (By similarity). Heterodimer with FOSB (By similarity). Component of an AP-1 transcription factor complex composed of JUN-FOS heterodimers (By similarity). As part of the AP-1 transcription factor complex, forms heterodimers with FOSB, thereby binding to the AP-1 consensus sequence and stimulating transcription (By similarity). Interacts with FOS and FOSB (By similarity). The ATF7/JUN heterodimer is essential for ATF7 transactivation activity. Interacts with MYBBP1A, SP1, SPIB and TCF20. Interacts with COPS5; indirectly leading to its phosphorylation. Interacts with TSC22D3 (via N-terminus); this interaction inhibits the binding of active AP1 to its target DNA. Interacts with HIVEP3. Component of the SMAD3/SMAD4/JUN/FOS/complex which forms at the AP1 promoter site. The SMAD3/SMAD4 heterodimer acts synergistically with the JUN/FOS heterodimer to activate transcription in response to TGF-beta. Interacts (via its basic DNA binding and leucine zipper domains) with SMAD3 (via an N-terminal domain); the interaction is required for TGF-beta-mediated transactivation of the SMAD3/SMAD4/JUN/FOS/complex (By similarity). Binds to HIPK3 (By similarity). Interacts with methylated RNF187 (PubMed:20852630). Interacts (when phosphorylated) with FBXW7 (By similarity). Interacts with PRR7 (PubMed:27458189). Found in a complex with PRR7 and FBXW7 (By similarity). Interacts with PRR7 and FBXW7; the interaction inhibits ubiquitination-mediated JUN degradation promoting its phosphorylation and transcriptional activity (By similarity). Interacts with RBM39 (By similarity). Interacts with PAGE4 (By similarity). Interacts with ARK2N and CSNK2B; the interaction with ARK2N is mediated by CSNK2B (By similarity)"
+              }
+            ],
+            "commentType": "SUBUNIT"
+          },
+          {
+            "commentType": "INTERACTION",
+            "interactions": [
+              {
+                "interactantOne": {
+                  "uniProtKBAccession": "P17325",
+                  "intActId": "EBI-7709365"
+                },
+                "interactantTwo": {
+                  "uniProtKBAccession": "P12841",
+                  "geneName": "Fos",
+                  "intActId": "EBI-8590661"
+                },
+                "numberOfExperiments": 2,
+                "organismDiffer": false
+              },
+              {
+                "interactantOne": {
+                  "uniProtKBAccession": "P17325",
+                  "intActId": "EBI-7709365"
+                },
+                "interactantTwo": {
+                  "uniProtKBAccession": "P49185",
+                  "geneName": "Mapk8",
+                  "intActId": "EBI-7456505"
+                },
+                "numberOfExperiments": 2,
+                "organismDiffer": false
+              }
+            ]
+          },
+          {
+            "commentType": "SUBCELLULAR LOCATION",
+            "subcellularLocations": [
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250",
+                      "source": "UniProtKB",
+                      "id": "P05412"
+                    }
+                  ],
+                  "value": "Nucleus",
+                  "id": "SL-0191"
+                }
+              }
+            ]
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P05412"
+                  }
+                ],
+                "value": "Phosphorylated by CaMK4 and PRKDC; phosphorylation enhances the transcriptional activity. Phosphorylated by HIPK3. Phosphorylated by DYRK2 at Ser-246; this primes the protein for subsequent phosphorylation by GSK3B at Thr-242. Phosphorylated at Thr-242, Ser-246 and Ser-252 by GSK3B; phosphorylation reduces its ability to bind DNA. Phosphorylated by PLK3 following hypoxia or UV irradiation, leading to increase DNA-binding activity (By similarity). Phosphorylated by VRK1 (By similarity)"
+              }
+            ],
+            "commentType": "PTM"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P05412"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "27458189"
+                  }
+                ],
+                "value": "Ubiquitinated (PubMed:27458189). Ubiquitination by the SCF(FBXW7) is leading to its degradation (By similarity). Ubiquitination takes place following phosphorylation, that promotes interaction with FBXW7 (By similarity)"
+              }
+            ],
+            "commentType": "PTM"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P05412"
+                  }
+                ],
+                "value": "Acetylated at Lys-271 by EP300"
+              }
+            ],
+            "commentType": "PTM"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000305"
+                  }
+                ],
+                "value": "Belongs to the bZIP family. Jun subfamily"
+              }
+            ],
+            "commentType": "SIMILARITY"
+          }
+        ],
+        "features": [
+          {
+            "type": "Chain",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 334,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Transcription factor Jun",
+            "featureId": "PRO_0000076432"
+          },
+          {
+            "type": "Domain",
+            "location": {
+              "start": {
+                "value": 255,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 318,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "bZIP",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00978"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 150,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 226,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Interaction with PAGE4",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 184,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 217,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 255,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 282,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Basic motif",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00978"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 283,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 311,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Leucine-zipper",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00978"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 189,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 206,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Low complexity",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Site",
+            "location": {
+              "start": {
+                "value": 275,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 275,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Necessary for synergistic transcriptional activity with SMAD3",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 2,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 2,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine; by PAK2",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 8,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 8,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine; by PAK2",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 56,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 56,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "N6-acetyllysine; alternate",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05627"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 58,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 58,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 63,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 63,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by MAPK8 and PLK3",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 73,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 73,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by MAPK8 and PLK3",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 89,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 89,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine; by PAK2",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 91,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 91,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 93,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 93,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine; by PAK2",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 242,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 242,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine; by GSK3-beta",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 246,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 246,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by DYRK2 and GSK3-beta",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 252,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 252,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by GSK3-beta",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 274,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 274,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "N6-acetyllysine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 289,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 289,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine; by PAK2",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          },
+          {
+            "type": "Cross-link",
+            "location": {
+              "start": {
+                "value": 35,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 35,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Glycyl lysine isopeptide (Lys-Gly) (interchain with G-Cter in SUMO2)",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          },
+          {
+            "type": "Cross-link",
+            "location": {
+              "start": {
+                "value": 50,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 50,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Glycyl lysine isopeptide (Lys-Gly) (interchain with G-Cter in SUMO2)",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          },
+          {
+            "type": "Cross-link",
+            "location": {
+              "start": {
+                "value": 56,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 56,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Glycyl lysine isopeptide (Lys-Gly) (interchain with G-Cter in SUMO2); alternate",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          },
+          {
+            "type": "Cross-link",
+            "location": {
+              "start": {
+                "value": 70,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 70,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Glycyl lysine isopeptide (Lys-Gly) (interchain with G-Cter in SUMO2)",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          },
+          {
+            "type": "Cross-link",
+            "location": {
+              "start": {
+                "value": 229,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 229,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Glycyl lysine isopeptide (Lys-Gly) (interchain with G-Cter in SUMO2)",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P05412"
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          {
+            "id": "KW-0007",
+            "category": "PTM",
+            "name": "Acetylation"
+          },
+          {
+            "id": "KW-0010",
+            "category": "Molecular function",
+            "name": "Activator"
+          },
+          {
+            "id": "KW-0238",
+            "category": "Molecular function",
+            "name": "DNA-binding"
+          },
+          {
+            "id": "KW-1017",
+            "category": "PTM",
+            "name": "Isopeptide bond"
+          },
+          {
+            "id": "KW-0539",
+            "category": "Cellular component",
+            "name": "Nucleus"
+          },
+          {
+            "id": "KW-0597",
+            "category": "PTM",
+            "name": "Phosphoprotein"
+          },
+          {
+            "id": "KW-0656",
+            "category": "Disease",
+            "name": "Proto-oncogene"
+          },
+          {
+            "id": "KW-1185",
+            "category": "Technical term",
+            "name": "Reference proteome"
+          },
+          {
+            "id": "KW-0804",
+            "category": "Biological process",
+            "name": "Transcription"
+          },
+          {
+            "id": "KW-0805",
+            "category": "Biological process",
+            "name": "Transcription regulation"
+          },
+          {
+            "id": "KW-0832",
+            "category": "PTM",
+            "name": "Ubl conjugation"
+          }
+        ],
+        "references": [
+          {
+            "referenceNumber": 1,
+            "citation": {
+              "id": "2507134",
+              "citationType": "journal article",
+              "authors": [
+                "Sakai M.",
+                "Okuda A.",
+                "Hatayama I.",
+                "Sato K.",
+                "Nishi S.",
+                "Muramatsu M."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "2507134"
+                }
+              ],
+              "title": "Structure and expression of the rat c-jun messenger RNA: tissue distribution and increase during chemical hepatocarcinogenesis.",
+              "publicationDate": "1989",
+              "journal": "Cancer Res.",
+              "firstPage": "5633",
+              "lastPage": "5637",
+              "volume": "49"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [MRNA]"
+            ],
+            "referenceComments": [
+              {
+                "value": "Liver",
+                "type": "TISSUE"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 2,
+            "citation": {
+              "id": "2113275",
+              "citationType": "journal article",
+              "authors": [
+                "Kitabayashi I.",
+                "Saka F.",
+                "Gachelin G.",
+                "Yokoyama K."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "2113275"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1093/nar/18.11.3400"
+                }
+              ],
+              "title": "Nucleotide sequence of rat c-jun protooncogene.",
+              "publicationDate": "1990",
+              "journal": "Nucleic Acids Res.",
+              "firstPage": "3400",
+              "lastPage": "3400",
+              "volume": "18"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [GENOMIC DNA]"
+            ],
+            "referenceComments": [
+              {
+                "value": "Fischer",
+                "type": "STRAIN"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 3,
+            "citation": {
+              "id": "1310930",
+              "citationType": "journal article",
+              "authors": [
+                "Kitabayashi I.",
+                "Kawakami Z.",
+                "Chiu R.",
+                "Ozawa K.",
+                "Matsuoka T.",
+                "Toyoshima S.",
+                "Umesono K.",
+                "Evans R.M.",
+                "Gachelin G.",
+                "Yokoyama K."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "1310930"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1002/j.1460-2075.1992.tb05039.x"
+                }
+              ],
+              "title": "Transcriptional regulation of the c-jun gene by retinoic acid and E1A during differentiation of F9 cells.",
+              "publicationDate": "1992",
+              "journal": "EMBO J.",
+              "firstPage": "167",
+              "lastPage": "175",
+              "volume": "11"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [MRNA]"
+            ],
+            "referenceComments": [
+              {
+                "value": "Fischer",
+                "type": "STRAIN"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 4,
+            "citation": {
+              "id": "15489334",
+              "citationType": "journal article",
+              "authoringGroup": [
+                "The MGC Project Team"
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "15489334"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1101/gr.2596504"
+                }
+              ],
+              "title": "The status, quality, and expansion of the NIH full-length cDNA project: the Mammalian Gene Collection (MGC).",
+              "publicationDate": "2004",
+              "journal": "Genome Res.",
+              "firstPage": "2121",
+              "lastPage": "2127",
+              "volume": "14"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA]"
+            ],
+            "referenceComments": [
+              {
+                "value": "Lung",
+                "type": "TISSUE"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 5,
+            "citation": {
+              "id": "9154808",
+              "citationType": "journal article",
+              "authors": [
+                "Aronheim A.",
+                "Zandi E.",
+                "Hennemann H.",
+                "Elledge S.J.",
+                "Karin M."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "9154808"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1128/mcb.17.6.3094"
+                }
+              ],
+              "title": "Isolation of an AP-1 repressor by a novel method for detecting protein-protein interactions.",
+              "publicationDate": "1997",
+              "journal": "Mol. Cell. Biol.",
+              "firstPage": "3094",
+              "lastPage": "3102",
+              "volume": "17"
+            },
+            "referencePositions": [
+              "INTERACTION WITH BATF3"
+            ]
+          },
+          {
+            "referenceNumber": 6,
+            "citation": {
+              "id": "20852630",
+              "citationType": "journal article",
+              "authors": [
+                "Davies C.C.",
+                "Chakraborty A.",
+                "Cipriani F.",
+                "Haigh K.",
+                "Haigh J.J.",
+                "Behrens A."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "20852630"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1038/ncb2098"
+                }
+              ],
+              "title": "Identification of a co-activator that links growth factor signalling to c-Jun/AP-1 activation.",
+              "publicationDate": "2010",
+              "journal": "Nat. Cell Biol.",
+              "firstPage": "963",
+              "lastPage": "972",
+              "volume": "12"
+            },
+            "referencePositions": [
+              "INTERACTION WITH RNF187"
+            ]
+          },
+          {
+            "referenceNumber": 7,
+            "citation": {
+              "id": "22673903",
+              "citationType": "journal article",
+              "authors": [
+                "Lundby A.",
+                "Secher A.",
+                "Lage K.",
+                "Nordsborg N.B.",
+                "Dmytriyev A.",
+                "Lundby C.",
+                "Olsen J.V."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "22673903"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1038/ncomms1871"
+                }
+              ],
+              "title": "Quantitative maps of protein phosphorylation sites across 14 different rat organs and tissues.",
+              "publicationDate": "2012",
+              "journal": "Nat. Commun.",
+              "firstPage": "876",
+              "lastPage": "876",
+              "volume": "3"
+            },
+            "referencePositions": [
+              "IDENTIFICATION BY MASS SPECTROMETRY [LARGE SCALE ANALYSIS]"
+            ]
+          },
+          {
+            "referenceNumber": 8,
+            "citation": {
+              "id": "27458189",
+              "citationType": "journal article",
+              "authors": [
+                "Kravchick D.O.",
+                "Karpova A.",
+                "Hrdinka M.",
+                "Lopez-Rojas J.",
+                "Iacobas S.",
+                "Carbonell A.U.",
+                "Iacobas D.A.",
+                "Kreutz M.R.",
+                "Jordan B.A."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "27458189"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.15252/embj.201593070"
+                }
+              ],
+              "title": "Synaptonuclear messenger PRR7 inhibits c-Jun ubiquitination and regulates NMDA-mediated excitotoxicity.",
+              "publicationDate": "2016",
+              "journal": "EMBO J.",
+              "firstPage": "1923",
+              "lastPage": "1934",
+              "volume": "35"
+            },
+            "referencePositions": [
+              "INTERACTION WITH PRR7",
+              "UBIQUITINATION"
+            ]
+          }
+        ],
+        "uniProtKBCrossReferences": [
+          {
+            "database": "EMBL",
+            "id": "X17163",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "CAA35041.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "X17215",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "CAA35084.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "Genomic_DNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "BC078738",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "AAH78738.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "PIR",
+            "id": "S12742",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "S12742"
+              }
+            ]
+          },
+          {
+            "database": "RefSeq",
+            "id": "NP_068607.1",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "NM_021835.3"
+              }
+            ]
+          },
+          {
+            "database": "AlphaFoldDB",
+            "id": "P17325",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "SMR",
+            "id": "P17325",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "BioGRID",
+            "id": "246671",
+            "properties": [
+              {
+                "key": "Interactions",
+                "value": "8"
+              }
+            ]
+          },
+          {
+            "database": "CORUM",
+            "id": "P17325",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "DIP",
+            "id": "DIP-653N",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "FunCoup",
+            "id": "P17325",
+            "properties": [
+              {
+                "key": "Number of interactors",
+                "value": "2361"
+              }
+            ]
+          },
+          {
+            "database": "IntAct",
+            "id": "P17325",
+            "properties": [
+              {
+                "key": "Interactions",
+                "value": "3"
+              }
+            ]
+          },
+          {
+            "database": "STRING",
+            "id": "10116.ENSRNOP00000011732",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "BindingDB",
+            "id": "P17325",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "ChEMBL",
+            "id": "CHEMBL3341579",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "GlyGen",
+            "id": "P17325",
+            "properties": [
+              {
+                "key": "glycosylation",
+                "value": "1 site, 1 O-linked glycan (1 site)"
+              }
+            ]
+          },
+          {
+            "database": "iPTMnet",
+            "id": "P17325",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PhosphoSitePlus",
+            "id": "P17325",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PaxDb",
+            "id": "10116-ENSRNOP00000011732",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Ensembl",
+            "id": "ENSRNOT00000011731.5",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSRNOP00000011732.1"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSRNOG00000026293.4"
+              }
+            ]
+          },
+          {
+            "database": "Ensembl",
+            "id": "ENSRNOT00000142314.1",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSRNOP00000105928.1"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSRNOG00000026293.4"
+              }
+            ]
+          },
+          {
+            "database": "Ensembl",
+            "id": "ENSRNOT00055012148",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSRNOP00055009646"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSRNOG00055007293"
+              }
+            ]
+          },
+          {
+            "database": "Ensembl",
+            "id": "ENSRNOT00060024157",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSRNOP00060019273"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSRNOG00060014128"
+              }
+            ]
+          },
+          {
+            "database": "Ensembl",
+            "id": "ENSRNOT00065030925",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSRNOP00065024633"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSRNOG00065018436"
+              }
+            ]
+          },
+          {
+            "database": "GeneID",
+            "id": "24516",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "KEGG",
+            "id": "rno:24516",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "UCSC",
+            "id": "RGD:2943",
+            "properties": [
+              {
+                "key": "OrganismName",
+                "value": "rat"
+              }
+            ]
+          },
+          {
+            "database": "AGR",
+            "id": "RGD:2943",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "CTD",
+            "id": "3725",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "RGD",
+            "id": "2943",
+            "properties": [
+              {
+                "key": "GeneName",
+                "value": "Jun"
+              }
+            ]
+          },
+          {
+            "database": "eggNOG",
+            "id": "KOG0837",
+            "properties": [
+              {
+                "key": "ToxonomicScope",
+                "value": "Eukaryota"
+              }
+            ]
+          },
+          {
+            "database": "GeneTree",
+            "id": "ENSGT00940000162061",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "HOGENOM",
+            "id": "CLU_057007_0_0_1",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "InParanoid",
+            "id": "P17325",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OMA",
+            "id": "AFSQHDT",
+            "properties": [
+              {
+                "key": "Fingerprint",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OrthoDB",
+            "id": "2187714at2759",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PhylomeDB",
+            "id": "P17325",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-RNO-2559580",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Oxidative Stress Induced Senescence"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-RNO-2871796",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "FCERI mediated MAPK activation"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-RNO-450341",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Activation of the AP-1 family of transcription factors"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-RNO-9018519",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Estrogen-dependent gene expression"
+              }
+            ]
+          },
+          {
+            "database": "PRO",
+            "id": "PR:P17325",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Proteomes",
+            "id": "UP000002494",
+            "properties": [
+              {
+                "key": "Component",
+                "value": "Chromosome 5"
+              }
+            ]
+          },
+          {
+            "database": "Bgee",
+            "id": "ENSRNOG00000026293",
+            "properties": [
+              {
+                "key": "ExpressionPatterns",
+                "value": "Expressed in lung and 20 other cell types or tissues"
+              }
+            ]
+          },
+          {
+            "database": "ExpressionAtlas",
+            "id": "P17325",
+            "properties": [
+              {
+                "key": "ExpressionPatterns",
+                "value": "baseline and differential"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000785",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:chromatin"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "9300399"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000791",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:euchromatin"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005654",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:nucleoplasm"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005634",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:nucleus"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "8583508"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0032991",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:protein-containing complex"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "19255142"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0090575",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:RNA polymerase II transcription regulator complex"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0035976",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:transcription factor AP-1 complex"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005667",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:transcription regulator complex"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0017053",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:transcription repressor complex"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0035497",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:cAMP response element binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0003682",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:chromatin binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0003677",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:DNA binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0001228",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:DNA-binding transcription activator activity, RNA polymerase II-specific"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "17428807"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0003700",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:DNA-binding transcription factor activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "10830307"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000981",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:DNA-binding transcription factor activity, RNA polymerase II-specific"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0001227",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:DNA-binding transcription repressor activity, RNA polymerase II-specific"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0003690",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:double-stranded DNA binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "10830307"
+              },
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "10837920"
+              },
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "14512277"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0019899",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:enzyme binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0140296",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:general transcription initiation factor binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005096",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:GTPase activator activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0071837",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:HMG box domain binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IPI:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000353",
+                "source": "PubMed",
+                "id": "16582099"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0042802",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:identical protein binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IPI:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000353",
+                "source": "PubMed",
+                "id": "9369238"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0042803",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:protein homodimerization activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "TAS:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000304",
+                "source": "PubMed",
+                "id": "14512277"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0044877",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:protein-containing complex binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IPI:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000353",
+                "source": "PubMed",
+                "id": "17428807"
+              },
+              {
+                "evidenceCode": "ECO:0000353",
+                "source": "PubMed",
+                "id": "9369238"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0070412",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:R-SMAD binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000978",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:RNA polymerase II cis-regulatory region sequence-specific DNA binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0061629",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:RNA polymerase II-specific DNA-binding transcription factor binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0043565",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:sequence-specific DNA binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "10830307"
+              },
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "10837920"
+              },
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "12753154"
+              },
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "17428807"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:1990837",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:sequence-specific double-stranded DNA binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000976",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:transcription cis-regulatory region binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "PubMed",
+                "id": "22083952"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0031625",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:ubiquitin protein ligase binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0044389",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:ubiquitin-like protein ligase binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0001525",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:angiogenesis"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "15126605"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0031103",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:axon regeneration"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0072740",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:cellular response to anisomycin"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0071277",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:cellular response to calcium ion"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0071456",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:cellular response to hypoxia"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000270",
+                "source": "PubMed",
+                "id": "8593588"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0071222",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:cellular response to lipopolysaccharide"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0051365",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:cellular response to potassium ion starvation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "17428807"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:1990646",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:cellular response to prolactin"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000270",
+                "source": "PubMed",
+                "id": "8584023"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0034224",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:cellular response to zinc ion starvation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000270",
+                "source": "PubMed",
+                "id": "21893222"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0007623",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:circadian rhythm"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000270",
+                "source": "PubMed",
+                "id": "10987819"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0006351",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:DNA-templated transcription"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "16582099"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0061029",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:eyelid development in camera-type eye"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0006955",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:immune response"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0007254",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:JNK cascade"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0035026",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:leading edge cell differentiation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0007612",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:learning"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "7948848"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0001889",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:liver development"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0051899",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:membrane depolarization"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "11571252"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0001774",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:microglial cell activation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0030224",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:monocyte differentiation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0043066",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:negative regulation of apoptotic process"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0008285",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:negative regulation of cell population proliferation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0045892",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:negative regulation of DNA-templated transcription"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0043524",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:negative regulation of neuron apoptotic process"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0031953",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:negative regulation of protein autophosphorylation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000122",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:negative regulation of transcription by RNA polymerase II"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0003151",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:outflow tract morphogenesis"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0043065",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of apoptotic process"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "12441106"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:2001235",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of apoptotic signaling pathway"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "15105833"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0008284",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of cell population proliferation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "15609298"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0045740",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of DNA replication"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "9487126"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0045893",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of DNA-templated transcription"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "16582099"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:2000144",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of DNA-templated transcription initiation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0001938",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of endothelial cell proliferation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0010634",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of epithelial cell migration"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0070374",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of ERK1 and ERK2 cascade"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0048146",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of fibroblast proliferation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:1902895",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of miRNA transcription"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:BHF-UCL"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "18384814"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0045657",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of monocyte differentiation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "7947389"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0043525",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of neuron apoptotic process"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "12514131"
+              },
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "15664113"
+              },
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "19255142"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0048661",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of smooth muscle cell proliferation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "11571252"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0045944",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of transcription by RNA polymerase II"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "19255142"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:1904707",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of vascular associated smooth muscle cell proliferation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0051726",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:regulation of cell cycle"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0042127",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:regulation of cell population proliferation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0006355",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:regulation of DNA-templated transcription"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0006357",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:regulation of transcription by RNA polymerase II"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0019046",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:release from viral latency"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0001836",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:release of cytochrome c from mitochondria"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "11301023"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0051591",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:response to cAMP"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000270",
+                "source": "PubMed",
+                "id": "18280640"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0034097",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:response to cytokine"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000270",
+                "source": "PubMed",
+                "id": "18280640"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0034976",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:response to endoplasmic reticulum stress"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0045471",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:response to ethanol"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000270",
+                "source": "PubMed",
+                "id": "22576626"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:1904321",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:response to forskolin"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000270",
+                "source": "PubMed",
+                "id": "11113530"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0042542",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:response to hydrogen peroxide"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000270",
+                "source": "PubMed",
+                "id": "11053775"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0032868",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:response to insulin"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000270",
+                "source": "PubMed",
+                "id": "20818503"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0032496",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:response to lipopolysaccharide"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000270",
+                "source": "PubMed",
+                "id": "11389931"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0009612",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:response to mechanical stimulus"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000270",
+                "source": "PubMed",
+                "id": "15126239"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0035994",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:response to muscle stretch"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0048545",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:response to steroid hormone"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000270",
+                "source": "PubMed",
+                "id": "21948387"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0009410",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:response to xenobiotic stimulus"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000270",
+                "source": "PubMed",
+                "id": "12093589"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0060395",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:SMAD protein signal transduction"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0006366",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:transcription by RNA polymerase II"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "10830307"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0007179",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:transforming growth factor beta receptor signaling pathway"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0032905",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:transforming growth factor beta1 production"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "CDD",
+            "id": "cd14696",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "bZIP_Jun"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "1.20.5.170:FF:000012",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Putative transcription factor AP-1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "1.20.5.170",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "-"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR050946",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "AP-1_TF_bZIP"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR004827",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "bZIP"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR046347",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "bZIP_sf"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR005643",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "JNK"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR002112",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Leuzip_Jun"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR008917",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "TF_DNA-bd_sf"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR11462",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "JUN TRANSCRIPTION FACTOR-RELATED"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR11462:SF8",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "TRANSCRIPTION FACTOR JUN"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF00170",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "bZIP_1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF03957",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Jun"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PRINTS",
+            "id": "PR00043",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "LEUZIPPRJUN"
+              }
+            ]
+          },
+          {
+            "database": "SMART",
+            "id": "SM00338",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "BRLZ"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF47454",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "A DNA-binding domain in eukaryotic transcription factors"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF57959",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Leucine zipper domain"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS50217",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "BZIP"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS00036",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "BZIP_BASIC"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          }
+        ],
+        "sequence": {
+          "value": "MTAKMETTFYDDALNASFLQSESGAYGYSNPKILKQSMTLNLADPVGNLKPHLRAKNSDLLTSPDVGLLKLASPELERLIIQSSNGHITTTPTPTQFLCPKNVTDEQEGFAEGFVRALAELHSQNTLPSVTSAAQPVSGAGMVAPAVASVAGAGGGGGYSASLHSEPPVYANLSNFNPGALSSGGGAPSYGATGLAFPSQPQQQQQPPQPPHHLPQQIPVQHPRLQALKEEPQTVPEMPGETPPLSPIDMESQERIKAERKRMRNRIAASKCRKRKLERIARLEEKVKTLKAQNSELASTANMLREQVAQLKQKVMNHVNSGCQLMLTQQLQTF",
+          "length": 334,
+          "molWeight": 36001,
+          "crc64": "AFD9DF7D7C791B58",
+          "md5": "25163E1BC1FA0093DF6A48808E5E7D56"
+        },
+        "extraAttributes": {
+          "countByCommentType": {
+            "FUNCTION": 1,
+            "SUBUNIT": 1,
+            "INTERACTION": 2,
+            "SUBCELLULAR LOCATION": 1,
+            "PTM": 3,
+            "SIMILARITY": 1
+          },
+          "countByFeatureType": {
+            "Chain": 1,
+            "Domain": 1,
+            "Region": 4,
+            "Compositional bias": 1,
+            "Site": 1,
+            "Modified residue": 14,
+            "Cross-link": 5
+          },
+          "uniParcId": "UPI0000125BBE"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1471 @@
+{
+  "retrieved_utc": "2026-12-09T13:26:52.425960+00:00",
+  "url": "https://rest.uniprot.org/uniprotkb/search",
+  "params": {
+    "query": "(gene_exact:DUSP4) AND (organism_id:10116) AND (reviewed:true)",
+    "format": "json",
+    "size": 100
+  },
+  "response": {
+    "results": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q62767",
+        "uniProtkbId": "DUS4_RAT",
+        "entryAudit": {
+          "firstPublicDate": "1999-07-15",
+          "lastAnnotationUpdateDate": "2026-11-04",
+          "lastSequenceUpdateDate": "1996-11-01",
+          "entryVersion": 161,
+          "sequenceVersion": 1
+        },
+        "annotationScore": 5.0,
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "proteinExistence": "1: Evidence at protein level",
+        "proteinDescription": {
+          "recommendedName": {
+            "fullName": {
+              "value": "Dual specificity protein phosphatase 4"
+            },
+            "ecNumbers": [
+              {
+                "value": "3.1.3.16"
+              },
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "7782322"
+                  }
+                ],
+                "value": "3.1.3.48"
+              }
+            ]
+          },
+          "alternativeNames": [
+            {
+              "fullName": {
+                "value": "Mitogen-activated protein kinase phosphatase 2"
+              },
+              "shortNames": [
+                {
+                  "value": "MAP kinase phosphatase 2"
+                },
+                {
+                  "value": "MKP-2"
+                }
+              ]
+            }
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Dusp4"
+            },
+            "synonyms": [
+              {
+                "value": "Mkp2"
+              }
+            ]
+          }
+        ],
+        "comments": [
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "7782322"
+                  }
+                ],
+                "value": "Regulates mitogenic signal transduction by dephosphorylating both Thr and Tyr residues on MAP kinases ERK1 and ERK2"
+              }
+            ],
+            "commentType": "FUNCTION"
+          },
+          {
+            "commentType": "CATALYTIC ACTIVITY",
+            "reaction": {
+              "name": "O-phospho-L-tyrosyl-[protein] + H2O = L-tyrosyl-[protein] + phosphate",
+              "reactionCrossReferences": [
+                {
+                  "database": "Rhea",
+                  "id": "RHEA:10684"
+                },
+                {
+                  "database": "Rhea",
+                  "id": "RHEA-COMP:10136"
+                },
+                {
+                  "database": "Rhea",
+                  "id": "RHEA-COMP:20101"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:15377"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:43474"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:46858"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:61978"
+                }
+              ],
+              "ecNumber": "3.1.3.48",
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000255",
+                  "source": "PROSITE-ProRule",
+                  "id": "PRU10044"
+                },
+                {
+                  "evidenceCode": "ECO:0000269",
+                  "source": "PubMed",
+                  "id": "7782322"
+                }
+              ]
+            }
+          },
+          {
+            "commentType": "CATALYTIC ACTIVITY",
+            "reaction": {
+              "name": "O-phospho-L-seryl-[protein] + H2O = L-seryl-[protein] + phosphate",
+              "reactionCrossReferences": [
+                {
+                  "database": "Rhea",
+                  "id": "RHEA:20629"
+                },
+                {
+                  "database": "Rhea",
+                  "id": "RHEA-COMP:9863"
+                },
+                {
+                  "database": "Rhea",
+                  "id": "RHEA-COMP:11604"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:15377"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:29999"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:43474"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:83421"
+                }
+              ],
+              "ecNumber": "3.1.3.16",
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000250",
+                  "source": "UniProtKB",
+                  "id": "Q13115"
+                }
+              ]
+            }
+          },
+          {
+            "commentType": "CATALYTIC ACTIVITY",
+            "reaction": {
+              "name": "O-phospho-L-threonyl-[protein] + H2O = L-threonyl-[protein] + phosphate",
+              "reactionCrossReferences": [
+                {
+                  "database": "Rhea",
+                  "id": "RHEA:47004"
+                },
+                {
+                  "database": "Rhea",
+                  "id": "RHEA-COMP:11060"
+                },
+                {
+                  "database": "Rhea",
+                  "id": "RHEA-COMP:11605"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:15377"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:30013"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:43474"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:61977"
+                }
+              ],
+              "ecNumber": "3.1.3.16",
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000250",
+                  "source": "UniProtKB",
+                  "id": "Q13115"
+                }
+              ]
+            }
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "Q13115"
+                  }
+                ],
+                "value": "Hollow spherical complex composed of 24 subunits with pseudooctahedral symmetry, has a tetramer as the basic unit"
+              }
+            ],
+            "commentType": "SUBUNIT"
+          },
+          {
+            "commentType": "SUBCELLULAR LOCATION",
+            "subcellularLocations": [
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250",
+                      "source": "UniProtKB",
+                      "id": "Q13115"
+                    }
+                  ],
+                  "value": "Nucleus",
+                  "id": "SL-0191"
+                }
+              }
+            ]
+          },
+          {
+            "texts": [
+              {
+                "value": "Expressed at moderate levels in nearly all tissues and cells including brain, spleen, and testes with the higher expression in the heart and lung and lower expression in skeletal muscle and kidney. Undetectable in liver. Expressed in many areas of the brain with very strong expression in the hippocampus, piriform cortex, and the suprachiasmatic nucleus"
+              }
+            ],
+            "commentType": "TISSUE SPECIFICITY"
+          },
+          {
+            "texts": [
+              {
+                "value": "By mitogens and by stress"
+              }
+            ],
+            "commentType": "INDUCTION"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "Q13115"
+                  }
+                ],
+                "value": "Phosphorylation in the C-terminus by ERK1/2 inhibits proteasomal degradation and stabilizes the protein"
+              }
+            ],
+            "commentType": "PTM"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000305"
+                  }
+                ],
+                "value": "Belongs to the protein-tyrosine phosphatase family. Non-receptor class dual specificity subfamily"
+              }
+            ],
+            "commentType": "SIMILARITY"
+          }
+        ],
+        "features": [
+          {
+            "type": "Initiator methionine",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 1,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Removed",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "Q13115"
+              }
+            ]
+          },
+          {
+            "type": "Chain",
+            "location": {
+              "start": {
+                "value": 2,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 395,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Dual specificity protein phosphatase 4",
+            "featureId": "PRO_0000094800"
+          },
+          {
+            "type": "Domain",
+            "location": {
+              "start": {
+                "value": 42,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 160,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Rhodanese",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00173"
+              }
+            ]
+          },
+          {
+            "type": "Domain",
+            "location": {
+              "start": {
+                "value": 196,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 337,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Tyrosine-protein phosphatase",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00160"
+              }
+            ]
+          },
+          {
+            "type": "Active site",
+            "location": {
+              "start": {
+                "value": 281,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 281,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphocysteine intermediate",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00160"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 2,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 2,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "N-acetylvaline",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "Q13115"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 387,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 387,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by MAPK",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "Q13115"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 392,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 392,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by MAPK",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "Q13115"
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          {
+            "id": "KW-0007",
+            "category": "PTM",
+            "name": "Acetylation"
+          },
+          {
+            "id": "KW-0378",
+            "category": "Molecular function",
+            "name": "Hydrolase"
+          },
+          {
+            "id": "KW-0539",
+            "category": "Cellular component",
+            "name": "Nucleus"
+          },
+          {
+            "id": "KW-0597",
+            "category": "PTM",
+            "name": "Phosphoprotein"
+          },
+          {
+            "id": "KW-0904",
+            "category": "Molecular function",
+            "name": "Protein phosphatase"
+          },
+          {
+            "id": "KW-1185",
+            "category": "Technical term",
+            "name": "Reference proteome"
+          }
+        ],
+        "references": [
+          {
+            "referenceNumber": 1,
+            "citation": {
+              "id": "7782322",
+              "citationType": "journal article",
+              "authors": [
+                "Misra-Press A.",
+                "Rim C.S.",
+                "Yao H.",
+                "Roberson M.S.",
+                "Stork P.J.S."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "7782322"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1074/jbc.270.24.14587"
+                }
+              ],
+              "title": "A novel mitogen-activated protein kinase phosphatase. Structure, expression, and regulation.",
+              "publicationDate": "1995",
+              "journal": "J. Biol. Chem.",
+              "firstPage": "14587",
+              "lastPage": "14596",
+              "volume": "270"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [MRNA]",
+              "CATALYTIC ACTIVITY",
+              "FUNCTION"
+            ],
+            "referenceComments": [
+              {
+                "value": "Pheochromocytoma",
+                "type": "TISSUE"
+              }
+            ]
+          }
+        ],
+        "uniProtKBCrossReferences": [
+          {
+            "database": "EMBL",
+            "id": "U23438",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "AAC52493.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "RefSeq",
+            "id": "NP_071535.2",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "NM_022199.2"
+              }
+            ]
+          },
+          {
+            "database": "AlphaFoldDB",
+            "id": "Q62767",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "SMR",
+            "id": "Q62767",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "FunCoup",
+            "id": "Q62767",
+            "properties": [
+              {
+                "key": "Number of interactors",
+                "value": "394"
+              }
+            ]
+          },
+          {
+            "database": "STRING",
+            "id": "10116.ENSRNOP00000016328",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "GlyGen",
+            "id": "Q62767",
+            "properties": [
+              {
+                "key": "glycosylation",
+                "value": "1 site"
+              }
+            ]
+          },
+          {
+            "database": "iPTMnet",
+            "id": "Q62767",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PhosphoSitePlus",
+            "id": "Q62767",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PaxDb",
+            "id": "10116-ENSRNOP00000016328",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "GeneID",
+            "id": "60587",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "KEGG",
+            "id": "rno:60587",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "AGR",
+            "id": "RGD:620625",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "CTD",
+            "id": "1846",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "RGD",
+            "id": "620625",
+            "properties": [
+              {
+                "key": "GeneName",
+                "value": "Dusp4"
+              }
+            ]
+          },
+          {
+            "database": "eggNOG",
+            "id": "KOG1716",
+            "properties": [
+              {
+                "key": "ToxonomicScope",
+                "value": "Eukaryota"
+              }
+            ]
+          },
+          {
+            "database": "InParanoid",
+            "id": "Q62767",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OMA",
+            "id": "ADCPNHF",
+            "properties": [
+              {
+                "key": "Fingerprint",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PhylomeDB",
+            "id": "Q62767",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-RNO-112409",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "RAF-independent MAPK1/3 activation"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-RNO-202670",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "ERKs are inactivated"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-RNO-5675221",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Negative regulation of MAPK pathway"
+              }
+            ]
+          },
+          {
+            "database": "PRO",
+            "id": "PR:Q62767",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Proteomes",
+            "id": "UP000002494",
+            "properties": [
+              {
+                "key": "Component",
+                "value": "Unplaced"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005737",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:cytoplasm"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005654",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:nucleoplasm"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005634",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:nucleus"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:1990439",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:MAP kinase serine/threonine phosphatase activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0017017",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:MAP kinase tyrosine/serine/threonine phosphatase activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "7782322"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0016791",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:phosphatase activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0004721",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:phosphoprotein phosphatase activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0004722",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:protein serine/threonine phosphatase activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0004725",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:protein tyrosine phosphatase activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "EXP:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "7782322"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0008330",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:protein tyrosine/threonine phosphatase activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0016311",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:dephosphorylation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0001706",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:endoderm formation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0070373",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:negative regulation of ERK1 and ERK2 cascade"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0043409",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:negative regulation of MAPK cascade"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0006470",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:protein dephosphorylation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "12435803"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0007165",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:signal transduction"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "CDD",
+            "id": "cd14640",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "DSP_DUSP4"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "CDD",
+            "id": "cd01446",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "DSP_MapKP"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "3.40.250.10:FF:000027",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Dual specificity phosphatase 4"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "3.90.190.10:FF:000015",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Dual specificity phosphatase 4"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "3.90.190.10",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Protein tyrosine phosphatase superfamily"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "3.40.250.10",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Rhodanese-like domain"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR000340",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Dual-sp_phosphatase_cat-dom"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR008343",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MKP"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR029021",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Prot-tyrosine_phosphatase-like"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR001763",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Rhodanese-like_dom"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR036873",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Rhodanese-like_dom_sf"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR016130",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Tyr_Pase_AS"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR003595",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Tyr_Pase_cat"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR000387",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Tyr_Pase_dom"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR020422",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "TYR_PHOSPHATASE_DUAL_dom"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR10159",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "DUAL SPECIFICITY PROTEIN PHOSPHATASE"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR10159:SF111",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "DUAL SPECIFICITY PROTEIN PHOSPHATASE 4"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF00782",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "DSPc"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF00581",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Rhodanese"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PIRSF",
+            "id": "PIRSF000939",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MAPK_Ptase"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PRINTS",
+            "id": "PR01764",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MAPKPHPHTASE"
+              }
+            ]
+          },
+          {
+            "database": "SMART",
+            "id": "SM00195",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "DSPc"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SMART",
+            "id": "SM00404",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PTPc_motif"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SMART",
+            "id": "SM00450",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "RHOD"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF52799",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "(Phosphotyrosine protein) phosphatases II"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF52821",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Rhodanese/Cell cycle control phosphatase"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS50206",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "RHODANESE_3"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS00383",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "TYR_PHOSPHATASE_1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS50056",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "TYR_PHOSPHATASE_2"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS50054",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "TYR_PHOSPHATASE_DUAL"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          }
+        ],
+        "sequence": {
+          "value": "MVTMEELREMDCSVLKRLMNRDENGGTAGSSGGSHGALGLLSGGKCLLLDCRPFLAHSAGYIRGSVNVRCNTIVRRRAKGSVSLEQILPAEEEVRARLRSGLYSAVIVYDERSPRAESLREDSTVSLVVQALRRNAERTDICLLKGGYERFSSEYPEFCSKTKALAAIPPPVPPSTNESLDLGCSSCGTPLHDQGGPVEILPFLYLGSAYHAARRDMLDALGITALLNVSSDCPNHFEGHYQYKCIPVEDNHKADISSWFMEAIEYIDAVKDCRGRVLVHCQAGISRSATICLAYLMMKKRVRLEEAFEFVKQRRSIISPNFSFMGQLLQFESQVLTTSCAAEAASPSGPLRERGKATPTPTSQFVFSFPVSVGVHAAPSNLPYLHSPITTSPSC",
+          "length": 395,
+          "molWeight": 43187,
+          "crc64": "A90EFFD378A050FD",
+          "md5": "E5528CD74693F6138FB13A2B43E23658"
+        },
+        "extraAttributes": {
+          "countByCommentType": {
+            "FUNCTION": 1,
+            "CATALYTIC ACTIVITY": 3,
+            "SUBUNIT": 1,
+            "SUBCELLULAR LOCATION": 1,
+            "TISSUE SPECIFICITY": 1,
+            "INDUCTION": 1,
+            "PTM": 1,
+            "SIMILARITY": 1
+          },
+          "countByFeatureType": {
+            "Initiator methionine": 1,
+            "Chain": 1,
+            "Domain": 2,
+            "Active site": 1,
+            "Modified residue": 3
+          },
+          "uniParcId": "UPI0000129960"
+        }
+      }
+    ]
+  }
+}

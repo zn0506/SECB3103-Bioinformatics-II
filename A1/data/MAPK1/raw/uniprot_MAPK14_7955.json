@@ -1,0 +1,3152 @@
+{
+  "retrieved_utc": "2026-12-09T13:18:11.715448+00:00",
+  "url": "https://rest.uniprot.org/uniprotkb/search",
+  "params": {
+    "query": "(gene_exact:MAPK14) AND (organism_id:7955) AND (reviewed:true)",
+    "format": "json",
+    "size": 100
+  },
+  "response": {
+    "results": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q9DGE1",
+        "uniProtkbId": "MK14B_DANRE",
+        "entryAudit": {
+          "firstPublicDate": "2003-04-30",
+          "lastAnnotationUpdateDate": "2026-11-04",
+          "lastSequenceUpdateDate": "2001-03-01",
+          "entryVersion": 145,
+          "sequenceVersion": 1
+        },
+        "annotationScore": 5.0,
+        "organism": {
+          "scientificName": "Danio rerio",
+          "commonName": "Zebrafish",
+          "synonyms": [
+            "Brachydanio rerio"
+          ],
+          "taxonId": 7955,
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000312",
+              "source": "EMBL",
+              "id": "BAB11808.1"
+            }
+          ],
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Actinopterygii",
+            "Neopterygii",
+            "Teleostei",
+            "Ostariophysi",
+            "Cypriniformes",
+            "Danionidae",
+            "Danioninae",
+            "Danio"
+          ]
+        },
+        "proteinExistence": "1: Evidence at protein level",
+        "proteinDescription": {
+          "recommendedName": {
+            "fullName": {
+              "value": "Mitogen-activated protein kinase 14B"
+            },
+            "shortNames": [
+              {
+                "value": "MAP kinase 14B"
+              },
+              {
+                "value": "MAPK 14B"
+              }
+            ],
+            "ecNumbers": [
+              {
+                "value": "2.7.11.24"
+              }
+            ]
+          },
+          "alternativeNames": [
+            {
+              "fullName": {
+                "value": "Mitogen-activated protein kinase p38b"
+              },
+              "shortNames": [
+                {
+                  "value": "MAP kinase p38b"
+                },
+                {
+                  "value": "zp38b"
+                }
+              ]
+            }
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "mapk14b"
+            },
+            "synonyms": [
+              {
+                "value": "mapk14"
+              }
+            ]
+          }
+        ],
+        "comments": [
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250"
+                  }
+                ],
+                "value": "Serine/threonine kinase which acts as an essential component of the MAP kinase signal transduction pathway. Mapk14b is one of the four p38 MAPKs which play an important role in the cascades of cellular responses evoked by extracellular stimuli such as pro-inflammatory cytokines or physical stress leading to direct activation of transcription factors. Accordingly, p38 MAPKs phosphorylate a broad range of proteins and it has been estimated that they may have approximately 200 to 300 substrates each. Some of the targets are downstream kinases which are activated through phosphorylation and further phosphorylate additional targets (By similarity)"
+              }
+            ],
+            "commentType": "FUNCTION"
+          },
+          {
+            "commentType": "CATALYTIC ACTIVITY",
+            "reaction": {
+              "name": "L-seryl-[protein] + ATP = O-phospho-L-seryl-[protein] + ADP + H(+)",
+              "reactionCrossReferences": [
+                {
+                  "database": "Rhea",
+                  "id": "RHEA:17989"
+                },
+                {
+                  "database": "Rhea",
+                  "id": "RHEA-COMP:9863"
+                },
+                {
+                  "database": "Rhea",
+                  "id": "RHEA-COMP:11604"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:15378"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:29999"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:30616"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:83421"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:456216"
+                }
+              ],
+              "ecNumber": "2.7.11.24",
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000250",
+                  "source": "UniProtKB",
+                  "id": "Q90336"
+                }
+              ]
+            }
+          },
+          {
+            "commentType": "CATALYTIC ACTIVITY",
+            "reaction": {
+              "name": "L-threonyl-[protein] + ATP = O-phospho-L-threonyl-[protein] + ADP + H(+)",
+              "reactionCrossReferences": [
+                {
+                  "database": "Rhea",
+                  "id": "RHEA:46608"
+                },
+                {
+                  "database": "Rhea",
+                  "id": "RHEA-COMP:11060"
+                },
+                {
+                  "database": "Rhea",
+                  "id": "RHEA-COMP:11605"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:15378"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:30013"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:30616"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:61977"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:456216"
+                }
+              ],
+              "ecNumber": "2.7.11.24",
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000250",
+                  "source": "UniProtKB",
+                  "id": "Q90336"
+                }
+              ]
+            }
+          },
+          {
+            "commentType": "COFACTOR",
+            "cofactors": [
+              {
+                "name": "Mg(2+)",
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "Q90336"
+                  }
+                ],
+                "cofactorCrossReference": {
+                  "database": "ChEBI",
+                  "id": "CHEBI:18420"
+                }
+              }
+            ]
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "10995439"
+                  }
+                ],
+                "value": "Activated by threonine and tyrosine phosphorylation by the dual specificity kinase, MKK3"
+              }
+            ],
+            "commentType": "ACTIVITY REGULATION"
+          },
+          {
+            "commentType": "SUBCELLULAR LOCATION",
+            "subcellularLocations": [
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250"
+                    }
+                  ],
+                  "value": "Cytoplasm",
+                  "id": "SL-0086"
+                }
+              },
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250"
+                    }
+                  ],
+                  "value": "Nucleus",
+                  "id": "SL-0191"
+                }
+              }
+            ]
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "10995439"
+                  }
+                ],
+                "value": "Expressed at very low levels throughout development"
+              }
+            ],
+            "commentType": "DEVELOPMENTAL STAGE"
+          },
+          {
+            "texts": [
+              {
+                "value": "The TXY motif contains the threonine and tyrosine residues whose phosphorylation activates the MAP kinases"
+              }
+            ],
+            "commentType": "DOMAIN"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "10995439"
+                  }
+                ],
+                "value": "Dually phosphorylated on Thr-181 and Tyr-183, which activates the enzyme"
+              }
+            ],
+            "commentType": "PTM"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000305"
+                  }
+                ],
+                "value": "Belongs to the protein kinase superfamily. CMGC Ser/Thr protein kinase family. MAP kinase subfamily"
+              }
+            ],
+            "commentType": "SIMILARITY"
+          }
+        ],
+        "features": [
+          {
+            "type": "Chain",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 348,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Mitogen-activated protein kinase 14B",
+            "featureId": "PRO_0000186297"
+          },
+          {
+            "type": "Domain",
+            "location": {
+              "start": {
+                "value": 25,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 309,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Protein kinase",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00159"
+              }
+            ]
+          },
+          {
+            "type": "Motif",
+            "location": {
+              "start": {
+                "value": 181,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 183,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "TXY"
+          },
+          {
+            "type": "Active site",
+            "location": {
+              "start": {
+                "value": 169,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 169,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Proton acceptor",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00159"
+              }
+            ]
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 31,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 39,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:30616"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00159"
+              }
+            ],
+            "ligand": {
+              "name": "ATP",
+              "id": "ChEBI:CHEBI:30616"
+            }
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 54,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 54,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:30616"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00159"
+              }
+            ],
+            "ligand": {
+              "name": "ATP",
+              "id": "ChEBI:CHEBI:30616"
+            }
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 181,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 181,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine; by MAP2K3",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "10995439"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 183,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 183,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphotyrosine; by MAP2K3",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "10995439"
+              }
+            ]
+          },
+          {
+            "type": "Mutagenesis",
+            "location": {
+              "start": {
+                "value": 181,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 181,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Loss of enzyme activation.",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "10995439"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "T",
+              "alternativeSequences": [
+                "A"
+              ]
+            }
+          },
+          {
+            "type": "Mutagenesis",
+            "location": {
+              "start": {
+                "value": 183,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 183,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Loss of enzyme activation.",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "10995439"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "Y",
+              "alternativeSequences": [
+                "F"
+              ]
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "id": "KW-0067",
+            "category": "Ligand",
+            "name": "ATP-binding"
+          },
+          {
+            "id": "KW-0963",
+            "category": "Cellular component",
+            "name": "Cytoplasm"
+          },
+          {
+            "id": "KW-0418",
+            "category": "Molecular function",
+            "name": "Kinase"
+          },
+          {
+            "id": "KW-0547",
+            "category": "Ligand",
+            "name": "Nucleotide-binding"
+          },
+          {
+            "id": "KW-0539",
+            "category": "Cellular component",
+            "name": "Nucleus"
+          },
+          {
+            "id": "KW-0597",
+            "category": "PTM",
+            "name": "Phosphoprotein"
+          },
+          {
+            "id": "KW-1185",
+            "category": "Technical term",
+            "name": "Reference proteome"
+          },
+          {
+            "id": "KW-0723",
+            "category": "Molecular function",
+            "name": "Serine/threonine-protein kinase"
+          },
+          {
+            "id": "KW-0346",
+            "category": "Biological process",
+            "name": "Stress response"
+          },
+          {
+            "id": "KW-0804",
+            "category": "Biological process",
+            "name": "Transcription"
+          },
+          {
+            "id": "KW-0805",
+            "category": "Biological process",
+            "name": "Transcription regulation"
+          },
+          {
+            "id": "KW-0808",
+            "category": "Molecular function",
+            "name": "Transferase"
+          }
+        ],
+        "references": [
+          {
+            "referenceNumber": 1,
+            "citation": {
+              "id": "10995439",
+              "citationType": "journal article",
+              "authors": [
+                "Fujii R.",
+                "Yamashita S.",
+                "Hibi M.",
+                "Hirano T."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "10995439"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1083/jcb.150.6.1335"
+                }
+              ],
+              "title": "Asymmetric p38 activation in zebrafish: its possible role in symmetric and synchronous cleavage.",
+              "publicationDate": "2000",
+              "journal": "J. Cell Biol.",
+              "firstPage": "1335",
+              "lastPage": "1348",
+              "volume": "150"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [MRNA]",
+              "ACTIVITY REGULATION",
+              "PHOSPHORYLATION AT THR-181 AND TYR-183",
+              "DEVELOPMENTAL STAGE",
+              "MUTAGENESIS OF THR-181 AND TYR-183"
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ]
+          }
+        ],
+        "uniProtKBCrossReferences": [
+          {
+            "database": "EMBL",
+            "id": "AB030898",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "BAB11808.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "AlphaFoldDB",
+            "id": "Q9DGE1",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "SMR",
+            "id": "Q9DGE1",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "FunCoup",
+            "id": "Q9DGE1",
+            "properties": [
+              {
+                "key": "Number of interactors",
+                "value": "1629"
+              }
+            ]
+          },
+          {
+            "database": "STRING",
+            "id": "7955.ENSDARP00000035686",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "iPTMnet",
+            "id": "Q9DGE1",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PaxDb",
+            "id": "7955-ENSDARP00000035686",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PeptideAtlas",
+            "id": "Q9DGE1",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "AGR",
+            "id": "ZFIN:ZDB-GENE-021007-1",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "ZFIN",
+            "id": "ZDB-GENE-021007-1",
+            "properties": [
+              {
+                "key": "GeneName",
+                "value": "mapk14b"
+              }
+            ]
+          },
+          {
+            "database": "eggNOG",
+            "id": "KOG0660",
+            "properties": [
+              {
+                "key": "ToxonomicScope",
+                "value": "Eukaryota"
+              }
+            ]
+          },
+          {
+            "database": "InParanoid",
+            "id": "Q9DGE1",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OMA",
+            "id": "AKDNQAT",
+            "properties": [
+              {
+                "key": "Fingerprint",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "BRENDA",
+            "id": "2.7.11.24",
+            "properties": [
+              {
+                "key": "OrganismId",
+                "value": "928"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-168638",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "NOD1/2 Signaling Pathway"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-171007",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "p38MAPK events"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-198753",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "ERK/MAPK targets"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-2559580",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Oxidative Stress Induced Senescence"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-418592",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "ADP signalling through P2Y purinoceptor 1"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-432142",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Platelet sensitization by LDL"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-4420097",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "VEGFA-VEGFR2 Pathway"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-450302",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "activated TAK1 mediates p38 MAPK activation"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-450341",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Activation of the AP-1 family of transcription factors"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-525793",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Myogenesis"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-5668599",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "RHO GTPases Activate NADPH Oxidases"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-6798695",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Neutrophil degranulation"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-6804756",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Regulation of TP53 Activity through Phosphorylation"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-69601",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Ubiquitin-Mediated Degradation of Phosphorylated Cdc25A"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-9824585",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Regulation of MITF-M-dependent genes involved in pigmentation"
+              }
+            ]
+          },
+          {
+            "database": "PRO",
+            "id": "PR:Q9DGE1",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Proteomes",
+            "id": "UP000000437",
+            "properties": [
+              {
+                "key": "Component",
+                "value": "Unplaced"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005737",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:cytoplasm"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005634",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:nucleus"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005524",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:ATP binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:InterPro"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0004707",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:MAP kinase activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "PubMed",
+                "id": "10995439"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0106310",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:protein serine kinase activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0004674",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:protein serine/threonine kinase activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0034644",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:cellular response to UV"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "PubMed",
+                "id": "10995439"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0035556",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:intracellular signal transduction"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0038066",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:p38MAPK cascade"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "PubMed",
+                "id": "10995439"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0045663",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of myoblast differentiation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:1901741",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of myoblast fusion"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0010831",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of myotube differentiation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0006357",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:regulation of transcription by RNA polymerase II"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "3.30.200.20:FF:000210",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Mitogen-activated protein kinase"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "1.10.510.10:FF:000063",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Mitogen-activated protein kinase 14"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "3.30.200.20",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Phosphorylase Kinase, domain 1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "1.10.510.10",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Transferase(Phosphotransferase) domain 1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR011009",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Kinase-like_dom_sf"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR003527",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MAP_kinase_CS"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR050117",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MAPK"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR008352",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MAPK_HOG-like"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR000719",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Prot_kinase_dom"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR017441",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Protein_kinase_ATP_BS"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR24055",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MITOGEN-ACTIVATED PROTEIN KINASE"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF00069",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Pkinase"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PRINTS",
+            "id": "PR01773",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "P38MAPKINASE"
+              }
+            ]
+          },
+          {
+            "database": "SMART",
+            "id": "SM00220",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "S_TKc"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF56112",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Protein kinase-like (PK-like)"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS01351",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MAPK"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS00107",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PROTEIN_KINASE_ATP"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS50011",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PROTEIN_KINASE_DOM"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          }
+        ],
+        "sequence": {
+          "value": "MSQKARPTFYRQELNKTIWEVPERYQNLSPVGSGAYGSVMSAFDGKAGLRVAVKKLSRPFQSIIHAKRTYRELRLLKHMKHENVIGLLDVFSPATSLEGFNDVYLVTHLMGADLNNIVKCQKLTDDHVQFLIYQILRALKYIHSADIIHRDLKPSNLAVNEDCELKILDFGLARLTDDEMTGYVATRWYRAPEIMLNWMHYNMTVDIWSVGCIMAELLTGRTLFPGTDHINQLQQIMRLTGTPPASLISRMPSHEARNYISSLPHMPKRNFADVFIGANPLAVDLLEKMLVLDTDKRITASQALAHPYFAQYHDPDDEPEADPYDQSFESRDLEIEEWKSKIYIQNRN",
+          "length": 348,
+          "molWeight": 39998,
+          "crc64": "9922560377151EEE",
+          "md5": "E095C7DDC29E762B81DCC2A213D8B7F1"
+        },
+        "extraAttributes": {
+          "countByCommentType": {
+            "FUNCTION": 1,
+            "CATALYTIC ACTIVITY": 2,
+            "COFACTOR": 1,
+            "ACTIVITY REGULATION": 1,
+            "SUBCELLULAR LOCATION": 1,
+            "DEVELOPMENTAL STAGE": 1,
+            "DOMAIN": 1,
+            "PTM": 1,
+            "SIMILARITY": 1
+          },
+          "countByFeatureType": {
+            "Chain": 1,
+            "Domain": 1,
+            "Motif": 1,
+            "Active site": 1,
+            "Binding site": 2,
+            "Modified residue": 2,
+            "Mutagenesis": 2
+          },
+          "uniParcId": "UPI00000FDEAA"
+        }
+      },
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q9DGE2",
+        "uniProtkbId": "MK14A_DANRE",
+        "entryAudit": {
+          "firstPublicDate": "2003-04-30",
+          "lastAnnotationUpdateDate": "2026-11-04",
+          "lastSequenceUpdateDate": "2001-03-01",
+          "entryVersion": 172,
+          "sequenceVersion": 1
+        },
+        "annotationScore": 5.0,
+        "organism": {
+          "scientificName": "Danio rerio",
+          "commonName": "Zebrafish",
+          "synonyms": [
+            "Brachydanio rerio"
+          ],
+          "taxonId": 7955,
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000312",
+              "source": "EMBL",
+              "id": "BAB11807.1"
+            }
+          ],
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Actinopterygii",
+            "Neopterygii",
+            "Teleostei",
+            "Ostariophysi",
+            "Cypriniformes",
+            "Danionidae",
+            "Danioninae",
+            "Danio"
+          ]
+        },
+        "proteinExistence": "1: Evidence at protein level",
+        "proteinDescription": {
+          "recommendedName": {
+            "fullName": {
+              "value": "Mitogen-activated protein kinase 14A"
+            },
+            "shortNames": [
+              {
+                "value": "MAP kinase 14A"
+              },
+              {
+                "value": "MAPK 14A"
+              }
+            ],
+            "ecNumbers": [
+              {
+                "value": "2.7.11.24"
+              }
+            ]
+          },
+          "alternativeNames": [
+            {
+              "fullName": {
+                "value": "Mitogen-activated protein kinase p38a"
+              },
+              "shortNames": [
+                {
+                  "value": "MAP kinase p38a"
+                },
+                {
+                  "value": "zp38a"
+                }
+              ]
+            }
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "mapk14a"
+            },
+            "synonyms": [
+              {
+                "value": "mapk14"
+              }
+            ]
+          }
+        ],
+        "comments": [
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "10995439"
+                  }
+                ],
+                "value": "Serine/threonine kinase which acts as an essential component of the MAP kinase signal transduction pathway. Mapk14a is one of the four p38 MAPKs which play an important role in the cascades of cellular responses evoked by extracellular stimuli such as pro-inflammatory cytokines or physical stress leading to direct activation of transcription factors. Accordingly, p38 MAPKs phosphorylate a broad range of proteins and it has been estimated that they may have approximately 200 to 300 substrates each. Some of the targets are downstream kinases which are activated through phosphorylation and further phosphorylate additional targets. Required for cytokinesis on the future dorsal side of the blastodisc, suggesting a role in symmetrical and synchronous blastomere cleavage"
+              }
+            ],
+            "commentType": "FUNCTION"
+          },
+          {
+            "commentType": "CATALYTIC ACTIVITY",
+            "reaction": {
+              "name": "L-seryl-[protein] + ATP = O-phospho-L-seryl-[protein] + ADP + H(+)",
+              "reactionCrossReferences": [
+                {
+                  "database": "Rhea",
+                  "id": "RHEA:17989"
+                },
+                {
+                  "database": "Rhea",
+                  "id": "RHEA-COMP:9863"
+                },
+                {
+                  "database": "Rhea",
+                  "id": "RHEA-COMP:11604"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:15378"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:29999"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:30616"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:83421"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:456216"
+                }
+              ],
+              "ecNumber": "2.7.11.24",
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000250",
+                  "source": "UniProtKB",
+                  "id": "Q90336"
+                }
+              ]
+            }
+          },
+          {
+            "commentType": "CATALYTIC ACTIVITY",
+            "reaction": {
+              "name": "L-threonyl-[protein] + ATP = O-phospho-L-threonyl-[protein] + ADP + H(+)",
+              "reactionCrossReferences": [
+                {
+                  "database": "Rhea",
+                  "id": "RHEA:46608"
+                },
+                {
+                  "database": "Rhea",
+                  "id": "RHEA-COMP:11060"
+                },
+                {
+                  "database": "Rhea",
+                  "id": "RHEA-COMP:11605"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:15378"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:30013"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:30616"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:61977"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:456216"
+                }
+              ],
+              "ecNumber": "2.7.11.24",
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000250",
+                  "source": "UniProtKB",
+                  "id": "Q90336"
+                }
+              ]
+            }
+          },
+          {
+            "commentType": "COFACTOR",
+            "cofactors": [
+              {
+                "name": "Mg(2+)",
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "Q90336"
+                  }
+                ],
+                "cofactorCrossReference": {
+                  "database": "ChEBI",
+                  "id": "CHEBI:18420"
+                }
+              }
+            ]
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "10995439"
+                  }
+                ],
+                "value": "Activated by threonine and tyrosine phosphorylation by the dual specificity kinase, MKK3"
+              }
+            ],
+            "commentType": "ACTIVITY REGULATION"
+          },
+          {
+            "commentType": "SUBCELLULAR LOCATION",
+            "subcellularLocations": [
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250"
+                    }
+                  ],
+                  "value": "Cytoplasm",
+                  "id": "SL-0086"
+                }
+              },
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250"
+                    }
+                  ],
+                  "value": "Nucleus",
+                  "id": "SL-0191"
+                }
+              }
+            ]
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "10995439"
+                  }
+                ],
+                "value": "Expressed as the predominant form of mapk14 both maternally and zygotically throughout development"
+              }
+            ],
+            "commentType": "DEVELOPMENTAL STAGE"
+          },
+          {
+            "texts": [
+              {
+                "value": "The TXY motif contains the threonine and tyrosine residues whose phosphorylation activates the MAP kinases"
+              }
+            ],
+            "commentType": "DOMAIN"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "10995439"
+                  }
+                ],
+                "value": "Dually phosphorylated on Thr-181 and Tyr-183, which activates the enzyme"
+              }
+            ],
+            "commentType": "PTM"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000305"
+                  }
+                ],
+                "value": "Belongs to the protein kinase superfamily. CMGC Ser/Thr protein kinase family. MAP kinase subfamily"
+              }
+            ],
+            "commentType": "SIMILARITY"
+          }
+        ],
+        "features": [
+          {
+            "type": "Chain",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 361,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Mitogen-activated protein kinase 14A",
+            "featureId": "PRO_0000186295"
+          },
+          {
+            "type": "Domain",
+            "location": {
+              "start": {
+                "value": 25,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 309,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Protein kinase",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00159"
+              }
+            ]
+          },
+          {
+            "type": "Motif",
+            "location": {
+              "start": {
+                "value": 181,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 183,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "TXY"
+          },
+          {
+            "type": "Active site",
+            "location": {
+              "start": {
+                "value": 169,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 169,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Proton acceptor",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00159"
+              }
+            ]
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 31,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 39,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:30616"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00159"
+              }
+            ],
+            "ligand": {
+              "name": "ATP",
+              "id": "ChEBI:CHEBI:30616"
+            }
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 54,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 54,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:30616"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00159"
+              }
+            ],
+            "ligand": {
+              "name": "ATP",
+              "id": "ChEBI:CHEBI:30616"
+            }
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 181,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 181,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine; by MAP2K3",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "10995439"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 183,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 183,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphotyrosine; by MAP2K3",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "10995439"
+              }
+            ]
+          },
+          {
+            "type": "Mutagenesis",
+            "location": {
+              "start": {
+                "value": 181,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 181,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Loss of enzyme activation.",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "10995439"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "T",
+              "alternativeSequences": [
+                "A"
+              ]
+            }
+          },
+          {
+            "type": "Mutagenesis",
+            "location": {
+              "start": {
+                "value": 183,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 183,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Loss of enzyme activation.",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "10995439"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "Y",
+              "alternativeSequences": [
+                "F"
+              ]
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "id": "KW-0067",
+            "category": "Ligand",
+            "name": "ATP-binding"
+          },
+          {
+            "id": "KW-0963",
+            "category": "Cellular component",
+            "name": "Cytoplasm"
+          },
+          {
+            "id": "KW-0217",
+            "category": "Molecular function",
+            "name": "Developmental protein"
+          },
+          {
+            "id": "KW-0418",
+            "category": "Molecular function",
+            "name": "Kinase"
+          },
+          {
+            "id": "KW-0547",
+            "category": "Ligand",
+            "name": "Nucleotide-binding"
+          },
+          {
+            "id": "KW-0539",
+            "category": "Cellular component",
+            "name": "Nucleus"
+          },
+          {
+            "id": "KW-0597",
+            "category": "PTM",
+            "name": "Phosphoprotein"
+          },
+          {
+            "id": "KW-1185",
+            "category": "Technical term",
+            "name": "Reference proteome"
+          },
+          {
+            "id": "KW-0723",
+            "category": "Molecular function",
+            "name": "Serine/threonine-protein kinase"
+          },
+          {
+            "id": "KW-0346",
+            "category": "Biological process",
+            "name": "Stress response"
+          },
+          {
+            "id": "KW-0804",
+            "category": "Biological process",
+            "name": "Transcription"
+          },
+          {
+            "id": "KW-0805",
+            "category": "Biological process",
+            "name": "Transcription regulation"
+          },
+          {
+            "id": "KW-0808",
+            "category": "Molecular function",
+            "name": "Transferase"
+          }
+        ],
+        "references": [
+          {
+            "referenceNumber": 1,
+            "citation": {
+              "id": "10995439",
+              "citationType": "journal article",
+              "authors": [
+                "Fujii R.",
+                "Yamashita S.",
+                "Hibi M.",
+                "Hirano T."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "10995439"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1083/jcb.150.6.1335"
+                }
+              ],
+              "title": "Asymmetric p38 activation in zebrafish: its possible role in symmetric and synchronous cleavage.",
+              "publicationDate": "2000",
+              "journal": "J. Cell Biol.",
+              "firstPage": "1335",
+              "lastPage": "1348",
+              "volume": "150"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [MRNA]",
+              "FUNCTION",
+              "ACTIVITY REGULATION",
+              "PHOSPHORYLATION AT THR-181 AND TYR-183",
+              "DEVELOPMENTAL STAGE",
+              "MUTAGENESIS OF THR-181 AND TYR-183"
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 2,
+            "citation": {
+              "id": "CI-2NS8LFU6GCOBA",
+              "citationType": "submission",
+              "authoringGroup": [
+                "NIH - Zebrafish Gene Collection (ZGC) project"
+              ],
+              "publicationDate": "JAN-2003",
+              "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA]"
+            ],
+            "referenceComments": [
+              {
+                "value": "AB",
+                "type": "STRAIN"
+              }
+            ]
+          }
+        ],
+        "uniProtKBCrossReferences": [
+          {
+            "database": "EMBL",
+            "id": "AB030897",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "BAB11807.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "BC044128",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "AAH44128.2"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "RefSeq",
+            "id": "NP_571797.1",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "NM_131722.1"
+              }
+            ]
+          },
+          {
+            "database": "AlphaFoldDB",
+            "id": "Q9DGE2",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "SMR",
+            "id": "Q9DGE2",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "FunCoup",
+            "id": "Q9DGE2",
+            "properties": [
+              {
+                "key": "Number of interactors",
+                "value": "2421"
+              }
+            ]
+          },
+          {
+            "database": "STRING",
+            "id": "7955.ENSDARP00000040361",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "iPTMnet",
+            "id": "Q9DGE2",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PaxDb",
+            "id": "7955-ENSDARP00000040361",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PeptideAtlas",
+            "id": "Q9DGE2",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Ensembl",
+            "id": "ENSDART00000040362",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSDARP00000040361"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSDARG00000000857"
+              }
+            ]
+          },
+          {
+            "database": "Ensembl",
+            "id": "ENSDART00000183020",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSDARP00000153208"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSDARG00000112397"
+              }
+            ]
+          },
+          {
+            "database": "GeneID",
+            "id": "65237",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "KEGG",
+            "id": "dre:65237",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "AGR",
+            "id": "ZFIN:ZDB-GENE-010202-2",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "CTD",
+            "id": "65237",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "ZFIN",
+            "id": "ZDB-GENE-010202-2",
+            "properties": [
+              {
+                "key": "GeneName",
+                "value": "mapk14a"
+              }
+            ]
+          },
+          {
+            "database": "eggNOG",
+            "id": "KOG0660",
+            "properties": [
+              {
+                "key": "ToxonomicScope",
+                "value": "Eukaryota"
+              }
+            ]
+          },
+          {
+            "database": "GeneTree",
+            "id": "ENSGT00940000155325",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "HOGENOM",
+            "id": "CLU_000288_181_1_1",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "InParanoid",
+            "id": "Q9DGE2",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OrthoDB",
+            "id": "192887at2759",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PhylomeDB",
+            "id": "Q9DGE2",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "BRENDA",
+            "id": "2.7.11.24",
+            "properties": [
+              {
+                "key": "OrganismId",
+                "value": "928"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-168638",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "NOD1/2 Signaling Pathway"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-171007",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "p38MAPK events"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-198753",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "ERK/MAPK targets"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-2559580",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Oxidative Stress Induced Senescence"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-418592",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "ADP signalling through P2Y purinoceptor 1"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-432142",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Platelet sensitization by LDL"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-4420097",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "VEGFA-VEGFR2 Pathway"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-450302",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "activated TAK1 mediates p38 MAPK activation"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-450341",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Activation of the AP-1 family of transcription factors"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-525793",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Myogenesis"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-5668599",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "RHO GTPases Activate NADPH Oxidases"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-6798695",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Neutrophil degranulation"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-6804756",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Regulation of TP53 Activity through Phosphorylation"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-69601",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Ubiquitin-Mediated Degradation of Phosphorylated Cdc25A"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-DRE-9824585",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Regulation of MITF-M-dependent genes involved in pigmentation"
+              }
+            ]
+          },
+          {
+            "database": "SignaLink",
+            "id": "Q9DGE2",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PRO",
+            "id": "PR:Q9DGE2",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Proteomes",
+            "id": "UP000000437",
+            "properties": [
+              {
+                "key": "Component",
+                "value": "Chromosome 8"
+              }
+            ]
+          },
+          {
+            "database": "Bgee",
+            "id": "ENSDARG00000000857",
+            "properties": [
+              {
+                "key": "ExpressionPatterns",
+                "value": "Expressed in cleaving embryo and 27 other cell types or tissues"
+              }
+            ]
+          },
+          {
+            "database": "ExpressionAtlas",
+            "id": "Q9DGE2",
+            "properties": [
+              {
+                "key": "ExpressionPatterns",
+                "value": "baseline and differential"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005737",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:cytoplasm"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005634",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:nucleus"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005524",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:ATP binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:InterPro"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0004707",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:MAP kinase activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "10995439"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0106310",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:protein serine kinase activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0004674",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:protein serine/threonine kinase activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0034644",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:cellular response to UV"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "10995439"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0040016",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:embryonic cleavage"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "10995439"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0035556",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:intracellular signal transduction"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0038066",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:p38MAPK cascade"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "10995439"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0045663",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of myoblast differentiation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:1901741",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of myoblast fusion"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0010831",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of myotube differentiation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0048696",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:regulation of collateral sprouting in absence of injury"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:ZFIN"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "24385488"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0031647",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:regulation of protein stability"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:ZFIN"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "21159776"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0006357",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:regulation of transcription by RNA polymerase II"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0001756",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:somitogenesis"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:ZFIN"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "21159776"
+              }
+            ]
+          },
+          {
+            "database": "CDD",
+            "id": "cd07877",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "STKc_p38alpha"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "3.30.200.20:FF:000210",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Mitogen-activated protein kinase"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "1.10.510.10:FF:000063",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Mitogen-activated protein kinase 14"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "3.30.200.20",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Phosphorylase Kinase, domain 1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "1.10.510.10",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Transferase(Phosphotransferase) domain 1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR011009",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Kinase-like_dom_sf"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR003527",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MAP_kinase_CS"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR050117",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MAPK"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR038784",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MAPK14"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR008352",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MAPK_HOG-like"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR000719",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Prot_kinase_dom"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR017441",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Protein_kinase_ATP_BS"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR24055",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MITOGEN-ACTIVATED PROTEIN KINASE"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF00069",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Pkinase"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PRINTS",
+            "id": "PR01773",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "P38MAPKINASE"
+              }
+            ]
+          },
+          {
+            "database": "SMART",
+            "id": "SM00220",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "S_TKc"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF56112",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Protein kinase-like (PK-like)"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS01351",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MAPK"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS00107",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PROTEIN_KINASE_ATP"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS50011",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PROTEIN_KINASE_DOM"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          }
+        ],
+        "sequence": {
+          "value": "MSQKERPTFYRQEVNKTIWEVPVQYQNLSPVGSGAYGSVCSAFDAKTGFKVAVKKLSRPFQSIIHAKRTYRELRLLKHMRHENVIGLLDVFTPATSLKEFNDVYLVTHLMGADLNNIVKCQKLTDDHVQFLIYQILRGLKYIHSADIIHRDLKPSNLAVNEDCELKILDFGLARHTDDEMTGYVATRWYRAPEIMLNWMHYNVTVDIWSVGCIMAELLTGRTLFPGTDHINQLQQIMRLTGTPPSSLISRMPSHEARTYISSLPQMPKRNFADVFIGANPQAVDLLEKMLVLDTDKRITAAEALAHPYFAQYHDPDDEPEAEPFDQSFESRELDIEEWKRQTYEEMISFEPPVFDVDEMES",
+          "length": 361,
+          "molWeight": 41633,
+          "crc64": "B3FD9577831718C0",
+          "md5": "D039A1D6ACD64D540BC9730A50BA0266"
+        },
+        "extraAttributes": {
+          "countByCommentType": {
+            "FUNCTION": 1,
+            "CATALYTIC ACTIVITY": 2,
+            "COFACTOR": 1,
+            "ACTIVITY REGULATION": 1,
+            "SUBCELLULAR LOCATION": 1,
+            "DEVELOPMENTAL STAGE": 1,
+            "DOMAIN": 1,
+            "PTM": 1,
+            "SIMILARITY": 1
+          },
+          "countByFeatureType": {
+            "Chain": 1,
+            "Domain": 1,
+            "Motif": 1,
+            "Active site": 1,
+            "Binding site": 2,
+            "Modified residue": 2,
+            "Mutagenesis": 2
+          },
+          "uniParcId": "UPI00000FDEA9"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Testing caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Sensitive information
+.env
+.env.*
+secrets.toml
+
+# Backup and temporary files
+*.bak
+*.tmp
+*.zip
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Personal documents and recordings
+*.pdf
+*.docx
+*.mp4
+*.mov
+~$*

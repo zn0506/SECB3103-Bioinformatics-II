@@ -1,0 +1,2884 @@
+{
+  "retrieved_utc": "2026-12-09T13:26:36.597087+00:00",
+  "url": "https://rest.uniprot.org/uniprotkb/search",
+  "params": {
+    "query": "(gene_exact:RAF1) AND (organism_id:9913) AND (reviewed:true)",
+    "format": "json",
+    "size": 100
+  },
+  "response": {
+    "results": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "A7E3S4",
+        "secondaryAccessions": [
+          "A7YY51"
+        ],
+        "uniProtkbId": "RAF1_BOVIN",
+        "entryAudit": {
+          "firstPublicDate": "2008-09-02",
+          "lastAnnotationUpdateDate": "2026-11-04",
+          "lastSequenceUpdateDate": "2007-09-11",
+          "entryVersion": 130,
+          "sequenceVersion": 1
+        },
+        "annotationScore": 5.0,
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "proteinExistence": "2: Evidence at transcript level",
+        "proteinDescription": {
+          "recommendedName": {
+            "fullName": {
+              "value": "RAF proto-oncogene serine/threonine-protein kinase"
+            },
+            "ecNumbers": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P04049"
+                  }
+                ],
+                "value": "2.7.11.1"
+              }
+            ]
+          },
+          "alternativeNames": [
+            {
+              "fullName": {
+                "value": "Proto-oncogene c-RAF"
+              },
+              "shortNames": [
+                {
+                  "value": "cRaf"
+                }
+              ]
+            },
+            {
+              "fullName": {
+                "value": "Raf-1"
+              }
+            }
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "EMBL",
+                  "id": "ABS45011.1"
+                }
+              ],
+              "value": "RAF1"
+            }
+          }
+        ],
+        "comments": [
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P04049"
+                  }
+                ],
+                "value": "Serine/threonine-protein kinase that acts as a regulatory link between the membrane-associated Ras GTPases and the MAPK/ERK cascade, and this critical regulatory link functions as a switch determining cell fate decisions including proliferation, differentiation, apoptosis, survival and oncogenic transformation. RAF1 activation initiates a mitogen-activated protein kinase (MAPK) cascade that comprises a sequential phosphorylation of the dual-specific MAPK kinases (MAP2K1/MEK1 and MAP2K2/MEK2) and the extracellular signal-regulated kinases (MAPK3/ERK1 and MAPK1/ERK2). The phosphorylated form of RAF1 (on residues Ser-338 and Ser-339, by PAK1) phosphorylates BAD/Bcl2-antagonist of cell death at 'Ser-75'. Phosphorylates adenylyl cyclases: ADCY2, ADCY5 and ADCY6, resulting in their activation. Phosphorylates PPP1R12A resulting in inhibition of the phosphatase activity. Phosphorylates TNNT2/cardiac muscle troponin T. Can promote NF-kB activation and inhibit signal transducers involved in motility (ROCK2), apoptosis (MAP3K5/ASK1 and STK3/MST2), proliferation and angiogenesis (RB1). Can protect cells from apoptosis also by translocating to the mitochondria where it binds BCL2 and displaces BAD/Bcl2-antagonist of cell death. Regulates Rho signaling and migration, and is required for normal wound healing. Plays a role in the oncogenic transformation of epithelial cells via repression of the TJ protein, occludin (OCLN) by inducing the up-regulation of a transcriptional repressor SNAI2/SLUG, which induces down-regulation of OCLN. Restricts caspase activation in response to selected stimuli, notably Fas stimulation, pathogen-mediated macrophage apoptosis, and erythroid differentiation (By similarity)"
+              }
+            ],
+            "commentType": "FUNCTION"
+          },
+          {
+            "commentType": "CATALYTIC ACTIVITY",
+            "reaction": {
+              "name": "L-seryl-[protein] + ATP = O-phospho-L-seryl-[protein] + ADP + H(+)",
+              "reactionCrossReferences": [
+                {
+                  "database": "Rhea",
+                  "id": "RHEA:17989"
+                },
+                {
+                  "database": "Rhea",
+                  "id": "RHEA-COMP:9863"
+                },
+                {
+                  "database": "Rhea",
+                  "id": "RHEA-COMP:11604"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:15378"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:29999"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:30616"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:83421"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:456216"
+                }
+              ],
+              "ecNumber": "2.7.11.1",
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000250",
+                  "source": "UniProtKB",
+                  "id": "P04049"
+                }
+              ]
+            },
+            "physiologicalReactions": [
+              {
+                "directionType": "left-to-right",
+                "reactionCrossReference": {
+                  "database": "Rhea",
+                  "id": "RHEA:17990"
+                },
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P04049"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "commentType": "CATALYTIC ACTIVITY",
+            "reaction": {
+              "name": "L-threonyl-[protein] + ATP = O-phospho-L-threonyl-[protein] + ADP + H(+)",
+              "reactionCrossReferences": [
+                {
+                  "database": "Rhea",
+                  "id": "RHEA:46608"
+                },
+                {
+                  "database": "Rhea",
+                  "id": "RHEA-COMP:11060"
+                },
+                {
+                  "database": "Rhea",
+                  "id": "RHEA-COMP:11605"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:15378"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:30013"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:30616"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:61977"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:456216"
+                }
+              ],
+              "ecNumber": "2.7.11.1",
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000250",
+                  "source": "UniProtKB",
+                  "id": "P04049"
+                }
+              ]
+            },
+            "physiologicalReactions": [
+              {
+                "directionType": "left-to-right",
+                "reactionCrossReference": {
+                  "database": "Rhea",
+                  "id": "RHEA:46609"
+                },
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P04049"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "commentType": "COFACTOR",
+            "cofactors": [
+              {
+                "name": "Zn(2+)",
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P04049"
+                  }
+                ],
+                "cofactorCrossReference": {
+                  "database": "ChEBI",
+                  "id": "CHEBI:29105"
+                }
+              }
+            ],
+            "note": {
+              "texts": [
+                {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250",
+                      "source": "UniProtKB",
+                      "id": "P04049"
+                    }
+                  ],
+                  "value": "Binds 2 Zn(2+) ions per subunit."
+                }
+              ]
+            }
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250"
+                  }
+                ],
+                "value": "Regulation is a highly complex process involving membrane recruitment, protein-protein interactions, dimerization, and phosphorylation/dephosphorylation events. Ras-GTP recruits RAF1 to the membrane, thereby promoting its activation. The inactive conformation of RAF1 is maintained by autoinhibitory interactions occurring between the N-terminal regulatory and the C-terminal catalytic domains and by the binding of a 14-3-3 protein that contacts two phosphorylation sites, Ser-259 and Ser-621. Upon mitogenic stimulation, Ras and PPP2R1A cooperate to release autoinhibition and the subsequent phosphorylation of activating sites: Ser-338, Tyr-341, Thr-491, and Ser-494, yields a fully active kinase. Through a negative feedback mechanism involving MAPK1/ERK2, RAF1 is phosphorylated on Ser-29, Ser-43, Ser-289, Ser-296, Ser-301 and Ser-642 by MAPK1/ERK2, which yields an inactive, desensitized kinase. The signaling-competent conformation of RAF1 is finally re-established by the coordinated action of PIN1, a prolyl isomerase that converts pSer and pThr residues from the cis to the trans conformation, which is preferentially recognized and dephosphorylated by PPP2R1A. Activated by homodimerization and heterodimerization (with BRAF). Also regulated through association with other proteins such as KSR2, CNKSR1/CNK1, PEBP1/RKIP, PHB/prohibitin and SPRY4. PEBP1/RKIP acts by dissociating RAF1 from its substrates MAP2K1/MEK1 and MAP2K2/MEK2. PHB/prohibitin facilitates the displacement of 14-3-3 from RAF1 by activated Ras, thereby promoting cell membrane localization and phosphorylation of RAF1 at the activating Ser-338. SPRY4 inhibits Ras-independent, but not Ras-dependent, activation of RAF1. CNKSR1/CNK1 regulates Src-mediated RAF1 activation (By similarity)"
+              }
+            ],
+            "commentType": "ACTIVITY REGULATION"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P04049"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P11345"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "Q99N57"
+                  }
+                ],
+                "value": "Monomer. Homodimer. Heterodimerizes with BRAF and this heterodimer possesses a highly increased kinase activity compared to the respective homodimers or monomers. Heterodimerization is mitogen-regulated and enhanced by 14-3-3 proteins. MAPK1/ERK2 activation can induce a negative feedback that promotes the dissociation of the heterodimer. Forms a multiprotein complex with Ras (M-Ras/MRAS), SHOC2 and protein phosphatase 1 (PPP1CA, PPP1CB and PPP1CC). Interacts with LZTR1. Interacts with Ras proteins; the interaction is antagonized by RIN1 (By similarity). Weakly interacts with RIT1. Interacts (via N-terminus) with RGS14 (via RBD domains); the interaction mediates the formation of a ternary complex with BRAF, a ternary complex inhibited by GNAI1 (By similarity). Probably forms a complex composed of chaperones HSP90 and HSP70, co-chaperones CDC37, PPP5C, TSC1 and client protein TSC2, CDK4, AKT, RAF1 and NR3C1; this complex does not contain co-chaperones STIP1/HOP and PTGES3/p23. Interacts with STK3/MST2; the interaction inhibits its pro-apoptotic activity. Interacts (when phosphorylated at Ser-259) with YWHAZ (unphosphorylated at 'Thr-232') (By similarity). Interacts with MAP2K1/MEK1 and MAP2K2/MEK2 (By similarity). Interacts with MAP3K5/ASF1 (via N-terminus) and this interaction inhibits the pro-apoptotic function of MAP3K5/ASK1. Interacts with PAK1 (via kinase domain) (By similarity). The phosphorylated form interacts with PIN1 (By similarity). The Ser-338 and Ser-339 phosphorylated form (by PAK1) interacts with BCL2. Interacts with PEBP1/RKIP and this interaction is enhanced if RAF1 is phosphorylated on residues Ser-338, Ser-339, Tyr-340 and Tyr-341. Interacts with ADCY2, ADCY5, ADCY6, DGKH, RCAN1/DSCR1, PPP1R12A, PKB/AKT1, PPP2CA, PPP2R1B, SPRY2, SPRY4, CNKSR1/CNK1, KSR2 and PHB/prohibitin (By similarity). Interacts with ROCK2 (By similarity). In its active form, interacts with PRMT5. Interacts with CSNK1B; displaces 14-3-3 proteins from RAF1 and activates RAF1. Interacts with PDE8A; the interaction promotes RAF1 activity. Interacts with MFHAS1 (By similarity). Interacts with GLS (By similarity). Interacts with NEK10 and MAP2K1; the interaction is direct with NEK10 and required for ERK1/2-signaling pathway activation in response to UV irradiation (By similarity)"
+              }
+            ],
+            "commentType": "SUBUNIT"
+          },
+          {
+            "commentType": "SUBCELLULAR LOCATION",
+            "note": {
+              "texts": [
+                {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250"
+                    }
+                  ],
+                  "value": "Colocalizes with RGS14 and BRAF in both the cytoplasm and membranes. Phosphorylation at Ser-259 impairs its membrane accumulation. Recruited to the cell membrane by the active Ras protein. Phosphorylation at Ser-338 and Ser-339 by PAK1 is required for its mitochondrial localization. Retinoic acid-induced Ser-621 phosphorylated form of RAF1 is predominantly localized at the nucleus (By similarity)"
+                }
+              ]
+            },
+            "subcellularLocations": [
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250"
+                    }
+                  ],
+                  "value": "Cytoplasm",
+                  "id": "SL-0086"
+                }
+              },
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250"
+                    }
+                  ],
+                  "value": "Cell membrane",
+                  "id": "SL-0039"
+                }
+              },
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250"
+                    }
+                  ],
+                  "value": "Mitochondrion",
+                  "id": "SL-0173"
+                }
+              },
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250"
+                    }
+                  ],
+                  "value": "Nucleus",
+                  "id": "SL-0191"
+                }
+              }
+            ]
+          },
+          {
+            "commentType": "ALTERNATIVE PRODUCTS",
+            "events": [
+              "Alternative splicing"
+            ],
+            "isoforms": [
+              {
+                "name": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000269",
+                      "source": "PubMed",
+                      "id": "16305752"
+                    }
+                  ],
+                  "value": "1"
+                },
+                "isoformIds": [
+                  "A7E3S4-1"
+                ],
+                "isoformSequenceStatus": "Displayed"
+              },
+              {
+                "name": {
+                  "value": "2"
+                },
+                "isoformIds": [
+                  "A7E3S4-2"
+                ],
+                "sequenceIds": [
+                  "VSP_052844"
+                ],
+                "isoformSequenceStatus": "Described"
+              }
+            ]
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P04049"
+                  }
+                ],
+                "value": "Phosphorylation at Thr-269, Ser-338, Tyr-341, Thr-491 and Ser-494 results in its activation. Phosphorylation at Ser-29, Ser-43, Ser-289, Ser-296, Ser-301 and Ser-642 by MAPK1/ERK2 results in its inactivation. Phosphorylation at Ser-259 induces the interaction with YWHAZ and inactivates kinase activity. Dephosphorylation of Ser-259 by the SHOC2-MRAS-PP1c (SMP) complex consisting of SHOC2, GTP-bound M-Ras/MRAS and the catalytic subunit of protein phosphatase 1 (PPP1CA, PPP1CB or PPP1CC); this relieves inactivation and stimulates kinase activity (By similarity). Phosphorylation at Ser-338 by PAK1 and PAK5 and Ser-339 by PAK1 is required for its mitochondrial localization (By similarity). Phosphorylation at Ser-621 in response to growth factor treatment stabilizes the protein, possibly by preventing proteasomal degradation. Phosphorylation at Ser-289, Ser-296, Ser-301, Ser-338 and Ser-621 are somehow linked to the methylation potential of cells. Treatment of cells with HGF in the presence of the methylation inhibitor 5'-methylthioadenosine (MTA) results in increased phosphorylation at Ser-338 and Ser-621 and decreased phosphorylation at Ser-296, Ser-301 and Ser-338. Dephosphorylation at Ser-338 by PPP5C results in a decreased of activity (By similarity)"
+              }
+            ],
+            "commentType": "PTM"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P04049"
+                  }
+                ],
+                "value": "Methylated at Arg-563 in response to EGF treatment. This modification leads to destabilization of the protein, possibly through proteasomal degradation"
+              }
+            ],
+            "commentType": "PTM"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000255"
+                  }
+                ],
+                "value": "Belongs to the protein kinase superfamily. TKL Ser/Thr protein kinase family. RAF subfamily"
+              }
+            ],
+            "commentType": "SIMILARITY"
+          }
+        ],
+        "features": [
+          {
+            "type": "Chain",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 648,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "RAF proto-oncogene serine/threonine-protein kinase",
+            "featureId": "PRO_0000348937"
+          },
+          {
+            "type": "Domain",
+            "location": {
+              "start": {
+                "value": 56,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 131,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "RBD",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00262"
+              }
+            ]
+          },
+          {
+            "type": "Domain",
+            "location": {
+              "start": {
+                "value": 349,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 609,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Protein kinase",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00159"
+              }
+            ]
+          },
+          {
+            "type": "Zinc finger",
+            "location": {
+              "start": {
+                "value": 138,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 184,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phorbol-ester/DAG-type",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00226"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 218,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 335,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 331,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 349,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Interaction with PEBP1/RKIP",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 241,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 252,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Low complexity",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 253,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 262,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Polar residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 275,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 285,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Basic and acidic residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 286,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 302,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Low complexity",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Active site",
+            "location": {
+              "start": {
+                "value": 468,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 468,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Proton acceptor",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              },
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00159"
+              },
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU10027"
+              }
+            ]
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 139,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 139,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:29105"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ],
+            "ligand": {
+              "name": "Zn(2+)",
+              "id": "ChEBI:CHEBI:29105",
+              "label": "1"
+            }
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 152,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 152,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:29105"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ],
+            "ligand": {
+              "name": "Zn(2+)",
+              "id": "ChEBI:CHEBI:29105",
+              "label": "2"
+            }
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 155,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 155,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:29105"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ],
+            "ligand": {
+              "name": "Zn(2+)",
+              "id": "ChEBI:CHEBI:29105",
+              "label": "2"
+            }
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 165,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 165,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:29105"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ],
+            "ligand": {
+              "name": "Zn(2+)",
+              "id": "ChEBI:CHEBI:29105",
+              "label": "1"
+            }
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 168,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 168,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:29105"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ],
+            "ligand": {
+              "name": "Zn(2+)",
+              "id": "ChEBI:CHEBI:29105",
+              "label": "1"
+            }
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 173,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 173,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:29105"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ],
+            "ligand": {
+              "name": "Zn(2+)",
+              "id": "ChEBI:CHEBI:29105",
+              "label": "2"
+            }
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 176,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 176,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:29105"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ],
+            "ligand": {
+              "name": "Zn(2+)",
+              "id": "ChEBI:CHEBI:29105",
+              "label": "2"
+            }
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 184,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 184,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:29105"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ],
+            "ligand": {
+              "name": "Zn(2+)",
+              "id": "ChEBI:CHEBI:29105",
+              "label": "1"
+            }
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 355,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 363,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:30616"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P12931"
+              },
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00159"
+              }
+            ],
+            "ligand": {
+              "name": "ATP",
+              "id": "ChEBI:CHEBI:30616"
+            }
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 375,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 375,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:30616"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P12931"
+              },
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00159"
+              }
+            ],
+            "ligand": {
+              "name": "ATP",
+              "id": "ChEBI:CHEBI:30616"
+            }
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 29,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 29,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by MAPK1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "Q99N57"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 43,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 43,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by PKA and MAPK1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 233,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 233,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by PKA",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 252,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 252,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 259,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 259,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by PKA, PKC and PKB/AKT1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 269,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 269,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine; by PKA",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 289,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 289,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by MAPK1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 296,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 296,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by MAPK1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "Q99N57"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 301,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 301,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by MAPK1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 338,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 338,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by PAK1, PAK2, PAK3 and PAK5",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 339,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 339,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by PAK1, PAK2 and PAK3",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 340,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 340,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphotyrosine; by SRC",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 341,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 341,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphotyrosine; by SRC",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 471,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 471,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 491,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 491,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 494,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 494,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 497,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 497,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by PKC",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 499,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 499,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by PKC",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 563,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 563,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Symmetric dimethylarginine; by PRMT5",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 621,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 621,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 642,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 642,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by MAPK1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04049"
+              }
+            ]
+          },
+          {
+            "type": "Alternative sequence",
+            "location": {
+              "start": {
+                "value": 278,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 278,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in isoform 2",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000303",
+                "source": "Reference",
+                "id": "Ref.2"
+              }
+            ],
+            "featureId": "VSP_052844",
+            "alternativeSequence": {
+              "originalSequence": "E",
+              "alternativeSequences": [
+                "ENNSLNASPRAWSRRFCVRGR"
+              ]
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "id": "KW-0025",
+            "category": "Coding sequence diversity",
+            "name": "Alternative splicing"
+          },
+          {
+            "id": "KW-0067",
+            "category": "Ligand",
+            "name": "ATP-binding"
+          },
+          {
+            "id": "KW-1003",
+            "category": "Cellular component",
+            "name": "Cell membrane"
+          },
+          {
+            "id": "KW-0963",
+            "category": "Cellular component",
+            "name": "Cytoplasm"
+          },
+          {
+            "id": "KW-0418",
+            "category": "Molecular function",
+            "name": "Kinase"
+          },
+          {
+            "id": "KW-0472",
+            "category": "Cellular component",
+            "name": "Membrane"
+          },
+          {
+            "id": "KW-0479",
+            "category": "Ligand",
+            "name": "Metal-binding"
+          },
+          {
+            "id": "KW-0488",
+            "category": "PTM",
+            "name": "Methylation"
+          },
+          {
+            "id": "KW-0496",
+            "category": "Cellular component",
+            "name": "Mitochondrion"
+          },
+          {
+            "id": "KW-0547",
+            "category": "Ligand",
+            "name": "Nucleotide-binding"
+          },
+          {
+            "id": "KW-0539",
+            "category": "Cellular component",
+            "name": "Nucleus"
+          },
+          {
+            "id": "KW-0597",
+            "category": "PTM",
+            "name": "Phosphoprotein"
+          },
+          {
+            "id": "KW-0656",
+            "category": "Disease",
+            "name": "Proto-oncogene"
+          },
+          {
+            "id": "KW-1185",
+            "category": "Technical term",
+            "name": "Reference proteome"
+          },
+          {
+            "id": "KW-0723",
+            "category": "Molecular function",
+            "name": "Serine/threonine-protein kinase"
+          },
+          {
+            "id": "KW-0808",
+            "category": "Molecular function",
+            "name": "Transferase"
+          },
+          {
+            "id": "KW-0862",
+            "category": "Ligand",
+            "name": "Zinc"
+          },
+          {
+            "id": "KW-0863",
+            "category": "Domain",
+            "name": "Zinc-finger"
+          }
+        ],
+        "references": [
+          {
+            "referenceNumber": 1,
+            "citation": {
+              "id": "16305752",
+              "citationType": "journal article",
+              "authors": [
+                "Harhay G.P.",
+                "Sonstegard T.S.",
+                "Keele J.W.",
+                "Heaton M.P.",
+                "Clawson M.L.",
+                "Snelling W.M.",
+                "Wiedmann R.T.",
+                "Van Tassell C.P.",
+                "Smith T.P.L."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "16305752"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1186/1471-2164-6-166"
+                }
+              ],
+              "title": "Characterization of 954 bovine full-CDS cDNA sequences.",
+              "publicationDate": "2005",
+              "journal": "BMC Genomics",
+              "firstPage": "166",
+              "lastPage": "166",
+              "volume": "6"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA] (ISOFORM 1)"
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              },
+              {
+                "evidenceCode": "ECO:0000312",
+                "source": "EMBL",
+                "id": "ABS45011.1"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 2,
+            "citation": {
+              "id": "CI-EV3I18PCOI9U1",
+              "citationType": "submission",
+              "authoringGroup": [
+                "NIH - Mammalian Gene Collection (MGC) project"
+              ],
+              "publicationDate": "JUL-2007",
+              "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA] (ISOFORM 2)"
+            ],
+            "referenceComments": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000312",
+                    "source": "EMBL",
+                    "id": "AAI51320.1"
+                  }
+                ],
+                "value": "Hereford",
+                "type": "STRAIN"
+              },
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000312",
+                    "source": "EMBL",
+                    "id": "AAI51320.1"
+                  }
+                ],
+                "value": "Heart ventricle",
+                "type": "TISSUE"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              },
+              {
+                "evidenceCode": "ECO:0000312",
+                "source": "EMBL",
+                "id": "AAI51320.1"
+              }
+            ]
+          }
+        ],
+        "uniProtKBCrossReferences": [
+          {
+            "database": "EMBL",
+            "id": "BT030695",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ABS45011.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "BC151319",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "AAI51320.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "RefSeq",
+            "id": "NP_001095975.1",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "NM_001102505.1"
+              }
+            ],
+            "isoformId": "A7E3S4-2"
+          },
+          {
+            "database": "RefSeq",
+            "id": "XP_024838494.1",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "XM_024982726.2"
+              }
+            ],
+            "isoformId": "A7E3S4-2"
+          },
+          {
+            "database": "RefSeq",
+            "id": "XP_024838495.1",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "XM_024982727.2"
+              }
+            ],
+            "isoformId": "A7E3S4-1"
+          },
+          {
+            "database": "RefSeq",
+            "id": "XP_024838496.1",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "XM_024982728.2"
+              }
+            ],
+            "isoformId": "A7E3S4-1"
+          },
+          {
+            "database": "RefSeq",
+            "id": "XP_024838497.1",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "XM_024982729.2"
+              }
+            ],
+            "isoformId": "A7E3S4-1"
+          },
+          {
+            "database": "RefSeq",
+            "id": "XP_059735658.1",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "XM_059879675.1"
+              }
+            ],
+            "isoformId": "A7E3S4-2"
+          },
+          {
+            "database": "AlphaFoldDB",
+            "id": "A7E3S4",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "BMRB",
+            "id": "A7E3S4",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "SMR",
+            "id": "A7E3S4",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "FunCoup",
+            "id": "A7E3S4",
+            "properties": [
+              {
+                "key": "Number of interactors",
+                "value": "4044"
+              }
+            ]
+          },
+          {
+            "database": "IntAct",
+            "id": "A7E3S4",
+            "properties": [
+              {
+                "key": "Interactions",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "STRING",
+            "id": "9913.ENSBTAP00000005930",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "GlyGen",
+            "id": "A7E3S4",
+            "properties": [
+              {
+                "key": "glycosylation",
+                "value": "1 site"
+              }
+            ]
+          },
+          {
+            "database": "PaxDb",
+            "id": "9913-ENSBTAP00000005930",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Ensembl",
+            "id": "ENSBTAT00000005930.6",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSBTAP00000005930.6"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSBTAG00000045748.4"
+              }
+            ],
+            "isoformId": "A7E3S4-2"
+          },
+          {
+            "database": "Ensembl",
+            "id": "ENSBTAT00000054270.4",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSBTAP00000048678.3"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSBTAG00000045748.4"
+              }
+            ],
+            "isoformId": "A7E3S4-1"
+          },
+          {
+            "database": "Ensembl",
+            "id": "ENSBTAT00085019788",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSBTAP00085008352"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSBTAG00085008508"
+              }
+            ]
+          },
+          {
+            "database": "Ensembl",
+            "id": "ENSBTAT00090055612",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSBTAP00090029057"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSBTAG00090026434"
+              }
+            ]
+          },
+          {
+            "database": "GeneID",
+            "id": "521196",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "KEGG",
+            "id": "bta:521196",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "CTD",
+            "id": "5894",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "VEuPathDB",
+            "id": "HostDB:ENSBTAG00000045748",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "eggNOG",
+            "id": "KOG0193",
+            "properties": [
+              {
+                "key": "ToxonomicScope",
+                "value": "Eukaryota"
+              }
+            ]
+          },
+          {
+            "database": "GeneTree",
+            "id": "ENSGT00940000156084",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "InParanoid",
+            "id": "A7E3S4",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OrthoDB",
+            "id": "774951at2759",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Proteomes",
+            "id": "UP000009136",
+            "properties": [
+              {
+                "key": "Component",
+                "value": "Chromosome 22"
+              }
+            ]
+          },
+          {
+            "database": "Bgee",
+            "id": "ENSBTAG00000045748",
+            "properties": [
+              {
+                "key": "ExpressionPatterns",
+                "value": "Expressed in neutrophil and 105 other cell types or tissues"
+              }
+            ]
+          },
+          {
+            "database": "ExpressionAtlas",
+            "id": "A7E3S4",
+            "properties": [
+              {
+                "key": "ExpressionPatterns",
+                "value": "baseline"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005737",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:cytoplasm"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005829",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:cytosol"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:Ensembl"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005794",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:Golgi apparatus"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:Ensembl"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005739",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:mitochondrion"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:UniProtKB-SubCell"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005634",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:nucleus"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:UniProtKB-SubCell"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005886",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:plasma membrane"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0031143",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:pseudopodium"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:Ensembl"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:1902554",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:serine/threonine protein kinase complex"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:Ensembl"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0010856",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:adenylate cyclase activator activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:Ensembl"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005524",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:ATP binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:InterPro"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0019899",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:enzyme binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:Ensembl"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0042802",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:identical protein binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:Ensembl"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0004672",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:protein kinase activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0106310",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:protein serine kinase activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:RHEA"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0004674",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:protein serine/threonine kinase activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:UniProtKB-EC"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0038112",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:interleukin-8-mediated signaling pathway"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:Ensembl"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000165",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:MAPK cascade"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:Ensembl"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0043066",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:negative regulation of apoptotic process"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:Ensembl"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0008285",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:negative regulation of cell population proliferation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:Ensembl"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0031333",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:negative regulation of protein-containing complex assembly"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:Ensembl"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0043410",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of MAPK cascade"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:Ensembl"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0007265",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:Ras protein signal transduction"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "CDD",
+            "id": "cd20870",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "C1_A_C-Raf"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "CDD",
+            "id": "cd17135",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "RBD_CRAF"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "CDD",
+            "id": "cd14149",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "STKc_C-Raf"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "3.10.20.90:FF:000015",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "B-Raf proto-oncogene serine/threonine-protein kinase"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "3.30.200.20:FF:000024",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "B-Raf proto-oncogene serine/threonine-protein kinase"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "3.30.60.20:FF:000004",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "B-Raf proto-oncogene serine/threonine-protein kinase"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "1.10.510.10:FF:000036",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "RAF proto-oncogene serine/threonine-protein kinase"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "3.30.60.20",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "-"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "3.10.20.90",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Phosphatidylinositol 3-kinase Catalytic Subunit, Chain A, domain 1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "3.30.200.20",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Phosphorylase Kinase, domain 1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "1.10.510.10",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Transferase(Phosphotransferase) domain 1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR046349",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "C1-like_sf"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR020454",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "DAG/PE-bd"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR011009",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Kinase-like_dom_sf"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR002219",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PKC_DAG/PE"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR000719",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Prot_kinase_dom"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR017441",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Protein_kinase_ATP_BS"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR003116",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "RBD_dom"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR001245",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Ser-Thr/Tyr_kinase_cat_dom"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR008271",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Ser/Thr_kinase_AS"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR051681",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Ser/Thr_Kinases-Pseudokinases"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR029071",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Ubiquitin-like_domsf"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR44329:SF22",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "RAF PROTO-ONCOGENE SERINE_THREONINE-PROTEIN KINASE"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR44329",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "SERINE/THREONINE-PROTEIN KINASE TNNI3K-RELATED"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF00130",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "C1_1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF07714",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PK_Tyr_Ser-Thr"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF02196",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "RBD"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PRINTS",
+            "id": "PR00008",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "DAGPEDOMAIN"
+              }
+            ]
+          },
+          {
+            "database": "SMART",
+            "id": "SM00109",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "C1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SMART",
+            "id": "SM00455",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "RBD"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SMART",
+            "id": "SM00220",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "S_TKc"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF57889",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Cysteine-rich domain"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF56112",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Protein kinase-like (PK-like)"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF54236",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Ubiquitin-like"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS00107",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PROTEIN_KINASE_ATP"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS50011",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PROTEIN_KINASE_DOM"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS00108",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PROTEIN_KINASE_ST"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS50898",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "RBD"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS00479",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "ZF_DAG_PE_1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS50081",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "ZF_DAG_PE_2"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          }
+        ],
+        "sequence": {
+          "value": "MEHIQGAWKTISNGFGFKDTVFDGTSCISPTIVQQFGYQRRASDDGKLTDPSKTSNTIRVFLPNKQRTVVNVRNGMSLHDCLMKALKVRGLQPECCAVFRLLHEHKGKKARLDWNTDAASLIGEELQVDFLDHVPLTTHNFARKTFLKLAFCDICQKFLLNGFRCQTCGYKFHEHCSTKVPTMCVDWSNIRQLLLFPNSTVGDGGVPALPSLTMRRMRESVSRIPPGSQHRYSTPHAFTFSASSPSSEGSLSQRQRSTSTPNVHMVSATLPVDSRMIEDAIRSHSESGSPSALSSSPNNLSPTGWSQPKTPAPAQRERAPGSSTQEKNKIRPRGQRDSSYYWEIEASEVMLSTRIGSGSFGTVYKGKWHGDVAVKILKVVDPTPEQFQAFRNEVAVLRKTRHVNILLFMGYMTKDNLAIVTQWCEGSSLYKHLHVQETKFQMFQLIDIARQTAQGMDYLHAKNIIHRDMKSNNIFLHEGLTVKIGDFGLATVKSRWSGSQQVEQPTGSILWMAPEVIRMQDNNPFSFQSDVYSYGIVLYELMTGELPYSHINNRDQIIFMVGRGYASPDLSKLYKNCPKAMKRLVADCVKKVKEERPLFPQILSSIELLQHSLPKINRSASEPSLHRAAHTEDINACTLTTSPRLPVF",
+          "length": 648,
+          "molWeight": 72874,
+          "crc64": "283F6CEBFD9274E4",
+          "md5": "F008A124BA356F2EC77131C3A19913A7"
+        },
+        "extraAttributes": {
+          "countByCommentType": {
+            "FUNCTION": 1,
+            "CATALYTIC ACTIVITY": 2,
+            "COFACTOR": 1,
+            "ACTIVITY REGULATION": 1,
+            "SUBUNIT": 1,
+            "SUBCELLULAR LOCATION": 1,
+            "ALTERNATIVE PRODUCTS": 2,
+            "PTM": 2,
+            "SIMILARITY": 1
+          },
+          "countByFeatureType": {
+            "Chain": 1,
+            "Domain": 2,
+            "Zinc finger": 1,
+            "Region": 2,
+            "Compositional bias": 4,
+            "Active site": 1,
+            "Binding site": 10,
+            "Modified residue": 21,
+            "Alternative sequence": 1
+          },
+          "uniParcId": "UPI0001591F3E"
+        }
+      }
+    ]
+  }
+}

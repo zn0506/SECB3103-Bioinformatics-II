@@ -1,0 +1,1030 @@
+{
+  "retrieved_utc": "2026-12-09T13:18:34.369401+00:00",
+  "url": "https://rest.uniprot.org/uniprotkb/search",
+  "params": {
+    "query": "(gene_exact:JUN) AND (organism_id:9031) AND (reviewed:true)",
+    "format": "json",
+    "size": 100
+  },
+  "response": {
+    "results": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P18870",
+        "uniProtkbId": "JUN_CHICK",
+        "entryAudit": {
+          "firstPublicDate": "1990-11-01",
+          "lastAnnotationUpdateDate": "2026-11-04",
+          "lastSequenceUpdateDate": "2005-11-22",
+          "entryVersion": 171,
+          "sequenceVersion": 2
+        },
+        "annotationScore": 4.0,
+        "organism": {
+          "scientificName": "Gallus gallus",
+          "commonName": "Chicken",
+          "taxonId": 9031,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Archelosauria",
+            "Archosauria",
+            "Dinosauria",
+            "Saurischia",
+            "Theropoda",
+            "Coelurosauria",
+            "Aves",
+            "Neognathae",
+            "Galloanserae",
+            "Galliformes",
+            "Phasianidae",
+            "Phasianinae",
+            "Gallus"
+          ]
+        },
+        "proteinExistence": "1: Evidence at protein level",
+        "proteinDescription": {
+          "recommendedName": {
+            "fullName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000305"
+                }
+              ],
+              "value": "Transcription factor Jun"
+            }
+          },
+          "alternativeNames": [
+            {
+              "fullName": {
+                "value": "Proto-oncogene c-Jun"
+              }
+            },
+            {
+              "fullName": {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000305"
+                  }
+                ],
+                "value": "Transcription factor AP-1 subunit Jun"
+              }
+            }
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "JUN"
+            }
+          }
+        ],
+        "comments": [
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P05412"
+                  }
+                ],
+                "value": "Transcription factor that recognizes and binds to the enhancer heptamer motif 5'-TGA[CG]TCA-3'. May be involved in activated KRAS-mediated transcriptional activation of USP28. May bind to the USP28 promoter"
+              }
+            ],
+            "commentType": "FUNCTION"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "7769661"
+                  }
+                ],
+                "value": "Interacts with FOS to form a dimer. Interacts with Gallid herpesvirus 2 MEQ protein"
+              }
+            ],
+            "commentType": "SUBUNIT"
+          },
+          {
+            "commentType": "INTERACTION",
+            "interactions": [
+              {
+                "interactantOne": {
+                  "uniProtKBAccession": "P18870",
+                  "intActId": "EBI-445826"
+                },
+                "interactantTwo": {
+                  "uniProtKBAccession": "Q9DGW5",
+                  "geneName": "MDV005",
+                  "intActId": "EBI-10889526"
+                },
+                "numberOfExperiments": 5,
+                "organismDiffer": true
+              },
+              {
+                "interactantOne": {
+                  "uniProtKBAccession": "P18870",
+                  "intActId": "EBI-445826"
+                },
+                "interactantTwo": {
+                  "uniProtKBAccession": "Q77Q71",
+                  "geneName": "R-LORF7",
+                  "intActId": "EBI-10766689"
+                },
+                "numberOfExperiments": 2,
+                "organismDiffer": true
+              }
+            ]
+          },
+          {
+            "commentType": "SUBCELLULAR LOCATION",
+            "subcellularLocations": [
+              {
+                "location": {
+                  "value": "Nucleus",
+                  "id": "SL-0191"
+                }
+              }
+            ]
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000305"
+                  }
+                ],
+                "value": "Belongs to the bZIP family. Jun subfamily"
+              }
+            ],
+            "commentType": "SIMILARITY"
+          },
+          {
+            "commentType": "SEQUENCE CAUTION",
+            "sequenceCautionType": "Erroneous initiation",
+            "sequence": "AAA48927.1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ]
+          }
+        ],
+        "features": [
+          {
+            "type": "Chain",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 314,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Transcription factor Jun",
+            "featureId": "PRO_0000076433"
+          },
+          {
+            "type": "Domain",
+            "location": {
+              "start": {
+                "value": 235,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 298,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "bZIP",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00978"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 235,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 262,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Basic motif",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00978"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 263,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 291,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Leucine-zipper",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00978"
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          {
+            "id": "KW-0010",
+            "category": "Molecular function",
+            "name": "Activator"
+          },
+          {
+            "id": "KW-0238",
+            "category": "Molecular function",
+            "name": "DNA-binding"
+          },
+          {
+            "id": "KW-0539",
+            "category": "Cellular component",
+            "name": "Nucleus"
+          },
+          {
+            "id": "KW-0656",
+            "category": "Disease",
+            "name": "Proto-oncogene"
+          },
+          {
+            "id": "KW-1185",
+            "category": "Technical term",
+            "name": "Reference proteome"
+          },
+          {
+            "id": "KW-0804",
+            "category": "Biological process",
+            "name": "Transcription"
+          },
+          {
+            "id": "KW-0805",
+            "category": "Biological process",
+            "name": "Transcription regulation"
+          }
+        ],
+        "references": [
+          {
+            "referenceNumber": 1,
+            "citation": {
+              "id": "2577867",
+              "citationType": "journal article",
+              "authors": [
+                "Nishimura T.",
+                "Vogt P.K."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "2577867"
+                }
+              ],
+              "title": "The avian cellular homolog of the oncogene jun.",
+              "publicationDate": "1988",
+              "journal": "Oncogene",
+              "firstPage": "659",
+              "lastPage": "663",
+              "volume": "3"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [GENOMIC DNA]"
+            ],
+            "referenceComments": [
+              {
+                "value": "Fibroblast",
+                "type": "TISSUE"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 2,
+            "citation": {
+              "id": "7769661",
+              "citationType": "journal article",
+              "authors": [
+                "Qian Z.",
+                "Brunovskis P.",
+                "Rauscher F. III",
+                "Lee L.",
+                "Kung H.J."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "7769661"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1128/jvi.69.7.4037-4044.1995"
+                }
+              ],
+              "title": "Transactivation activity of Meq, a Marek's disease herpesvirus bZIP protein persistently expressed in latently infected transformed T cells.",
+              "publicationDate": "1995",
+              "journal": "J. Virol.",
+              "firstPage": "4037",
+              "lastPage": "4044",
+              "volume": "69"
+            },
+            "referencePositions": [
+              "INTERACTION WITH GAHV-2 MEQ"
+            ]
+          }
+        ],
+        "uniProtKBCrossReferences": [
+          {
+            "database": "EMBL",
+            "id": "M57467",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "AAA48927.1"
+              },
+              {
+                "key": "Status",
+                "value": "ALT_INIT"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "Genomic_DNA"
+              }
+            ]
+          },
+          {
+            "database": "PIR",
+            "id": "I50373",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "I50373"
+              }
+            ]
+          },
+          {
+            "database": "RefSeq",
+            "id": "NP_001026460.2",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "NM_001031289.2"
+              }
+            ]
+          },
+          {
+            "database": "AlphaFoldDB",
+            "id": "P18870",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "SMR",
+            "id": "P18870",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "ELM",
+            "id": "P18870",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "FunCoup",
+            "id": "P18870",
+            "properties": [
+              {
+                "key": "Number of interactors",
+                "value": "1407"
+              }
+            ]
+          },
+          {
+            "database": "IntAct",
+            "id": "P18870",
+            "properties": [
+              {
+                "key": "Interactions",
+                "value": "3"
+              }
+            ]
+          },
+          {
+            "database": "STRING",
+            "id": "9031.ENSGALP00000037247",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "ChEMBL",
+            "id": "CHEMBL1075084",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PaxDb",
+            "id": "9031-ENSGALP00000037247",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "GeneID",
+            "id": "424673",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "KEGG",
+            "id": "gga:424673",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "CTD",
+            "id": "3725",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "VEuPathDB",
+            "id": "HostDB:geneid_424673",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "eggNOG",
+            "id": "KOG0837",
+            "properties": [
+              {
+                "key": "ToxonomicScope",
+                "value": "Eukaryota"
+              }
+            ]
+          },
+          {
+            "database": "InParanoid",
+            "id": "P18870",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OMA",
+            "id": "AFSQHDT",
+            "properties": [
+              {
+                "key": "Fingerprint",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OrthoDB",
+            "id": "2187714at2759",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PhylomeDB",
+            "id": "P18870",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-GGA-437986",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Activated TAK1 mediates Jun kinases (JNK) phosphorylation and activation"
+              }
+            ]
+          },
+          {
+            "database": "PRO",
+            "id": "PR:P18870",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Proteomes",
+            "id": "UP000000539",
+            "properties": [
+              {
+                "key": "Component",
+                "value": "Unassembled WGS sequence"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005634",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:nucleus"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:AgBase"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "14610205"
+              },
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "16203997"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005667",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:transcription regulator complex"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000981",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:DNA-binding transcription factor activity, RNA polymerase II-specific"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000978",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:RNA polymerase II cis-regulatory region sequence-specific DNA binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000976",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:transcription cis-regulatory region binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0043923",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:host-mediated activation of viral transcription"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:AgBase"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "14610205"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0045944",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of transcription by RNA polymerase II"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0051726",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:regulation of cell cycle"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0042127",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:regulation of cell population proliferation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0048545",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:response to steroid hormone"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "CDD",
+            "id": "cd14696",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "bZIP_Jun"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "1.20.5.170:FF:000012",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Putative transcription factor AP-1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "1.20.5.170",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "-"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR050946",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "AP-1_TF_bZIP"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR004827",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "bZIP"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR046347",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "bZIP_sf"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR005643",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "JNK"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR002112",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Leuzip_Jun"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR008917",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "TF_DNA-bd_sf"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR11462",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "JUN TRANSCRIPTION FACTOR-RELATED"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR11462:SF8",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "TRANSCRIPTION FACTOR JUN"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF00170",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "bZIP_1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF03957",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Jun"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PRINTS",
+            "id": "PR00043",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "LEUZIPPRJUN"
+              }
+            ]
+          },
+          {
+            "database": "SMART",
+            "id": "SM00338",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "BRLZ"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF47454",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "A DNA-binding domain in eukaryotic transcription factors"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF57959",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Leucine zipper domain"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS50217",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "BZIP"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS00036",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "BZIP_BASIC"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          }
+        ],
+        "sequence": {
+          "value": "MSAKMEPTFYEDALNASFAPPESGGYGYNNAKVLKQSMTLNLSDAASSLKPHLRNKNADILTSPDVGLLKLASPELERLIIQSSNGLITTTPTPTQFLCPKNVTDEQEGFAEGFVRALAELHNQNTLPSVTSAAQPVSGGMAPVSSMAGGGSFNTSLHSEPPVYANLSNFNPNALNSAPNYNANGMGYAPQHHINPQMPVQHPRLQALKEEPQTVPEMPGETPPLSPIDMESQERIKAERKRMRNRIAASKCRKRKLERIARLEEKVKTLKAQNSELASTANMLREQVAQLKQKVMNHVNSGCQLMLTQQLQTF",
+          "length": 314,
+          "molWeight": 34358,
+          "crc64": "B882DBFACEDDE1B1",
+          "md5": "37F376324F18EEAECA584B501AE3513A"
+        },
+        "extraAttributes": {
+          "countByCommentType": {
+            "FUNCTION": 1,
+            "SUBUNIT": 1,
+            "INTERACTION": 2,
+            "SUBCELLULAR LOCATION": 1,
+            "SIMILARITY": 1,
+            "SEQUENCE CAUTION": 1
+          },
+          "countByFeatureType": {
+            "Chain": 1,
+            "Domain": 1,
+            "Region": 2
+          },
+          "uniParcId": "UPI00005E26B9"
+        }
+      }
+    ]
+  }
+}

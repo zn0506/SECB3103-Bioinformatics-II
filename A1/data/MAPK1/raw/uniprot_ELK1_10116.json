@@ -1,0 +1,6117 @@
+{
+  "retrieved_utc": "2026-12-09T13:18:35.792379+00:00",
+  "url": "https://rest.uniprot.org/uniprotkb/search",
+  "params": {
+    "query": "(gene_exact:ELK1) AND (organism_id:10116) AND (reviewed:true)",
+    "format": "json",
+    "size": 100
+  },
+  "response": {
+    "results": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q9QWS8",
+        "secondaryAccessions": [
+          "O88877"
+        ],
+        "uniProtkbId": "KCNH8_RAT",
+        "entryAudit": {
+          "firstPublicDate": "2002-11-28",
+          "lastAnnotationUpdateDate": "2026-11-04",
+          "lastSequenceUpdateDate": "2002-11-28",
+          "entryVersion": 164,
+          "sequenceVersion": 2
+        },
+        "annotationScore": 5.0,
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "proteinExistence": "2: Evidence at transcript level",
+        "proteinDescription": {
+          "recommendedName": {
+            "fullName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000305"
+                }
+              ],
+              "value": "Voltage-gated delayed rectifier potassium channel KCNH8"
+            }
+          },
+          "alternativeNames": [
+            {
+              "fullName": {
+                "value": "Ether-a-go-go-like potassium channel 3"
+              },
+              "shortNames": [
+                {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000303",
+                      "source": "PubMed",
+                      "id": "9824707"
+                    }
+                  ],
+                  "value": "ELK channel 3"
+                },
+                {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000303",
+                      "source": "PubMed",
+                      "id": "9824707"
+                    }
+                  ],
+                  "value": "RELK3"
+                }
+              ]
+            },
+            {
+              "fullName": {
+                "value": "Potassium voltage-gated channel subfamily H member 8"
+              }
+            },
+            {
+              "fullName": {
+                "value": "Voltage-gated potassium channel subunit Kv12.1"
+              }
+            }
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "RGD",
+                  "id": "2549"
+                }
+              ],
+              "value": "Kcnh8"
+            },
+            "synonyms": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000303",
+                    "source": "PubMed",
+                    "id": "9714851"
+                  }
+                ],
+                "value": "Elk1"
+              },
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000303",
+                    "source": "PubMed",
+                    "id": "9824707"
+                  }
+                ],
+                "value": "Elk3"
+              }
+            ]
+          }
+        ],
+        "comments": [
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "9714851"
+                  }
+                ],
+                "value": "Pore-forming (alpha) subunit of a voltage-gated delayed rectifier potassium channel that mediates outward-rectifying potassium currents (PubMed:9714851). Elicits a slowly activating, non-inactivating and slowly deactivation outwards potassium current at depolarizating voltages from -30 mV to +50mV (PubMed:9714851). Shows no obvious change in the activation rate from different holding potentials (PubMed:9714851). Activation is strongly dependent on the pH of the external solution (PubMed:9714851)"
+              }
+            ],
+            "commentType": "FUNCTION"
+          },
+          {
+            "commentType": "CATALYTIC ACTIVITY",
+            "reaction": {
+              "name": "K(+)(in) = K(+)(out)",
+              "reactionCrossReferences": [
+                {
+                  "database": "Rhea",
+                  "id": "RHEA:29463"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:29103"
+                }
+              ],
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000269",
+                  "source": "PubMed",
+                  "id": "9714851"
+                }
+              ]
+            }
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000305"
+                  }
+                ],
+                "value": "The potassium channel is probably composed of a homo- or heterotetrameric complex of pore-forming alpha subunits that can associate with modulating beta subunits"
+              }
+            ],
+            "commentType": "SUBUNIT"
+          },
+          {
+            "commentType": "SUBCELLULAR LOCATION",
+            "subcellularLocations": [
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000255"
+                    }
+                  ],
+                  "value": "Membrane",
+                  "id": "SL-0162"
+                },
+                "topology": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000255"
+                    }
+                  ],
+                  "value": "Multi-pass membrane protein",
+                  "id": "SL-9909"
+                }
+              }
+            ]
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "10718922"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "11425889"
+                  }
+                ],
+                "value": "Detected in superior cervical, mesenteric and coeliac ganglia (PubMed:11425889). Expressed in brain (piriform cortex, olfactory tubercle, cerebral cortex, hippocampus pyramidial cells and dentate gyrus and basal ganglia of caudate/putamen and accumbens nucleus) (PubMed:11425889). Expressed in pituitary (PubMed:10718922)"
+              }
+            ],
+            "commentType": "TISSUE SPECIFICITY"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000305"
+                  }
+                ],
+                "value": "Belongs to the potassium channel family. H (Eag) (TC 1.A.1.20) subfamily. Kv12.1/KCNH8 sub-subfamily"
+              }
+            ],
+            "commentType": "SIMILARITY"
+          }
+        ],
+        "features": [
+          {
+            "type": "Chain",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 1102,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Voltage-gated delayed rectifier potassium channel KCNH8",
+            "featureId": "PRO_0000054020"
+          },
+          {
+            "type": "Topological domain",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 225,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Cytoplasmic",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Transmembrane",
+            "location": {
+              "start": {
+                "value": 226,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 246,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Helical; Name=Segment S1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Topological domain",
+            "location": {
+              "start": {
+                "value": 247,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 255,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Extracellular",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Transmembrane",
+            "location": {
+              "start": {
+                "value": 256,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 276,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Helical; Name=Segment S2",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Topological domain",
+            "location": {
+              "start": {
+                "value": 277,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 298,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Cytoplasmic",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Transmembrane",
+            "location": {
+              "start": {
+                "value": 299,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 319,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Helical; Name=Segment S3",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Topological domain",
+            "location": {
+              "start": {
+                "value": 320,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 327,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Extracellular",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Transmembrane",
+            "location": {
+              "start": {
+                "value": 328,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 348,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Helical; Voltage-sensor; Name=Segment S4",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Topological domain",
+            "location": {
+              "start": {
+                "value": 349,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 353,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Cytoplasmic",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Transmembrane",
+            "location": {
+              "start": {
+                "value": 354,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 374,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Helical; Name=Segment S5",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Topological domain",
+            "location": {
+              "start": {
+                "value": 375,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 419,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Extracellular",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Intramembrane",
+            "location": {
+              "start": {
+                "value": 420,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 440,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Pore-forming; Name=Segment H5",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Topological domain",
+            "location": {
+              "start": {
+                "value": 441,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 448,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Extracellular",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Transmembrane",
+            "location": {
+              "start": {
+                "value": 449,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 469,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Helical; Name=Segment S6",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Topological domain",
+            "location": {
+              "start": {
+                "value": 470,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 1102,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Cytoplasmic",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Domain",
+            "location": {
+              "start": {
+                "value": 18,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 90,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "PAS"
+          },
+          {
+            "type": "Domain",
+            "location": {
+              "start": {
+                "value": 93,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 145,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "PAC",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00141"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 551,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 668,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "cNMP-binding domain",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00060"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 683,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 744,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 762,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 793,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 818,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 845,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 960,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 983,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Motif",
+            "location": {
+              "start": {
+                "value": 434,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 439,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Selectivity filter",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 710,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 723,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Acidic residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 777,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 793,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Basic and acidic residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 968,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 982,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Basic and acidic residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Glycosylation",
+            "location": {
+              "start": {
+                "value": 320,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 320,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "N-linked (GlcNAc...) asparagine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ],
+            "featureId": ""
+          },
+          {
+            "type": "Glycosylation",
+            "location": {
+              "start": {
+                "value": 409,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 409,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "N-linked (GlcNAc...) asparagine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ],
+            "featureId": ""
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 71,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 71,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 2; CAA07591",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "F",
+              "alternativeSequences": [
+                "L"
+              ]
+            }
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 187,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 187,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 2; CAA07591",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "K",
+              "alternativeSequences": [
+                "N"
+              ]
+            }
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 296,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 296,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 2; CAA07591",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "I",
+              "alternativeSequences": [
+                "T"
+              ]
+            }
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 370,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 370,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 2; CAA07591",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "M",
+              "alternativeSequences": [
+                "I"
+              ]
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "id": "KW-0325",
+            "category": "PTM",
+            "name": "Glycoprotein"
+          },
+          {
+            "id": "KW-0407",
+            "category": "Molecular function",
+            "name": "Ion channel"
+          },
+          {
+            "id": "KW-0406",
+            "category": "Biological process",
+            "name": "Ion transport"
+          },
+          {
+            "id": "KW-0472",
+            "category": "Cellular component",
+            "name": "Membrane"
+          },
+          {
+            "id": "KW-0630",
+            "category": "Ligand",
+            "name": "Potassium"
+          },
+          {
+            "id": "KW-0631",
+            "category": "Molecular function",
+            "name": "Potassium channel"
+          },
+          {
+            "id": "KW-0633",
+            "category": "Biological process",
+            "name": "Potassium transport"
+          },
+          {
+            "id": "KW-1185",
+            "category": "Technical term",
+            "name": "Reference proteome"
+          },
+          {
+            "id": "KW-0812",
+            "category": "Domain",
+            "name": "Transmembrane"
+          },
+          {
+            "id": "KW-1133",
+            "category": "Domain",
+            "name": "Transmembrane helix"
+          },
+          {
+            "id": "KW-0813",
+            "category": "Biological process",
+            "name": "Transport"
+          },
+          {
+            "id": "KW-0851",
+            "category": "Molecular function",
+            "name": "Voltage-gated channel"
+          }
+        ],
+        "references": [
+          {
+            "referenceNumber": 1,
+            "citation": {
+              "id": "9714851",
+              "citationType": "journal article",
+              "authors": [
+                "Shi W.",
+                "Wang H.-S.",
+                "Pan Z.",
+                "Wymore R.S.",
+                "Cohen I.S.",
+                "McKinnon D.",
+                "Dixon J.E."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "9714851"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1111/j.1469-7793.1998.675bg.x"
+                }
+              ],
+              "title": "Cloning of a mammalian elk potassium channel gene and EAG mRNA distribution in rat sympathetic ganglia.",
+              "publicationDate": "1998",
+              "journal": "J. Physiol. (Lond.)",
+              "firstPage": "675",
+              "lastPage": "682",
+              "volume": "511"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [MRNA]",
+              "FUNCTION",
+              "TRANSPORTER ACTIVITY"
+            ]
+          },
+          {
+            "referenceNumber": 2,
+            "citation": {
+              "id": "9824707",
+              "citationType": "journal article",
+              "authors": [
+                "Engeland B.",
+                "Neu A.",
+                "Ludwig J.",
+                "Roeper J.",
+                "Pongs O."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "9824707"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1111/j.1469-7793.1998.647ba.x"
+                }
+              ],
+              "title": "Cloning and functional expression of rat ether-a-go-go-like K+ channel genes.",
+              "publicationDate": "1998",
+              "journal": "J. Physiol. (Lond.)",
+              "firstPage": "647",
+              "lastPage": "654",
+              "volume": "513"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [MRNA] OF 9-379"
+            ],
+            "referenceComments": [
+              {
+                "value": "Brain cortex",
+                "type": "TISSUE"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 3,
+            "citation": {
+              "id": "10718922",
+              "citationType": "journal article",
+              "authors": [
+                "Wulfsen I.",
+                "Hauber H.-P.",
+                "Schiemann D.",
+                "Bauer C.K.",
+                "Schwarz J.R."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "10718922"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1046/j.1365-2826.2000.00447.x"
+                }
+              ],
+              "title": "Expression of mRNA for voltage-dependent and inward-rectifying K channels in GH3/B6 cells and rat pituitary.",
+              "publicationDate": "2000",
+              "journal": "J. Neuroendocrinol.",
+              "firstPage": "263",
+              "lastPage": "272",
+              "volume": "12"
+            },
+            "referencePositions": [
+              "TISSUE SPECIFICITY"
+            ]
+          },
+          {
+            "referenceNumber": 4,
+            "citation": {
+              "id": "11425889",
+              "citationType": "journal article",
+              "authors": [
+                "Saganich M.J.",
+                "Machado E.",
+                "Rudy B."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "11425889"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1523/jneurosci.21-13-04609.2001"
+                }
+              ],
+              "title": "Differential expression of genes encoding subthreshold-operating voltage-gated K+ channels in brain.",
+              "publicationDate": "2001",
+              "journal": "J. Neurosci.",
+              "firstPage": "4609",
+              "lastPage": "4624",
+              "volume": "21"
+            },
+            "referencePositions": [
+              "TISSUE SPECIFICITY"
+            ]
+          }
+        ],
+        "uniProtKBCrossReferences": [
+          {
+            "database": "EMBL",
+            "id": "AF061957",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "AAC61520.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "AJ007632",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "CAA07591.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "PIR",
+            "id": "T17367",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "T17367"
+              }
+            ]
+          },
+          {
+            "database": "RefSeq",
+            "id": "NP_659563.1",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "NM_145095.2"
+              }
+            ]
+          },
+          {
+            "database": "AlphaFoldDB",
+            "id": "Q9QWS8",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "SMR",
+            "id": "Q9QWS8",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "FunCoup",
+            "id": "Q9QWS8",
+            "properties": [
+              {
+                "key": "Number of interactors",
+                "value": "690"
+              }
+            ]
+          },
+          {
+            "database": "STRING",
+            "id": "10116.ENSRNOP00000074122",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "BindingDB",
+            "id": "Q9QWS8",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "GlyCosmos",
+            "id": "Q9QWS8",
+            "properties": [
+              {
+                "key": "glycosylation",
+                "value": "2 sites, No reported glycans"
+              }
+            ]
+          },
+          {
+            "database": "GlyGen",
+            "id": "Q9QWS8",
+            "properties": [
+              {
+                "key": "glycosylation",
+                "value": "3 sites"
+              }
+            ]
+          },
+          {
+            "database": "PhosphoSitePlus",
+            "id": "Q9QWS8",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PaxDb",
+            "id": "10116-ENSRNOP00000074122",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "GeneID",
+            "id": "246325",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "KEGG",
+            "id": "rno:246325",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "AGR",
+            "id": "RGD:2549",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "CTD",
+            "id": "131096",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "RGD",
+            "id": "2549",
+            "properties": [
+              {
+                "key": "GeneName",
+                "value": "Kcnh8"
+              }
+            ]
+          },
+          {
+            "database": "eggNOG",
+            "id": "KOG0498",
+            "properties": [
+              {
+                "key": "ToxonomicScope",
+                "value": "Eukaryota"
+              }
+            ]
+          },
+          {
+            "database": "InParanoid",
+            "id": "Q9QWS8",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OMA",
+            "id": "AAIWNMD",
+            "properties": [
+              {
+                "key": "Fingerprint",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OrthoDB",
+            "id": "49176at9989",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PhylomeDB",
+            "id": "Q9QWS8",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-RNO-1296072",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Voltage gated Potassium channels"
+              }
+            ]
+          },
+          {
+            "database": "PRO",
+            "id": "PR:Q9QWS8",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Proteomes",
+            "id": "UP000002494",
+            "properties": [
+              {
+                "key": "Component",
+                "value": "Unplaced"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005886",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:plasma membrane"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005251",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:delayed rectifier potassium channel activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "9714851"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000978",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:RNA polymerase II cis-regulatory region sequence-specific DNA binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "12740370"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005249",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:voltage-gated potassium channel activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "9714851"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0043066",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:negative regulation of apoptotic process"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "12740370"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0071805",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:potassium ion transmembrane transport"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0006813",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:potassium ion transport"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "9714851"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0042391",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:regulation of membrane potential"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:1904044",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:response to aldosterone"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000270",
+                "source": "PubMed",
+                "id": "29713904"
+              }
+            ]
+          },
+          {
+            "database": "CDD",
+            "id": "cd00038",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "CAP_ED"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "CDD",
+            "id": "cd00130",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAS"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "1.10.1200.260:FF:000002",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Potassium voltage-gated channel subfamily H member 8"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "3.30.450.20:FF:000118",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Potassium voltage-gated channel subfamily H member 8"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "1.10.287.70:FF:000042",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "potassium voltage-gated channel subfamily H member 8"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "2.60.120.10:FF:000014",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Potassium voltage-gated channel, subfamily H (Eag-related), member 4"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "1.10.1200.260",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "-"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "1.10.287.70",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "-"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "2.60.120.10",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Jelly Rolls"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "3.30.450.20",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAS domain"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR000595",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "cNMP-bd_dom"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR018490",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "cNMP-bd_dom_sf"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR005821",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Ion_trans_dom"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR003938",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "K_chnl_volt-dep_EAG/ELK/ERG"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR003950",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "K_chnl_volt-dep_ELK"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR050818",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "KCNH_animal-type"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR001610",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAC"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR000014",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAS"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR000700",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAS-assoc_C"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR035965",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAS-like_dom_sf"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR014710",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "RmlC-like_jellyroll"
+              }
+            ]
+          },
+          {
+            "database": "NCBIfam",
+            "id": "TIGR00229",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "sensory_box"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR10217:SF380",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "POTASSIUM VOLTAGE-GATED CHANNEL SUBFAMILY H MEMBER 8"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR10217",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "VOLTAGE AND LIGAND GATED POTASSIUM CHANNEL"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF00027",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "cNMP_binding"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF00520",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Ion_trans"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF13426",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAS_9"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PRINTS",
+            "id": "PR01463",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "EAGCHANLFMLY"
+              }
+            ]
+          },
+          {
+            "database": "PRINTS",
+            "id": "PR01465",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "ELKCHANNEL"
+              }
+            ]
+          },
+          {
+            "database": "SMART",
+            "id": "SM00100",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "cNMP"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SMART",
+            "id": "SM00086",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAC"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF51206",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "cAMP-binding domain-like"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF55785",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PYP-like sensor domain (PAS domain)"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF81324",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Voltage-gated potassium channels"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS50042",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "CNMP_BINDING_3"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS50113",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAC"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          }
+        ],
+        "sequence": {
+          "value": "MPVMKGLLAPQNTFLDTIATRFDGTHSNFILANAQVAKGFPIVYCSDGFCELAGFARTEVMQKSCSCKFLFGVETNEQLMLQIEKSLEEKVEFKGEIMFYKKNGAPFWCLLDIVPIKNEKGDVVLFLASFKDITDTKVKITSEDKKEDRAKGRSRAGSHFDSARRRSRAVLYHISGHLQRREKNKLKINNNVFVDKPAFPEYKVSDAKKSKFILLHFSTFKAGWDWLILLATFYVAVTVPYNVCFIGNEDLSTTRSTTVSDIAVEILFIIDIILNFRTTYVSKSGQVIFEARSICIHYVTTWFIIDLIAALPFDLLYAFNVTVVSLVHLLKTVRLLRLLRLLQKLDRYSQHSTIVLTLLMSMFALLAHWMACIWYVIGKMEREDNSLLKWEVGWLHELGKRLESPYYGNNTLGGPSIRSAYIAALYFTLSSLTSVGFGNVSANTDAEKIFSICTMLIGALMHALVFGNVTAIIQRMYSRWSLYHTRTKDLKDFIRVHHLPQQLKQRMLEYFQTTWSVNNGIDSNELLKDFPDELRSDITMHLNKEILQLSLFECASRGCLRSLSLHIKTSFCAPGEYLLRQGDALQAIYFVCSGSMEVLKDSMVLAILGKGDLIGANLSIKDQVIKTNADVKALTYCDLQCIILKGLFEVLGLYPEYAHKFVEDIQHDLTYNLREGHESDVISRLSNKSTVPQAEPKGNGSIKKRLPSIVEDEEEEEVEEEETTSLSPIYTRGSSVSHSKKTGSSKSYLGLSLKQLTSGTVPFHSPIRVSSANSPKTKQEADPPNHGTRKEKNLKVQLCSLGTAGTPELSPRIVDGIEDGNSSEETQTFDFGSEQIRPEPRISPSLGESEIGAAFLFIKAEETKQQINKLNSEVTTLTQEVSQLGKDMRSIMQLLENILSPQQPSQFCSLHPTSICPSRESFQTRVSWSAHQPCLHLQANGAHLYHGNVTSDIWSVDPSLVGSNPQRTEAHEQSPVDSELHHSPNLAYSPSHCQVIQEGHLQFLRCISPHSDTTLTPLQSISATLSSSVCSSSETSLHLVLPSRSEEGSITHGPVSSFSLENLPGSWDREGMMSASTEPLENFPVEVVTSTADVKDSKAINV",
+          "length": 1102,
+          "molWeight": 123231,
+          "crc64": "A135CC36E2E7F1A3",
+          "md5": "D929BA0E0A422A3C89EAF2C45816D806"
+        },
+        "extraAttributes": {
+          "countByCommentType": {
+            "FUNCTION": 1,
+            "CATALYTIC ACTIVITY": 1,
+            "SUBUNIT": 1,
+            "SUBCELLULAR LOCATION": 1,
+            "TISSUE SPECIFICITY": 1,
+            "SIMILARITY": 1
+          },
+          "countByFeatureType": {
+            "Chain": 1,
+            "Topological domain": 8,
+            "Transmembrane": 6,
+            "Intramembrane": 1,
+            "Domain": 2,
+            "Region": 5,
+            "Motif": 1,
+            "Compositional bias": 3,
+            "Glycosylation": 2,
+            "Sequence conflict": 4
+          },
+          "uniParcId": "UPI000012DCB0"
+        }
+      },
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "A4GTP4",
+        "uniProtkbId": "ELK1_RAT",
+        "entryAudit": {
+          "firstPublicDate": "2015-10-14",
+          "lastAnnotationUpdateDate": "2026-11-04",
+          "lastSequenceUpdateDate": "2007-04-17",
+          "entryVersion": 139,
+          "sequenceVersion": 1
+        },
+        "annotationScore": 5.0,
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "proteinExistence": "1: Evidence at protein level",
+        "proteinDescription": {
+          "recommendedName": {
+            "fullName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000305"
+                }
+              ],
+              "value": "ETS domain-containing protein Elk-1"
+            }
+          }
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "RGD",
+                  "id": "1598663"
+                }
+              ],
+              "value": "Elk1"
+            }
+          }
+        ],
+        "comments": [
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P19419"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "17156131"
+                  }
+                ],
+                "value": "Transcription factor that binds to purine-rich DNA sequences. Forms a ternary complex with SRF and the ETS and SRF motifs of the serum response element (SRE) on the promoter region of immediate early genes such as FOS and IER2 (By similarity) (PubMed:17156131). Induces target gene transcription upon JNK and MAPK-signaling pathways stimulation (PubMed:17156131)"
+              }
+            ],
+            "commentType": "FUNCTION"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P19419"
+                  }
+                ],
+                "value": "Interacts in its sumoylated form with PIAS2/PIASX which enhances its transcriptional activator activity. Interacts with MAD2L2; the interaction is direct and promotes phosphorylation by the kinases MAPK8 and/or MAPK9. Interacts with POU1F1"
+              }
+            ],
+            "commentType": "SUBUNIT"
+          },
+          {
+            "commentType": "SUBCELLULAR LOCATION",
+            "subcellularLocations": [
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250",
+                      "source": "UniProtKB",
+                      "id": "P19419"
+                    }
+                  ],
+                  "value": "Nucleus",
+                  "id": "SL-0191"
+                }
+              }
+            ]
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P19419"
+                  }
+                ],
+                "value": "Sumoylation represses transcriptional activator activity as it results in recruitment of HDAC2 to target gene promoters which leads to decreased histone acetylation and reduced transactivator activity. It also regulates nuclear retention"
+              }
+            ],
+            "commentType": "PTM"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P19419"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "17156131"
+                  }
+                ],
+                "value": "On mitogenic stimulation, phosphorylated on C-terminal serine and threonine residues by MAPK1. Ser-382 and Ser-388 are the preferred sites for MAPK1. In vitro, phosphorylation by MAPK1 potentiates ternary complex formation with the serum responses factors, SRE and SRF. Also phosphorylated on Ser-382 by MAPK8 and/or MAKP9. Phosphorylation leads to loss of sumoylation and restores transcriptional activator activity. Phosphorylated and activated by CAMK4, MAPK11, MAPK12 and MAPK14 (By similarity). Upon bFGF stimulus, phosphorylated by PAK1 (PubMed:17156131). Phosphorylated by PRP4K at Thr-416; phosphorylation activation ELK1 transcriptional activity (By similarity)"
+              }
+            ],
+            "commentType": "PTM"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000255",
+                    "source": "RuleBase",
+                    "id": "RU004019"
+                  }
+                ],
+                "value": "Belongs to the ETS family"
+              }
+            ],
+            "commentType": "SIMILARITY"
+          }
+        ],
+        "features": [
+          {
+            "type": "Chain",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 427,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "ETS domain-containing protein Elk-1",
+            "featureId": "PRO_0000433929"
+          },
+          {
+            "type": "DNA binding",
+            "location": {
+              "start": {
+                "value": 5,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 86,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "ETS",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00237"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 116,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 146,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 166,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 202,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 226,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 252,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 300,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 350,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 348,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 398,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Sufficient for interaction with MAD2L2",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P19419"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 300,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 310,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Polar residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 323,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 323,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by MAPK1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P19419"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 335,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 335,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine; by MAPK1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P19419"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 352,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 352,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine; by MAPK1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P19419"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 362,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 362,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine; by MAPK1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P19419"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 367,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 367,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine; by MAPK1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P19419"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 382,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 382,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by MAPK1 and MAPK8",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P19419"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 388,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 388,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by MAPK1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P19419"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 416,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 416,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine; by MAPK1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P19419"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 421,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 421,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by MAPK1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P19419"
+              }
+            ]
+          },
+          {
+            "type": "Glycosylation",
+            "location": {
+              "start": {
+                "value": 380,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 380,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "O-linked (GlcNAc) threonine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P19419"
+              }
+            ],
+            "featureId": ""
+          },
+          {
+            "type": "Cross-link",
+            "location": {
+              "start": {
+                "value": 229,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 229,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Glycyl lysine isopeptide (Lys-Gly) (interchain with G-Cter in SUMO)",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P19419"
+              }
+            ]
+          },
+          {
+            "type": "Cross-link",
+            "location": {
+              "start": {
+                "value": 248,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 248,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Glycyl lysine isopeptide (Lys-Gly) (interchain with G-Cter in SUMO)",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P19419"
+              }
+            ]
+          },
+          {
+            "type": "Cross-link",
+            "location": {
+              "start": {
+                "value": 253,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 253,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Glycyl lysine isopeptide (Lys-Gly) (interchain with G-Cter in SUMO)",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P19419"
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          {
+            "id": "KW-0238",
+            "category": "Molecular function",
+            "name": "DNA-binding"
+          },
+          {
+            "id": "KW-0325",
+            "category": "PTM",
+            "name": "Glycoprotein"
+          },
+          {
+            "id": "KW-1017",
+            "category": "PTM",
+            "name": "Isopeptide bond"
+          },
+          {
+            "id": "KW-0539",
+            "category": "Cellular component",
+            "name": "Nucleus"
+          },
+          {
+            "id": "KW-0597",
+            "category": "PTM",
+            "name": "Phosphoprotein"
+          },
+          {
+            "id": "KW-1185",
+            "category": "Technical term",
+            "name": "Reference proteome"
+          },
+          {
+            "id": "KW-0804",
+            "category": "Biological process",
+            "name": "Transcription"
+          },
+          {
+            "id": "KW-0805",
+            "category": "Biological process",
+            "name": "Transcription regulation"
+          },
+          {
+            "id": "KW-0832",
+            "category": "PTM",
+            "name": "Ubl conjugation"
+          }
+        ],
+        "references": [
+          {
+            "referenceNumber": 1,
+            "citation": {
+              "id": "CI-2ESGLBR8CCUBN",
+              "citationType": "submission",
+              "authors": [
+                "Tyan S.-W.",
+                "Tsai M.-C.",
+                "Lin C.-L.",
+                "Ma Y.-L.",
+                "Lee E.H.Y."
+              ],
+              "title": "Serum- and glucocorticoid-inducible kinase 1 regulates zif268 expression through the mediation of SRF and CREB1.",
+              "publicationDate": "FEB-2007",
+              "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [MRNA]"
+            ],
+            "referenceComments": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000312",
+                    "source": "EMBL",
+                    "id": "ABO27185.1"
+                  }
+                ],
+                "value": "Sprague-Dawley",
+                "type": "STRAIN"
+              },
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000312",
+                    "source": "EMBL",
+                    "id": "ABO27185.1"
+                  }
+                ],
+                "value": "Hippocampus",
+                "type": "TISSUE"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 2,
+            "citation": {
+              "id": "15057822",
+              "citationType": "journal article",
+              "authors": [
+                "Gibbs R.A.",
+                "Weinstock G.M.",
+                "Metzker M.L.",
+                "Muzny D.M.",
+                "Sodergren E.J.",
+                "Scherer S.",
+                "Scott G.",
+                "Steffen D.",
+                "Worley K.C.",
+                "Burch P.E.",
+                "Okwuonu G.",
+                "Hines S.",
+                "Lewis L.",
+                "Deramo C.",
+                "Delgado O.",
+                "Dugan-Rocha S.",
+                "Miner G.",
+                "Morgan M.",
+                "Hawes A.",
+                "Gill R.",
+                "Holt R.A.",
+                "Adams M.D.",
+                "Amanatides P.G.",
+                "Baden-Tillson H.",
+                "Barnstead M.",
+                "Chin S.",
+                "Evans C.A.",
+                "Ferriera S.",
+                "Fosler C.",
+                "Glodek A.",
+                "Gu Z.",
+                "Jennings D.",
+                "Kraft C.L.",
+                "Nguyen T.",
+                "Pfannkoch C.M.",
+                "Sitter C.",
+                "Sutton G.G.",
+                "Venter J.C.",
+                "Woodage T.",
+                "Smith D.",
+                "Lee H.-M.",
+                "Gustafson E.",
+                "Cahill P.",
+                "Kana A.",
+                "Doucette-Stamm L.",
+                "Weinstock K.",
+                "Fechtel K.",
+                "Weiss R.B.",
+                "Dunn D.M.",
+                "Green E.D.",
+                "Blakesley R.W.",
+                "Bouffard G.G.",
+                "De Jong P.J.",
+                "Osoegawa K.",
+                "Zhu B.",
+                "Marra M.",
+                "Schein J.",
+                "Bosdet I.",
+                "Fjell C.",
+                "Jones S.",
+                "Krzywinski M.",
+                "Mathewson C.",
+                "Siddiqui A.",
+                "Wye N.",
+                "McPherson J.",
+                "Zhao S.",
+                "Fraser C.M.",
+                "Shetty J.",
+                "Shatsman S.",
+                "Geer K.",
+                "Chen Y.",
+                "Abramzon S.",
+                "Nierman W.C.",
+                "Havlak P.H.",
+                "Chen R.",
+                "Durbin K.J.",
+                "Egan A.",
+                "Ren Y.",
+                "Song X.-Z.",
+                "Li B.",
+                "Liu Y.",
+                "Qin X.",
+                "Cawley S.",
+                "Cooney A.J.",
+                "D'Souza L.M.",
+                "Martin K.",
+                "Wu J.Q.",
+                "Gonzalez-Garay M.L.",
+                "Jackson A.R.",
+                "Kalafus K.J.",
+                "McLeod M.P.",
+                "Milosavljevic A.",
+                "Virk D.",
+                "Volkov A.",
+                "Wheeler D.A.",
+                "Zhang Z.",
+                "Bailey J.A.",
+                "Eichler E.E.",
+                "Tuzun E.",
+                "Birney E.",
+                "Mongin E.",
+                "Ureta-Vidal A.",
+                "Woodwark C.",
+                "Zdobnov E.",
+                "Bork P.",
+                "Suyama M.",
+                "Torrents D.",
+                "Alexandersson M.",
+                "Trask B.J.",
+                "Young J.M.",
+                "Huang H.",
+                "Wang H.",
+                "Xing H.",
+                "Daniels S.",
+                "Gietzen D.",
+                "Schmidt J.",
+                "Stevens K.",
+                "Vitt U.",
+                "Wingrove J.",
+                "Camara F.",
+                "Mar Alba M.",
+                "Abril J.F.",
+                "Guigo R.",
+                "Smit A.",
+                "Dubchak I.",
+                "Rubin E.M.",
+                "Couronne O.",
+                "Poliakov A.",
+                "Huebner N.",
+                "Ganten D.",
+                "Goesele C.",
+                "Hummel O.",
+                "Kreitler T.",
+                "Lee Y.-A.",
+                "Monti J.",
+                "Schulz H.",
+                "Zimdahl H.",
+                "Himmelbauer H.",
+                "Lehrach H.",
+                "Jacob H.J.",
+                "Bromberg S.",
+                "Gullings-Handley J.",
+                "Jensen-Seaman M.I.",
+                "Kwitek A.E.",
+                "Lazar J.",
+                "Pasko D.",
+                "Tonellato P.J.",
+                "Twigger S.",
+                "Ponting C.P.",
+                "Duarte J.M.",
+                "Rice S.",
+                "Goodstadt L.",
+                "Beatson S.A.",
+                "Emes R.D.",
+                "Winter E.E.",
+                "Webber C.",
+                "Brandt P.",
+                "Nyakatura G.",
+                "Adetobi M.",
+                "Chiaromonte F.",
+                "Elnitski L.",
+                "Eswara P.",
+                "Hardison R.C.",
+                "Hou M.",
+                "Kolbe D.",
+                "Makova K.",
+                "Miller W.",
+                "Nekrutenko A.",
+                "Riemer C.",
+                "Schwartz S.",
+                "Taylor J.",
+                "Yang S.",
+                "Zhang Y.",
+                "Lindpaintner K.",
+                "Andrews T.D.",
+                "Caccamo M.",
+                "Clamp M.",
+                "Clarke L.",
+                "Curwen V.",
+                "Durbin R.M.",
+                "Eyras E.",
+                "Searle S.M.",
+                "Cooper G.M.",
+                "Batzoglou S.",
+                "Brudno M.",
+                "Sidow A.",
+                "Stone E.A.",
+                "Payseur B.A.",
+                "Bourque G.",
+                "Lopez-Otin C.",
+                "Puente X.S.",
+                "Chakrabarti K.",
+                "Chatterji S.",
+                "Dewey C.",
+                "Pachter L.",
+                "Bray N.",
+                "Yap V.B.",
+                "Caspi A.",
+                "Tesler G.",
+                "Pevzner P.A.",
+                "Haussler D.",
+                "Roskin K.M.",
+                "Baertsch R.",
+                "Clawson H.",
+                "Furey T.S.",
+                "Hinrichs A.S.",
+                "Karolchik D.",
+                "Kent W.J.",
+                "Rosenbloom K.R.",
+                "Trumbower H.",
+                "Weirauch M.",
+                "Cooper D.N.",
+                "Stenson P.D.",
+                "Ma B.",
+                "Brent M.",
+                "Arumugam M.",
+                "Shteynberg D.",
+                "Copley R.R.",
+                "Taylor M.S.",
+                "Riethman H.",
+                "Mudunuri U.",
+                "Peterson J.",
+                "Guyer M.",
+                "Felsenfeld A.",
+                "Old S.",
+                "Mockrin S.",
+                "Collins F.S."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "15057822"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1038/nature02426"
+                }
+              ],
+              "title": "Genome sequence of the Brown Norway rat yields insights into mammalian evolution.",
+              "publicationDate": "2004",
+              "journal": "Nature",
+              "firstPage": "493",
+              "lastPage": "521",
+              "volume": "428"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]"
+            ],
+            "referenceComments": [
+              {
+                "value": "Brown Norway",
+                "type": "STRAIN"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 3,
+            "citation": {
+              "id": "CI-70VOB8UOSDVQL",
+              "citationType": "submission",
+              "authors": [
+                "Mural R.J.",
+                "Adams M.D.",
+                "Myers E.W.",
+                "Smith H.O.",
+                "Venter J.C."
+              ],
+              "publicationDate": "SEP-2005",
+              "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]"
+            ]
+          },
+          {
+            "referenceNumber": 4,
+            "citation": {
+              "id": "17156131",
+              "citationType": "journal article",
+              "authors": [
+                "Park J.B.",
+                "Kim E.J.",
+                "Yang E.J.",
+                "Seo S.R.",
+                "Chung K.C."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "17156131"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1111/j.1471-4159.2006.04263.x"
+                }
+              ],
+              "title": "JNK- and Rac1-dependent induction of immediate early gene pip92 suppresses neuronal differentiation.",
+              "publicationDate": "2007",
+              "journal": "J. Neurochem.",
+              "firstPage": "555",
+              "lastPage": "566",
+              "volume": "100"
+            },
+            "referencePositions": [
+              "FUNCTION",
+              "PHOSPHORYLATION"
+            ]
+          }
+        ],
+        "uniProtKBCrossReferences": [
+          {
+            "database": "EMBL",
+            "id": "EF429098",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ABO27185.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "AABR07036739",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "-"
+              },
+              {
+                "key": "Status",
+                "value": "NOT_ANNOTATED_CDS"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "Genomic_DNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "CH474009",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "EDL97728.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "Genomic_DNA"
+              }
+            ]
+          },
+          {
+            "database": "RefSeq",
+            "id": "NP_001101529.1",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "NM_001108059.3"
+              }
+            ]
+          },
+          {
+            "database": "RefSeq",
+            "id": "XP_006256676.1",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "XM_006256614.3"
+              }
+            ]
+          },
+          {
+            "database": "AlphaFoldDB",
+            "id": "A4GTP4",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "SMR",
+            "id": "A4GTP4",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "CORUM",
+            "id": "A4GTP4",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "FunCoup",
+            "id": "A4GTP4",
+            "properties": [
+              {
+                "key": "Number of interactors",
+                "value": "1547"
+              }
+            ]
+          },
+          {
+            "database": "STRING",
+            "id": "10116.ENSRNOP00000013522",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "GlyCosmos",
+            "id": "A4GTP4",
+            "properties": [
+              {
+                "key": "glycosylation",
+                "value": "1 site, No reported glycans"
+              }
+            ]
+          },
+          {
+            "database": "GlyGen",
+            "id": "A4GTP4",
+            "properties": [
+              {
+                "key": "glycosylation",
+                "value": "1 site"
+              }
+            ]
+          },
+          {
+            "database": "iPTMnet",
+            "id": "A4GTP4",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PhosphoSitePlus",
+            "id": "A4GTP4",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PaxDb",
+            "id": "10116-ENSRNOP00000013522",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Ensembl",
+            "id": "ENSRNOT00000013522.7",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSRNOP00000013522.3"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSRNOG00000010171.7"
+              }
+            ]
+          },
+          {
+            "database": "Ensembl",
+            "id": "ENSRNOT00055027739",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSRNOP00055022271"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSRNOG00055016359"
+              }
+            ]
+          },
+          {
+            "database": "Ensembl",
+            "id": "ENSRNOT00060033863",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSRNOP00060027736"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSRNOG00060019596"
+              }
+            ]
+          },
+          {
+            "database": "Ensembl",
+            "id": "ENSRNOT00065034184",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSRNOP00065027364"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSRNOG00065020252"
+              }
+            ]
+          },
+          {
+            "database": "GeneID",
+            "id": "314436",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "KEGG",
+            "id": "rno:314436",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "UCSC",
+            "id": "RGD:1598663",
+            "properties": [
+              {
+                "key": "OrganismName",
+                "value": "rat"
+              }
+            ]
+          },
+          {
+            "database": "AGR",
+            "id": "RGD:1598663",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "CTD",
+            "id": "2002",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "RGD",
+            "id": "1598663",
+            "properties": [
+              {
+                "key": "GeneName",
+                "value": "Elk1"
+              }
+            ]
+          },
+          {
+            "database": "eggNOG",
+            "id": "KOG3806",
+            "properties": [
+              {
+                "key": "ToxonomicScope",
+                "value": "Eukaryota"
+              }
+            ]
+          },
+          {
+            "database": "GeneTree",
+            "id": "ENSGT00940000157571",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "HOGENOM",
+            "id": "CLU_036905_0_0_1",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "InParanoid",
+            "id": "A4GTP4",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OMA",
+            "id": "ACDPISQ",
+            "properties": [
+              {
+                "key": "Fingerprint",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OrthoDB",
+            "id": "10067219at2759",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PhylomeDB",
+            "id": "A4GTP4",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PRO",
+            "id": "PR:A4GTP4",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Proteomes",
+            "id": "UP000002494",
+            "properties": [
+              {
+                "key": "Component",
+                "value": "Chromosome X"
+              }
+            ]
+          },
+          {
+            "database": "Bgee",
+            "id": "ENSRNOG00000010171",
+            "properties": [
+              {
+                "key": "ExpressionPatterns",
+                "value": "Expressed in skeletal muscle tissue and 19 other cell types or tissues"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0043679",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:axon terminus"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "9412502"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0030425",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:dendrite"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "16549787"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0031966",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:mitochondrial membrane"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "16549787"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0043025",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:neuronal cell body"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "16549787"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005654",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:nucleoplasm"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005634",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:nucleus"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "12716432"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0003682",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:chromatin binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "18768922"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0001228",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:DNA-binding transcription activator activity, RNA polymerase II-specific"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0003700",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:DNA-binding transcription factor activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000981",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:DNA-binding transcription factor activity, RNA polymerase II-specific"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0003690",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:double-stranded DNA binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "11557580"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0036033",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:mediator complex binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000978",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:RNA polymerase II cis-regulatory region sequence-specific DNA binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "11557580"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0061629",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:RNA polymerase II-specific DNA-binding transcription factor binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:1990837",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:sequence-specific double-stranded DNA binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000976",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:transcription cis-regulatory region binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0140537",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:transcription regulator activator activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0140416",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:transcription regulator inhibitor activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0030154",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:cell differentiation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0071480",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:cellular response to gamma radiation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "17949253"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0071396",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:cellular response to lipid"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "18768922"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0071394",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:cellular response to testosterone stimulus"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000270",
+                "source": "PubMed",
+                "id": "14766003"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0010467",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:gene expression"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0110088",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:hippocampal neuron apoptotic process"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "16549787"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0001889",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:liver development"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0030324",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:lung development"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0045893",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of DNA-templated transcription"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0045944",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of transcription by RNA polymerase II"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:MGI"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "19029245"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0006355",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:regulation of DNA-templated transcription"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0006357",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:regulation of transcription by RNA polymerase II"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0045471",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:response to ethanol"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEP:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000270",
+                "source": "PubMed",
+                "id": "18322102"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0071774",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:response to fibroblast growth factor"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "17156131"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0009416",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:response to light stimulus"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:RGD"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "10383826"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "1.10.10.10:FF:000365",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "ETS domain-containing protein Elk-1 isoform a"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "1.10.10.10",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Winged helix-like DNA-binding domain superfamily/Winged helix DNA-binding domain"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR000418",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Ets_dom"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR046328",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "ETS_fam"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR036388",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "WH-like_DNA-bd_sf"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR036390",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "WH_DNA-bd_sf"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR11849",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "ETS"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR11849:SF178",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "ETS DOMAIN-CONTAINING PROTEIN ELK-1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF00178",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Ets"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PRINTS",
+            "id": "PR00454",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "ETSDOMAIN"
+              }
+            ]
+          },
+          {
+            "database": "SMART",
+            "id": "SM00413",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "ETS"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF46785",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Winged helix' DNA-binding domain"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS00345",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "ETS_DOMAIN_1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS00346",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "ETS_DOMAIN_2"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS50061",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "ETS_DOMAIN_3"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          }
+        ],
+        "sequence": {
+          "value": "MDPSVTLWQFLLQLLREQGNGHIISWTSRDGGEFKLVDAEEVARLWGLRKNKTNMNYDKLSRALRYYYDKNIIRKVSGQKFVYKFVSYPEVAGCSTEDCPPQPEVSVTSAVAMAPATVHSGPGDNATGKPGTPKGAGMTGQGGLARSSRNEYMRSGLYSTFTIQSLQPQPPLHPRPASVLPNTTPAGVPAPPSGSRSTSPNPLEACLEAEEAGLPLQVILTPPEAPNQKSEELSLNPGFGRPQPPEVKVEGPKEELEVTEVGGFSPEAVKAEQEVSPSEGLLARLPAILTENTAQVCGLSTSTTEITQPQKGRKPRDLELPLSPSLLGGQGPERTPGSGTSSGLQAQGPALTPSLLPTHTLTPVLLTPSSLPPSIHFWSTLSPIAPRSPAKLSFQFPSSGSAQVHIPSISVDGLSTPVVLSPGPQKP",
+          "length": 427,
+          "molWeight": 45272,
+          "crc64": "C318C5A55E4785E7",
+          "md5": "8F33E2ADBCF4E2DF95D114EB3CECE7DB"
+        },
+        "extraAttributes": {
+          "countByCommentType": {
+            "FUNCTION": 1,
+            "SUBUNIT": 1,
+            "SUBCELLULAR LOCATION": 1,
+            "PTM": 2,
+            "SIMILARITY": 1
+          },
+          "countByFeatureType": {
+            "Chain": 1,
+            "DNA binding": 1,
+            "Region": 5,
+            "Compositional bias": 1,
+            "Modified residue": 9,
+            "Glycosylation": 1,
+            "Cross-link": 3
+          },
+          "uniParcId": "UPI0000181CC1"
+        }
+      },
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q9R1T9",
+        "secondaryAccessions": [
+          "O89048"
+        ],
+        "uniProtkbId": "KCNH4_RAT",
+        "entryAudit": {
+          "firstPublicDate": "2002-11-28",
+          "lastAnnotationUpdateDate": "2026-11-04",
+          "lastSequenceUpdateDate": "2000-05-01",
+          "entryVersion": 158,
+          "sequenceVersion": 1
+        },
+        "annotationScore": 4.0,
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "proteinExistence": "2: Evidence at transcript level",
+        "proteinDescription": {
+          "recommendedName": {
+            "fullName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000305"
+                }
+              ],
+              "value": "Voltage-gated delayed rectifier potassium channel KCNH4"
+            }
+          },
+          "alternativeNames": [
+            {
+              "fullName": {
+                "value": "Brain-specific eag-like channel 2"
+              },
+              "shortNames": [
+                {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000303",
+                      "source": "PubMed",
+                      "id": "10455180"
+                    }
+                  ],
+                  "value": "BEC2"
+                }
+              ]
+            },
+            {
+              "fullName": {
+                "value": "Ether-a-go-go-like potassium channel 1"
+              },
+              "shortNames": [
+                {
+                  "value": "ELK channel 1"
+                },
+                {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000303",
+                      "source": "PubMed",
+                      "id": "9824707"
+                    }
+                  ],
+                  "value": "rElk1"
+                }
+              ]
+            },
+            {
+              "fullName": {
+                "value": "Potassium voltage-gated channel subfamily H member 4"
+              }
+            },
+            {
+              "fullName": {
+                "value": "Voltage-gated potassium channel subunit Kv12.3"
+              }
+            }
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "RGD",
+                  "id": "621415"
+                }
+              ],
+              "value": "Kcnh4"
+            },
+            "synonyms": [
+              {
+                "value": "Elk1"
+              },
+              {
+                "value": "Elk3"
+              }
+            ]
+          }
+        ],
+        "comments": [
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "9824707"
+                  }
+                ],
+                "value": "Pore-forming (alpha) subunit of a voltage-gated delayed rectifier (PubMed:9824707). Activates at more negative voltages, exhibits fast prepulse-independent activation kinetics and deactivates much more slowly, but shows no inactivation (PubMed:9824707)"
+              }
+            ],
+            "commentType": "FUNCTION"
+          },
+          {
+            "commentType": "CATALYTIC ACTIVITY",
+            "reaction": {
+              "name": "K(+)(in) = K(+)(out)",
+              "reactionCrossReferences": [
+                {
+                  "database": "Rhea",
+                  "id": "RHEA:29463"
+                },
+                {
+                  "database": "ChEBI",
+                  "id": "CHEBI:29103"
+                }
+              ],
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000269",
+                  "source": "PubMed",
+                  "id": "9824707"
+                }
+              ]
+            }
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "Q9UQ05"
+                  }
+                ],
+                "value": "The potassium channel is probably composed of a homo- or heterotetrameric complex of pore-forming alpha subunits that can associate with modulating beta subunits"
+              }
+            ],
+            "commentType": "SUBUNIT"
+          },
+          {
+            "commentType": "SUBCELLULAR LOCATION",
+            "subcellularLocations": [
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000255"
+                    }
+                  ],
+                  "value": "Membrane",
+                  "id": "SL-0162"
+                },
+                "topology": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000255"
+                    }
+                  ],
+                  "value": "Multi-pass membrane protein",
+                  "id": "SL-9909"
+                }
+              }
+            ]
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "11425889"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "9824707"
+                  }
+                ],
+                "value": "Highly expressed in adult testis, and in adult and embryonic brain (PubMed:9824707). In adult brain found in piriform cortex, olfactory tubercle, cerebral cortex, hippocampus pyramidial cells and dentate gyrus and basal ganglia of caudate/putamen and accumbens nucleus (PubMed:11425889). Detected at intermediate levels in lung, spinal cord, and pituitary (PubMed:9824707)"
+              }
+            ],
+            "commentType": "TISSUE SPECIFICITY"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000305"
+                  }
+                ],
+                "value": "Belongs to the potassium channel family. H (Eag) (TC 1.A.1.20) subfamily. Kv12.3/KCNH4 sub-subfamily"
+              }
+            ],
+            "commentType": "SIMILARITY"
+          }
+        ],
+        "features": [
+          {
+            "type": "Chain",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 1017,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Voltage-gated delayed rectifier potassium channel KCNH4",
+            "featureId": "PRO_0000054009"
+          },
+          {
+            "type": "Topological domain",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 232,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Cytoplasmic",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Transmembrane",
+            "location": {
+              "start": {
+                "value": 233,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 253,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Helical; Name=Segment S1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Topological domain",
+            "location": {
+              "start": {
+                "value": 254,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 262,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Extracellular",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Transmembrane",
+            "location": {
+              "start": {
+                "value": 263,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 283,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Helical; Name=Segment S2",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Topological domain",
+            "location": {
+              "start": {
+                "value": 284,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 305,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Cytoplasmic",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Transmembrane",
+            "location": {
+              "start": {
+                "value": 306,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 326,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Helical; Name=Segment S3",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Topological domain",
+            "location": {
+              "start": {
+                "value": 327,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 334,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Extracellular",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Transmembrane",
+            "location": {
+              "start": {
+                "value": 335,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 355,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Helical; Voltage-sensor; Name=Segment S4",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Topological domain",
+            "location": {
+              "start": {
+                "value": 356,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 364,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Cytoplasmic",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Transmembrane",
+            "location": {
+              "start": {
+                "value": 365,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 385,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Helical; Name=Segment S5",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Topological domain",
+            "location": {
+              "start": {
+                "value": 386,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 427,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Extracellular",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Intramembrane",
+            "location": {
+              "start": {
+                "value": 428,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 448,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Pore-forming; Name=Segment H5",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Topological domain",
+            "location": {
+              "start": {
+                "value": 449,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 454,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Extracellular",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Transmembrane",
+            "location": {
+              "start": {
+                "value": 455,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 475,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Helical; Name=Segment S6",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Topological domain",
+            "location": {
+              "start": {
+                "value": 476,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 1017,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Cytoplasmic",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Domain",
+            "location": {
+              "start": {
+                "value": 14,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 90,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "PAS",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00140"
+              }
+            ]
+          },
+          {
+            "type": "Domain",
+            "location": {
+              "start": {
+                "value": 93,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 145,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "PAC",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00141"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 139,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 170,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 557,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 621,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "cNMP-binding domain",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00060"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 690,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 749,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 771,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 870,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 972,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 1017,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Coiled coil",
+            "location": {
+              "start": {
+                "value": 873,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 907,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Motif",
+            "location": {
+              "start": {
+                "value": 440,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 445,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Selectivity filter",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 703,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 726,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Polar residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 771,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 786,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Low complexity",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 806,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 820,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Low complexity",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 980,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 996,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Pro residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 1008,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 1017,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Polar residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Glycosylation",
+            "location": {
+              "start": {
+                "value": 415,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 415,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "N-linked (GlcNAc...) asparagine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ],
+            "featureId": ""
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 825,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 825,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 1; CAA07587",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "R",
+              "alternativeSequences": [
+                "W"
+              ]
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "id": "KW-0175",
+            "category": "Domain",
+            "name": "Coiled coil"
+          },
+          {
+            "id": "KW-0325",
+            "category": "PTM",
+            "name": "Glycoprotein"
+          },
+          {
+            "id": "KW-0407",
+            "category": "Molecular function",
+            "name": "Ion channel"
+          },
+          {
+            "id": "KW-0406",
+            "category": "Biological process",
+            "name": "Ion transport"
+          },
+          {
+            "id": "KW-0472",
+            "category": "Cellular component",
+            "name": "Membrane"
+          },
+          {
+            "id": "KW-0630",
+            "category": "Ligand",
+            "name": "Potassium"
+          },
+          {
+            "id": "KW-0631",
+            "category": "Molecular function",
+            "name": "Potassium channel"
+          },
+          {
+            "id": "KW-0633",
+            "category": "Biological process",
+            "name": "Potassium transport"
+          },
+          {
+            "id": "KW-1185",
+            "category": "Technical term",
+            "name": "Reference proteome"
+          },
+          {
+            "id": "KW-0812",
+            "category": "Domain",
+            "name": "Transmembrane"
+          },
+          {
+            "id": "KW-1133",
+            "category": "Domain",
+            "name": "Transmembrane helix"
+          },
+          {
+            "id": "KW-0813",
+            "category": "Biological process",
+            "name": "Transport"
+          },
+          {
+            "id": "KW-0851",
+            "category": "Molecular function",
+            "name": "Voltage-gated channel"
+          }
+        ],
+        "references": [
+          {
+            "referenceNumber": 1,
+            "citation": {
+              "id": "9824707",
+              "citationType": "journal article",
+              "authors": [
+                "Engeland B.",
+                "Neu A.",
+                "Ludwig J.",
+                "Roeper J.",
+                "Pongs O."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "9824707"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1111/j.1469-7793.1998.647ba.x"
+                }
+              ],
+              "title": "Cloning and functional expression of rat ether-a-go-go-like K+ channel genes.",
+              "publicationDate": "1998",
+              "journal": "J. Physiol. (Lond.)",
+              "firstPage": "647",
+              "lastPage": "654",
+              "volume": "513"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [MRNA]",
+              "FUNCTION",
+              "TRANSPORTER ACTIVITY",
+              "TISSUE SPECIFICITY"
+            ],
+            "referenceComments": [
+              {
+                "value": "Brain cortex",
+                "type": "TISSUE"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 2,
+            "citation": {
+              "id": "10455180",
+              "citationType": "journal article",
+              "authors": [
+                "Miyake A.",
+                "Mochizuki S.",
+                "Yokoi H.",
+                "Kohda M.",
+                "Furuichi K."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "10455180"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1074/jbc.274.35.25018"
+                }
+              ],
+              "title": "New ether-a-go-go K+ channel family members localized in human telencephalon.",
+              "publicationDate": "1999",
+              "journal": "J. Biol. Chem.",
+              "firstPage": "25018",
+              "lastPage": "25025",
+              "volume": "274"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [MRNA]"
+            ],
+            "referenceComments": [
+              {
+                "value": "Brain",
+                "type": "TISSUE"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 3,
+            "citation": {
+              "id": "11425889",
+              "citationType": "journal article",
+              "authors": [
+                "Saganich M.J.",
+                "Machado E.",
+                "Rudy B."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "11425889"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1523/jneurosci.21-13-04609.2001"
+                }
+              ],
+              "title": "Differential expression of genes encoding subthreshold-operating voltage-gated K+ channels in brain.",
+              "publicationDate": "2001",
+              "journal": "J. Neurosci.",
+              "firstPage": "4609",
+              "lastPage": "4624",
+              "volume": "21"
+            },
+            "referencePositions": [
+              "TISSUE SPECIFICITY"
+            ]
+          }
+        ],
+        "uniProtKBCrossReferences": [
+          {
+            "database": "EMBL",
+            "id": "AJ007628",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "CAA07587.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "AB022699",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "BAA83593.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "PIR",
+            "id": "T31354",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "T31354"
+              }
+            ]
+          },
+          {
+            "database": "RefSeq",
+            "id": "NP_446082.2",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "NM_053630.2"
+              }
+            ]
+          },
+          {
+            "database": "AlphaFoldDB",
+            "id": "Q9R1T9",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "SMR",
+            "id": "Q9R1T9",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "FunCoup",
+            "id": "Q9R1T9",
+            "properties": [
+              {
+                "key": "Number of interactors",
+                "value": "169"
+              }
+            ]
+          },
+          {
+            "database": "STRING",
+            "id": "10116.ENSRNOP00000025518",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "GlyCosmos",
+            "id": "Q9R1T9",
+            "properties": [
+              {
+                "key": "glycosylation",
+                "value": "1 site, No reported glycans"
+              }
+            ]
+          },
+          {
+            "database": "GlyGen",
+            "id": "Q9R1T9",
+            "properties": [
+              {
+                "key": "glycosylation",
+                "value": "4 sites"
+              }
+            ]
+          },
+          {
+            "database": "PhosphoSitePlus",
+            "id": "Q9R1T9",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PaxDb",
+            "id": "10116-ENSRNOP00000025518",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "GeneID",
+            "id": "114032",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "KEGG",
+            "id": "rno:114032",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "UCSC",
+            "id": "RGD:621415",
+            "properties": [
+              {
+                "key": "OrganismName",
+                "value": "rat"
+              }
+            ]
+          },
+          {
+            "database": "AGR",
+            "id": "RGD:621415",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "CTD",
+            "id": "23415",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "RGD",
+            "id": "621415",
+            "properties": [
+              {
+                "key": "GeneName",
+                "value": "Kcnh4"
+              }
+            ]
+          },
+          {
+            "database": "eggNOG",
+            "id": "KOG0498",
+            "properties": [
+              {
+                "key": "ToxonomicScope",
+                "value": "Eukaryota"
+              }
+            ]
+          },
+          {
+            "database": "InParanoid",
+            "id": "Q9R1T9",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OMA",
+            "id": "AAFWCRL",
+            "properties": [
+              {
+                "key": "Fingerprint",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PhylomeDB",
+            "id": "Q9R1T9",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-RNO-1296072",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Voltage gated Potassium channels"
+              }
+            ]
+          },
+          {
+            "database": "PRO",
+            "id": "PR:Q9R1T9",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Proteomes",
+            "id": "UP000002494",
+            "properties": [
+              {
+                "key": "Component",
+                "value": "Unplaced"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005886",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:plasma membrane"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005242",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:inward rectifier potassium channel activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:UniProtKB-ARBA"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005249",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:voltage-gated potassium channel activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0071805",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:potassium ion transmembrane transport"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0042391",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:regulation of membrane potential"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "CDD",
+            "id": "cd00038",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "CAP_ED"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "CDD",
+            "id": "cd00130",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAS"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "3.30.450.20:FF:000001",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Potassium voltage-gated channel subfamily H member 7"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "1.10.1200.260:FF:000002",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Potassium voltage-gated channel subfamily H member 8"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "1.10.287.70:FF:000042",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "potassium voltage-gated channel subfamily H member 8"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "2.60.120.10:FF:000014",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Potassium voltage-gated channel, subfamily H (Eag-related), member 4"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "1.10.1200.260",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "-"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "1.10.287.70",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "-"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "2.60.120.10",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Jelly Rolls"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "3.30.450.20",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAS domain"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR000595",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "cNMP-bd_dom"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR018490",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "cNMP-bd_dom_sf"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR005821",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Ion_trans_dom"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR003938",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "K_chnl_volt-dep_EAG/ELK/ERG"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR003950",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "K_chnl_volt-dep_ELK"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR050818",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "KCNH_animal-type"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR001610",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAC"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR000014",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAS"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR000700",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAS-assoc_C"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR035965",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAS-like_dom_sf"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR014710",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "RmlC-like_jellyroll"
+              }
+            ]
+          },
+          {
+            "database": "NCBIfam",
+            "id": "TIGR00229",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "sensory_box"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR10217:SF630",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "POTASSIUM VOLTAGE-GATED CHANNEL SUBFAMILY H MEMBER 4"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR10217",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "VOLTAGE AND LIGAND GATED POTASSIUM CHANNEL"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF00520",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Ion_trans"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF13426",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAS_9"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PRINTS",
+            "id": "PR01463",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "EAGCHANLFMLY"
+              }
+            ]
+          },
+          {
+            "database": "PRINTS",
+            "id": "PR01465",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "ELKCHANNEL"
+              }
+            ]
+          },
+          {
+            "database": "SMART",
+            "id": "SM00100",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "cNMP"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SMART",
+            "id": "SM00086",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAC"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF51206",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "cAMP-binding domain-like"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF55785",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PYP-like sensor domain (PAS domain)"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF81324",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Voltage-gated potassium channels"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS50042",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "CNMP_BINDING_3"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS50113",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAC"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS50112",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PAS"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          }
+        ],
+        "sequence": {
+          "value": "MPVMKGLLAPQNTFLDTIATRFDGTHSNFLLANAQGPRGFPIVYCSDGFCELTGYGRTEVMQKTCSCRFLYGPETSEPALQRLQKALEGHQEHRAEICFYRKDGSAFWCLLDMMPIKNELGEVVLFLFSFKDISQSGGPGLGSPGIHGDNNNHENSLGRRGASSRLRSTRRQNRTVLHRLTGHFGRRDQGSVKANSNVFEPKPSVPEYKVASVGGSRCLLLHYSIPKAVWDGLILLATFYVAVTVPYNVCFAGDDDTPITSRHTLVSDIAVEMLFILDIILNFRTTYVSQSGQVVSAPRSIGLHYLATWFFVDLIAALPFDLLYVFNITVTSLVHLLKTVRLLRLLRLLQKLERYSQCSAVVLTLLMSVFALLAHWMACVWYVIGRREMEANDPLLWDIGWLHELGKRLEEPYVNGSAGGPSRRSAYIAALYFTLSSLTSVGFGNVCANTDAEKIFSICTMLIGALMHAVVFGNVTAIIQRMYSRRSLYHSRMKDLKDFIRVHRLPRPLKQRMLEYFQTTWAVNSGIDANELLRDFPDELRADIAMHLNREILQLPLFGAASRGCLRALSLHIKTSFCAPGEFLLRRGDALQAHYYVCSGSLEVLRDNTVLAILGKGDLIGADIPELGQEPGAGAGCVLKTSADVKALTYCGLQQLSSRGLAEVLRLYPEYVAAFRAGLPRDLTFNLRQGSENNGLGRFSRSPRLSQARSDTLGSSSDKTLPSITETEGGMEPGAGSKPRRPLLLPNLSPARPRGSLVSLLGEELPPFSALVSSPSLSPTPSPALAGRGSSPSLHGPPRGSAAWKPPQLLTPPLGTFGPPDLSPRIVDGIEDSSNTAEAPTFRFSKRPEPTRTRSQAPLSGPRLSRELATEAAEEVKEKVCRLNQEISRLNQEVSQLSRELRQVMGLLQARLGPPSHPPDSTWLPDLPCPHQRPPCISPHMSGPPPGLQNTTLAVVHCPASVGTVEIGATPSELRSSMVPPFPSEPDPLGPSPVPEASPLTPSLLKHSFQSGSDTFH",
+          "length": 1017,
+          "molWeight": 111404,
+          "crc64": "BFDB0F1B35437C9F",
+          "md5": "0F4396DF6062E9AA6DAB5DE5F1E12D15"
+        },
+        "extraAttributes": {
+          "countByCommentType": {
+            "FUNCTION": 1,
+            "CATALYTIC ACTIVITY": 1,
+            "SUBUNIT": 1,
+            "SUBCELLULAR LOCATION": 1,
+            "TISSUE SPECIFICITY": 1,
+            "SIMILARITY": 1
+          },
+          "countByFeatureType": {
+            "Chain": 1,
+            "Topological domain": 8,
+            "Transmembrane": 6,
+            "Intramembrane": 1,
+            "Domain": 2,
+            "Region": 5,
+            "Coiled coil": 1,
+            "Motif": 1,
+            "Compositional bias": 5,
+            "Glycosylation": 1,
+            "Sequence conflict": 1
+          },
+          "uniParcId": "UPI000012DCA9"
+        }
+      }
+    ]
+  }
+}

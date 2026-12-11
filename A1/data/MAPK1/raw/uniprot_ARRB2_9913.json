@@ -1,0 +1,3374 @@
+{
+  "retrieved_utc": "2026-12-09T13:27:30.756348+00:00",
+  "url": "https://rest.uniprot.org/uniprotkb/search",
+  "params": {
+    "query": "(gene_exact:ARRB2) AND (organism_id:9913) AND (reviewed:true)",
+    "format": "json",
+    "size": 100
+  },
+  "response": {
+    "results": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P32120",
+        "secondaryAccessions": [
+          "O77565",
+          "O77566"
+        ],
+        "uniProtkbId": "ARRB2_BOVIN",
+        "entryAudit": {
+          "firstPublicDate": "1993-10-01",
+          "lastAnnotationUpdateDate": "2026-11-04",
+          "lastSequenceUpdateDate": "1993-10-01",
+          "entryVersion": 164,
+          "sequenceVersion": 1
+        },
+        "annotationScore": 5.0,
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "proteinExistence": "1: Evidence at protein level",
+        "proteinDescription": {
+          "recommendedName": {
+            "fullName": {
+              "value": "Beta-arrestin-2"
+            }
+          },
+          "alternativeNames": [
+            {
+              "fullName": {
+                "value": "Arrestin beta-2"
+              }
+            },
+            {
+              "fullName": {
+                "value": "Arrestin-3"
+              }
+            }
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "ARRB2"
+            }
+          }
+        ],
+        "comments": [
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P32121"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "10085139"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "10521508"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "18703513"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "18802075"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "19332542"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "37209686"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "38175886"
+                  }
+                ],
+                "value": "Functions in regulating agonist-mediated G protein-coupled receptor (GPCR) signaling by mediating both receptor desensitization and resensitization processes (PubMed:37209686, PubMed:38175886). During homologous desensitization, beta-arrestins bind to the GPCR-phosphorylated receptor and sterically preclude its coupling to the cognate G protein; the binding appears to require additional receptor determinants exposed only in the active receptor conformation. The beta-arrestins target many receptors for internalization by acting as endocytic adapters (CLASPs, clathrin-associated sorting proteins) and recruiting the GPRCs to the adapter protein 2 complex 2 (AP-2) in clathrin-coated pits (CCPs). However, the extent of beta-arrestin involvement appears to vary significantly depending on the receptor, agonist and cell type. Internalized arrestin-receptor complexes traffic to intracellular endosomes, where they remain uncoupled from G proteins. Two different modes of arrestin-mediated internalization occur. Class A receptors, like ADRB2, OPRM1, ENDRA, D1AR and ADRA1B dissociate from beta-arrestin at or near the plasma membrane and undergo rapid recycling. Class B receptors, like AVPR2, AGTR1, NTSR1, TRHR and TACR1 internalize as a complex with arrestin and traffic with it to endosomal vesicles, presumably as desensitized receptors, for extended periods of time. Receptor resensitization then requires that receptor-bound arrestin is removed so that the receptor can be dephosphorylated and returned to the plasma membrane. Mediates endocytosis of CCR7 following ligation of CCL19 but not CCL21. Involved in internalization of P2RY1, P2RY4, P2RY6 and P2RY11 and ATP-stimulated internalization of P2RY2. Involved in phosphorylation-dependent internalization of OPRD1 and subsequent recycling or degradation. Involved in ubiquitination of IGF1R. Beta-arrestins function as multivalent adapter proteins that can switch the GPCR from a G protein signaling mode that transmits short-lived signals from the plasma membrane via small molecule second messengers and ion channels to a beta-arrestin signaling mode that transmits a distinct set of signals that are initiated as the receptor internalizes and transits the intracellular compartment. Acts as a signaling scaffold for MAPK pathways such as MAPK1/3 (ERK1/2) and MAPK10 (JNK3). ERK1/2 and JNK3 activated by the beta-arrestin scaffold are largely excluded from the nucleus and confined to cytoplasmic locations such as endocytic vesicles, also called beta-arrestin signalosomes. Acts as a signaling scaffold for the AKT1 pathway. GPCRs for which the beta-arrestin-mediated signaling relies on both ARRB1 and ARRB2 (codependent regulation) include ADRB2, F2RL1 and PTH1R. For some GPCRs the beta-arrestin-mediated signaling relies on either ARRB1 or ARRB2 and is inhibited by the other respective beta-arrestin form (reciprocal regulation). Increases ERK1/2 signaling in AGTR1- and AVPR2-mediated activation (reciprocal regulation). Involved in CCR7-mediated ERK1/2 signaling involving ligand CCL19. Is involved in type-1A angiotensin II receptor/AGTR1-mediated ERK activity. Is involved in type-1A angiotensin II receptor/AGTR1-mediated MAPK10 activity. Is involved in dopamine-stimulated AKT1 activity in the striatum by disrupting the association of AKT1 with its negative regulator PP2A. Involved in AGTR1-mediated chemotaxis. Appears to function as signaling scaffold involved in regulation of MIP-1-beta-stimulated CCR5-dependent chemotaxis. Involved in attenuation of NF-kappa-B-dependent transcription in response to GPCR or cytokine stimulation by interacting with and stabilizing CHUK. Suppresses UV-induced NF-kappa-B-dependent activation by interacting with CHUK. The function is promoted by stimulation of ADRB2 and dephosphorylation of ARRB2. Involved in p53/TP53-mediated apoptosis by regulating MDM2 and reducing the MDM2-mediated degradation of p53/TP53. May serve as nuclear messenger for GPCRs. Upon stimulation of OR1D2, may be involved in regulation of gene expression during the early processes of fertilization. Also involved in regulation of receptors other than GPCRs. Involved in endocytosis of TGFBR2 and TGFBR3 and down-regulates TGF-beta signaling such as NF-kappa-B activation. Involved in endocytosis of low-density lipoprotein receptor/LDLR. Involved in both localization to primary cilium and endocytosis of smoothened (SMO) in a GRK2-dependent process. Involved in endocytosis of SLC9A5. Involved in endocytosis of ENG and subsequent TGF-beta-mediated ERK activation and migration of epithelial cells. Involved in Toll-like receptor and IL-1 receptor signaling through the interaction with TRAF6 which prevents TRAF6 autoubiquitination and oligomerization required for activation of NF-kappa-B and JUN. Involved in insulin resistance by acting as insulin-induced signaling scaffold for SRC, AKT1 and INSR. Involved in regulation of inhibitory signaling of natural killer cells by recruiting PTPN6 and PTPN11 to KIR2DL1. Involved in IL8-mediated granule release in neutrophils. Involved in the internalization of the atypical chemokine receptor ACKR3 (By similarity). Acts as an adapter protein coupling FFAR4 receptor to specific downstream signaling pathways, as well as mediating receptor endocytosis. During the activation step of NLRP3 inflammasome, directly associates with NLRP3 leading to inhibition of pro-inflammatory cytokine release and inhibition of inflammation"
+              }
+            ],
+            "commentType": "FUNCTION"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P32121"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000305"
+                  }
+                ],
+                "value": "Homooligomer; the self-association is mediated by InsP6-binding (Probable). Heterooligomer with ARRB1; the association is mediated by InsP6-binding. Interacts with ADRB2 and CHRM2. Interacts with PDE4A. Interacts with PDE4D. Interacts with MAPK10, MAPK1 and MAPK3. Interacts with DRD2. Interacts with FSHR. Interacts with CLTC. Interacts with HTR2C. Interacts with CRR5. Interacts with CXCR4. Interacts with SRC. Interacts with DUSP16; the interaction is interrupted by stimulation of AGTR1 and activation of MAPK10. Interacts with CHUK; the interaction is enhanced stimulation of ADRB2. Interacts with RELA. Interacts with MDM2; the interaction is enhanced by activation of GPCRs. Interacts with SLC9A5. Interacts with TRAF6. Interacts with IGF1R. Interacts with ENG. Interacts with KIR2DL1, KIR2DL3 and KIR2DL4. Interacts with LDLR. Interacts with AP2B1. Interacts with C5AR1. Interacts with RAF1. Interacts with MAP2K1. Interacts with MAPK1. Interacts with MAPK10; the interaction enhances MAPK10 activation by MAP3K5. Interacts with MAP2K4; the interaction is enhanced by presence of MAP3K5 and MAPK10. Interacts with MAP3K5. Interacts with AKT1. Interacts with IKBKB and MAP3K14. Interacts with SMO (activated). Interacts with GSK3A and GSK3B. Associates with protein phosphatase 2A (PP2A). Interacts with CXCR4; the interaction is dependent on C-terminal phosphorylation of CXCR4 and allows activation of MAPK1 and MAPK3. Interacts with GPR143. Interacts with HCK and CXCR1 (phosphorylated) (By similarity). Interacts with ACKR3 and ACKR4 (By similarity). Interacts with ARRDC1; the interaction is direct (By similarity). Interacts with GPR61, GPR62 and GPR135 (By similarity). Interacts (via NACHT and LRR domains) with NLRP3; this interaction is direct and inducible by omega-3 polyunsaturated fatty acids (PUFAs) (By similarity). Interacts with FFAR4 (via C-terminus); this interaction is stimulated by long-chain fatty acids (LCFAs) (By similarity). Interacts with GPR35 (By similarity). Interacts with GPR84 (By similarity). Interacts with TIGIT; this interaction inhibits the NF-kappa-B pathway (By similarity). Interacts with TGFBR3 (By similarity). Interacts with (phosphorylated) GPR161; promoting ciliary export of GPR161 in a BBSome and IFT-B complexes-dependent mechanism (By similarity)"
+              }
+            ],
+            "commentType": "SUBUNIT"
+          },
+          {
+            "commentType": "SUBCELLULAR LOCATION",
+            "note": {
+              "texts": [
+                {
+                  "value": "Translocates to the plasma membrane and colocalizes with antagonist-stimulated GPCRs"
+                }
+              ]
+            },
+            "subcellularLocations": [
+              {
+                "location": {
+                  "value": "Cytoplasm",
+                  "id": "SL-0086"
+                }
+              },
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250"
+                    }
+                  ],
+                  "value": "Nucleus",
+                  "id": "SL-0191"
+                }
+              },
+              {
+                "location": {
+                  "value": "Cell membrane",
+                  "id": "SL-0039"
+                }
+              },
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250"
+                    }
+                  ],
+                  "value": "Membrane, clathrin-coated pit",
+                  "id": "SL-0069"
+                }
+              },
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250"
+                    }
+                  ],
+                  "value": "Cytoplasmic vesicle",
+                  "id": "SL-0088"
+                }
+              }
+            ]
+          },
+          {
+            "commentType": "ALTERNATIVE PRODUCTS",
+            "events": [
+              "Alternative splicing"
+            ],
+            "isoforms": [
+              {
+                "name": {
+                  "value": "Long"
+                },
+                "isoformIds": [
+                  "P32120-1"
+                ],
+                "isoformSequenceStatus": "Displayed"
+              },
+              {
+                "name": {
+                  "value": "Short"
+                },
+                "isoformIds": [
+                  "P32120-2"
+                ],
+                "sequenceIds": [
+                  "VSP_000323"
+                ],
+                "isoformSequenceStatus": "Described"
+              }
+            ]
+          },
+          {
+            "texts": [
+              {
+                "value": "Found in a variety of tissues. The short isoform is the most abundant form in all tissues"
+              }
+            ],
+            "commentType": "TISSUE SPECIFICITY"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250"
+                  }
+                ],
+                "value": "The [DE]-X(1,2)-F-X-X-[FL]-X-X-X-R motif mediates interaction the AP-2 complex subunit AP2B1"
+              }
+            ],
+            "commentType": "DOMAIN"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250"
+                  }
+                ],
+                "value": "Phosphorylated at Thr-382 in the cytoplasm; probably dephosphorylated at the plasma membrane. The phosphorylation does not regulate internalization and recycling of ADRB2, interaction with clathrin or AP2B1 (By similarity)"
+              }
+            ],
+            "commentType": "PTM"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P32121"
+                  }
+                ],
+                "value": "The ubiquitination status appears to regulate the formation and trafficking of beta-arrestin-GPCR complexes and signaling. Ubiquitination appears to occur GPCR-specific. Ubiquitinated by MDM2; the ubiquitination is required for rapid internalization of ADRB2. Deubiquitinated by USP33; the deubiquitination leads to a dissociation of the beta-arrestin-GPCR complex. Stimulation of a class A GPCR, such as ADRB2, induces transient ubiquitination and subsequently promotes association with USP33. Stimulation of a class B GPCR promotes a sustained ubiquitination. Deubiquitinated by USP20; allowing USP20 to deubiquitinate TRAF6 leading to inhibition of NF-kappa-B signaling (By similarity)"
+              }
+            ],
+            "commentType": "PTM"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250"
+                  }
+                ],
+                "value": "Hydroxylation by PHD2 modulates the rate of internalization by slowing down recruitment to the plasma membrane and inhibiting subsequent co-internalization with class A receptors"
+              }
+            ],
+            "commentType": "PTM"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000305"
+                  }
+                ],
+                "value": "Belongs to the arrestin family"
+              }
+            ],
+            "commentType": "SIMILARITY"
+          }
+        ],
+        "features": [
+          {
+            "type": "Chain",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 420,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Beta-arrestin-2",
+            "featureId": "PRO_0000205198"
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 240,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 409,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Interaction with TRAF6",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 374,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 420,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Interaction with AP2B1",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ]
+          },
+          {
+            "type": "Motif",
+            "location": {
+              "start": {
+                "value": 396,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 406,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "[DE]-X(1,2)-F-X-X-[FL]-X-X-X-R motif",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 48,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 48,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphotyrosine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "Q91YI4"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 176,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 176,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Hydroxyproline; by PHD2",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 181,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 181,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Hydroxyproline; by PHD2",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 360,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 360,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P29067"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 393,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 393,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P29067"
+              }
+            ]
+          },
+          {
+            "type": "Alternative sequence",
+            "location": {
+              "start": {
+                "value": 363,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 373,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in isoform Short",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "featureId": "VSP_000323",
+            "alternativeSequence": {}
+          },
+          {
+            "type": "Mutagenesis",
+            "location": {
+              "start": {
+                "value": 233,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 233,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Abolishes phosphoinositide binding and ADRB2 internalization; when associated with Q-237 and Q-251.",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "10022830"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "K",
+              "alternativeSequences": [
+                "Q"
+              ]
+            }
+          },
+          {
+            "type": "Mutagenesis",
+            "location": {
+              "start": {
+                "value": 237,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 237,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Abolishes phosphoinositide binding and ADRB2 internalization; when associated with Q-233 and Q-251.",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "10022830"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "R",
+              "alternativeSequences": [
+                "Q"
+              ]
+            }
+          },
+          {
+            "type": "Mutagenesis",
+            "location": {
+              "start": {
+                "value": 251,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 251,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Abolishes phosphoinositide binding and ADRB2 internalization; when associated with Q-233 and Q-237.",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "10022830"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "K",
+              "alternativeSequences": [
+                "Q"
+              ]
+            }
+          },
+          {
+            "type": "Mutagenesis",
+            "location": {
+              "start": {
+                "value": 285,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 286,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Lowers self-association; impairs interaction with ADRB2, MAPK1 and MAPK3; no effect on interaction with MAPK10.",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "18435604"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "KR",
+              "alternativeSequences": [
+                "AA"
+              ]
+            }
+          },
+          {
+            "type": "Mutagenesis",
+            "location": {
+              "start": {
+                "value": 295,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 295,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Impairs interaction with ADRB2, MAPK1 ANDMAPK3; no effect on interaction with MAPK10.",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "18435604"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "K",
+              "alternativeSequences": [
+                "A"
+              ]
+            }
+          },
+          {
+            "type": "Mutagenesis",
+            "location": {
+              "start": {
+                "value": 384,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 385,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Greatly reduces interaction with clathrin; when associated with A-387.",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "9169476"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "LI",
+              "alternativeSequences": [
+                "AA"
+              ]
+            }
+          },
+          {
+            "type": "Mutagenesis",
+            "location": {
+              "start": {
+                "value": 386,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 386,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Abolishes interaction with clathrin; when associated with K-377.",
+            "alternativeSequence": {
+              "originalSequence": "E",
+              "alternativeSequences": [
+                "K"
+              ]
+            }
+          },
+          {
+            "type": "Mutagenesis",
+            "location": {
+              "start": {
+                "value": 387,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 387,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Greatly reduces interaction with clathrin; when associated with 384-A-A-385.",
+            "alternativeSequence": {
+              "originalSequence": "F",
+              "alternativeSequences": [
+                "A"
+              ]
+            }
+          },
+          {
+            "type": "Mutagenesis",
+            "location": {
+              "start": {
+                "value": 388,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 388,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Abolishes interaction with clathrin; when associated with K-375.",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "9169476"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "E",
+              "alternativeSequences": [
+                "K"
+              ]
+            }
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 362,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 362,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 2; AAC28615",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "A",
+              "alternativeSequences": [
+                "P"
+              ]
+            }
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 10,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 13,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 17,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 24,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 26,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 30,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 32,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 35,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "8VJ9"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 38,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 44,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Helix",
+            "location": {
+              "start": {
+                "value": 46,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 49,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 53,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 65,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Helix",
+            "location": {
+              "start": {
+                "value": 67,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 72,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 75,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 89,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 93,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 95,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "8J8R"
+              }
+            ]
+          },
+          {
+            "type": "Helix",
+            "location": {
+              "start": {
+                "value": 100,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 109,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Helix",
+            "location": {
+              "start": {
+                "value": 110,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 112,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "8J8V"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 113,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 118,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 122,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 124,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 128,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 130,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 134,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 136,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "9KY2"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 141,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 157,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Turn",
+            "location": {
+              "start": {
+                "value": 161,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 163,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 165,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 172,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 184,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 190,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 192,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 195,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 197,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 205,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 207,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 210,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 215,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 226,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 229,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 259,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 267,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 275,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Helix",
+            "location": {
+              "start": {
+                "value": 279,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 281,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 289,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 291,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 294,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 296,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "9KY2"
+              }
+            ]
+          },
+          {
+            "type": "Helix",
+            "location": {
+              "start": {
+                "value": 302,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 305,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Turn",
+            "location": {
+              "start": {
+                "value": 309,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 311,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "3P2D"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 315,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 333,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Beta strand",
+            "location": {
+              "start": {
+                "value": 336,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 345,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "5TV1"
+              }
+            ]
+          },
+          {
+            "type": "Helix",
+            "location": {
+              "start": {
+                "value": 346,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 349,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "8J8R"
+              }
+            ]
+          },
+          {
+            "type": "Helix",
+            "location": {
+              "start": {
+                "value": 394,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 407,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "9KY2"
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          {
+            "id": "KW-0002",
+            "category": "Technical term",
+            "name": "3D-structure"
+          },
+          {
+            "id": "KW-0025",
+            "category": "Coding sequence diversity",
+            "name": "Alternative splicing"
+          },
+          {
+            "id": "KW-1003",
+            "category": "Cellular component",
+            "name": "Cell membrane"
+          },
+          {
+            "id": "KW-0168",
+            "category": "Cellular component",
+            "name": "Coated pit"
+          },
+          {
+            "id": "KW-0963",
+            "category": "Cellular component",
+            "name": "Cytoplasm"
+          },
+          {
+            "id": "KW-0968",
+            "category": "Cellular component",
+            "name": "Cytoplasmic vesicle"
+          },
+          {
+            "id": "KW-0379",
+            "category": "PTM",
+            "name": "Hydroxylation"
+          },
+          {
+            "id": "KW-0472",
+            "category": "Cellular component",
+            "name": "Membrane"
+          },
+          {
+            "id": "KW-0539",
+            "category": "Cellular component",
+            "name": "Nucleus"
+          },
+          {
+            "id": "KW-0597",
+            "category": "PTM",
+            "name": "Phosphoprotein"
+          },
+          {
+            "id": "KW-0653",
+            "category": "Biological process",
+            "name": "Protein transport"
+          },
+          {
+            "id": "KW-1185",
+            "category": "Technical term",
+            "name": "Reference proteome"
+          },
+          {
+            "id": "KW-0734",
+            "category": "Molecular function",
+            "name": "Signal transduction inhibitor"
+          },
+          {
+            "id": "KW-0813",
+            "category": "Biological process",
+            "name": "Transport"
+          },
+          {
+            "id": "KW-0832",
+            "category": "PTM",
+            "name": "Ubl conjugation"
+          }
+        ],
+        "references": [
+          {
+            "referenceNumber": 1,
+            "citation": {
+              "id": "8340388",
+              "citationType": "journal article",
+              "authors": [
+                "Sterne-Marr R.",
+                "Gurevich V.V.",
+                "Goldsmith P.",
+                "Bodine R.C.",
+                "Sanders C.",
+                "Donoso L.A.",
+                "Benovic J.L."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "8340388"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1016/s0021-9258(18)82304-3"
+                }
+              ],
+              "title": "Polypeptide variants of beta-arrestin and arrestin3.",
+              "publicationDate": "1993",
+              "journal": "J. Biol. Chem.",
+              "firstPage": "15640",
+              "lastPage": "15648",
+              "volume": "268"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [MRNA]"
+            ],
+            "referenceComments": [
+              {
+                "value": "Brain",
+                "type": "TISSUE"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 2,
+            "citation": {
+              "id": "9767391",
+              "citationType": "journal article",
+              "authors": [
+                "Komori N.",
+                "Cain S.D.",
+                "Roch J.-M.",
+                "Miller K.E.",
+                "Matsumoto H."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "9767391"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1046/j.1460-9568.1998.t01-1-00271.x"
+                }
+              ],
+              "title": "Differential expression of alternative splice variants of beta-arrestin-1 and -2 in rat central nervous system and peripheral tissues.",
+              "publicationDate": "1998",
+              "journal": "Eur. J. Neurosci.",
+              "firstPage": "2607",
+              "lastPage": "2616",
+              "volume": "10"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [GENOMIC DNA] OF 304-396",
+              "ALTERNATIVE SPLICING"
+            ],
+            "referenceComments": [
+              {
+                "value": "Retina",
+                "type": "TISSUE"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 3,
+            "citation": {
+              "id": "7822302",
+              "citationType": "journal article",
+              "authors": [
+                "Gurevich V.V.",
+                "Dion S.B.",
+                "Onorato J.J.",
+                "Ptasienski J.",
+                "Kim C.M.",
+                "Sterne-Marr R.",
+                "Hosey M.M.",
+                "Benovic J.L."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "7822302"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1074/jbc.270.2.720"
+                }
+              ],
+              "title": "Arrestin interactions with G protein-coupled receptors. Direct binding studies of wild type and mutant arrestins with rhodopsin, beta 2-adrenergic, and m2 muscarinic cholinergic receptors.",
+              "publicationDate": "1995",
+              "journal": "J. Biol. Chem.",
+              "firstPage": "720",
+              "lastPage": "731",
+              "volume": "270"
+            },
+            "referencePositions": [
+              "INTERACTION WITH ADRB2 AND CHRM2"
+            ]
+          },
+          {
+            "referenceNumber": 4,
+            "citation": {
+              "id": "9169476",
+              "citationType": "journal article",
+              "authors": [
+                "Krupnick J.G.",
+                "Goodman O.B. Jr.",
+                "Keen J.H.",
+                "Benovic J.L."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "9169476"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1074/jbc.272.23.15011"
+                }
+              ],
+              "title": "Arrestin/clathrin interaction. Localization of the clathrin binding domain of nonvisual arrestins to the carboxy terminus.",
+              "publicationDate": "1997",
+              "journal": "J. Biol. Chem.",
+              "firstPage": "15011",
+              "lastPage": "15016",
+              "volume": "272"
+            },
+            "referencePositions": [
+              "INTERACTION WITH CLATHRIN",
+              "MUTAGENESIS OF 384-LEU-ILE-385; PRO-GLU-386 AND GLU-388"
+            ]
+          },
+          {
+            "referenceNumber": 5,
+            "citation": {
+              "id": "10022830",
+              "citationType": "journal article",
+              "authors": [
+                "Gaidarov I.",
+                "Krupnick J.G.",
+                "Falck J.R.",
+                "Benovic J.L.",
+                "Keen J.H."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "10022830"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1093/emboj/18.4.871"
+                }
+              ],
+              "title": "Arrestin function in G protein-coupled receptor endocytosis requires phosphoinositide binding.",
+              "publicationDate": "1999",
+              "journal": "EMBO J.",
+              "firstPage": "871",
+              "lastPage": "881",
+              "volume": "18"
+            },
+            "referencePositions": [
+              "PHOSPHOINOSITIDE-BINDING",
+              "MUTAGENESIS OF LYS-233; ARG-237 AND LYS-251"
+            ]
+          },
+          {
+            "referenceNumber": 6,
+            "citation": {
+              "id": "10085139",
+              "citationType": "journal article",
+              "authors": [
+                "Parent J.-L.",
+                "Labrecque P.",
+                "Orsini M.J.",
+                "Benovic J.L."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "10085139"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1074/jbc.274.13.8941"
+                }
+              ],
+              "title": "Internalization of the TXA2 receptor alpha and beta isoforms. Role of the differentially spliced cooh terminus in agonist-promoted receptor internalization.",
+              "publicationDate": "1999",
+              "journal": "J. Biol. Chem.",
+              "firstPage": "8941",
+              "lastPage": "8948",
+              "volume": "274"
+            },
+            "referencePositions": [
+              "FUNCTION IN INTERNALIZATION OF TBXA2R"
+            ]
+          },
+          {
+            "referenceNumber": 7,
+            "citation": {
+              "id": "10521508",
+              "citationType": "journal article",
+              "authors": [
+                "Orsini M.J.",
+                "Parent J.-L.",
+                "Mundell S.J.",
+                "Benovic J.L."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "10521508"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1074/jbc.274.43.31076"
+                }
+              ],
+              "title": "Trafficking of the HIV coreceptor CXCR4. Role of arrestins and identification of residues in the C-terminal tail that mediate receptor internalization.",
+              "publicationDate": "1999",
+              "journal": "J. Biol. Chem.",
+              "firstPage": "31076",
+              "lastPage": "31086",
+              "volume": "274"
+            },
+            "referencePositions": [
+              "FUNCTION IN INTERNALIZATION OF CXCR4"
+            ]
+          },
+          {
+            "referenceNumber": 8,
+            "citation": {
+              "id": "CI-CRTH3MDD1M9KU",
+              "citationType": "journal article",
+              "authors": [
+                "Orsini M.J.",
+                "Parent J.-L.",
+                "Mundell S.J.",
+                "Marchese A.",
+                "Benovic J.L."
+              ],
+              "publicationDate": "2000",
+              "journal": "J. Biol. Chem.",
+              "firstPage": "25876",
+              "lastPage": "25876",
+              "volume": "275"
+            },
+            "referencePositions": [
+              "ERRATUM OF PUBMED:10521508"
+            ]
+          },
+          {
+            "referenceNumber": 9,
+            "citation": {
+              "id": "12850288",
+              "citationType": "journal article",
+              "authors": [
+                "Krishnamurthy H.",
+                "Galet C.",
+                "Ascoli M."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "12850288"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1016/s0303-7207(03)00088-1"
+                }
+              ],
+              "title": "The association of arrestin-3 with the follitropin receptor depends on receptor activation and phosphorylation.",
+              "publicationDate": "2003",
+              "journal": "Mol. Cell. Endocrinol.",
+              "firstPage": "127",
+              "lastPage": "140",
+              "volume": "204"
+            },
+            "referencePositions": [
+              "INTERACTION WITH FSHR",
+              "SUBCELLULAR LOCATION"
+            ]
+          },
+          {
+            "referenceNumber": 10,
+            "citation": {
+              "id": "16439357",
+              "citationType": "journal article",
+              "authors": [
+                "Milano S.K.",
+                "Kim Y.-M.",
+                "Stefano F.P.",
+                "Benovic J.L.",
+                "Brenner C."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "16439357"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1074/jbc.m512703200"
+                }
+              ],
+              "title": "Nonvisual arrestin oligomerization and cellular localization are regulated by inositol hexakisphosphate binding.",
+              "publicationDate": "2006",
+              "journal": "J. Biol. Chem.",
+              "firstPage": "9812",
+              "lastPage": "9823",
+              "volume": "281"
+            },
+            "referencePositions": [
+              "SUBUNIT"
+            ]
+          },
+          {
+            "referenceNumber": 11,
+            "citation": {
+              "id": "18703513",
+              "citationType": "journal article",
+              "authors": [
+                "Hoffmann C.",
+                "Ziegler N.",
+                "Reiner S.",
+                "Krasel C.",
+                "Lohse M.J."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "18703513"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1074/jbc.m801472200"
+                }
+              ],
+              "title": "Agonist-selective, receptor-specific interaction of human P2Y receptors with beta-arrestin-1 and -2.",
+              "publicationDate": "2008",
+              "journal": "J. Biol. Chem.",
+              "firstPage": "30933",
+              "lastPage": "30941",
+              "volume": "283"
+            },
+            "referencePositions": [
+              "FUNCTION IN INTERNALIZATION OF P2Y PURINOCEPTORS"
+            ]
+          },
+          {
+            "referenceNumber": 12,
+            "citation": {
+              "id": "18802075",
+              "citationType": "journal article",
+              "authors": [
+                "Byers M.A.",
+                "Calloway P.A.",
+                "Shannon L.",
+                "Cunningham H.D.",
+                "Smith S.",
+                "Li F.",
+                "Fassold B.C.",
+                "Vines C.M."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "18802075"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.4049/jimmunol.181.7.4723"
+                }
+              ],
+              "title": "Arrestin 3 mediates endocytosis of CCR7 following ligation of CCL19 but not CCL21.",
+              "publicationDate": "2008",
+              "journal": "J. Immunol.",
+              "firstPage": "4723",
+              "lastPage": "4732",
+              "volume": "181"
+            },
+            "referencePositions": [
+              "FUNCTION IN INTERNALIZATION OF CCR7",
+              "SUBCELLULAR LOCATION"
+            ]
+          },
+          {
+            "referenceNumber": 13,
+            "citation": {
+              "id": "18435604",
+              "citationType": "journal article",
+              "authors": [
+                "Xu T.-R.",
+                "Baillie G.S.",
+                "Bhari N.",
+                "Houslay T.M.",
+                "Pitt A.M.",
+                "Adams D.R.",
+                "Kolch W.",
+                "Houslay M.D.",
+                "Milligan G."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "18435604"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1042/bj20080685"
+                }
+              ],
+              "title": "Mutations of beta-arrestin 2 that limit self-association also interfere with interactions with the beta2-adrenoceptor and the ERK1/2 MAPKs: implications for beta2-adrenoceptor signalling via the ERK1/2 MAPKs.",
+              "publicationDate": "2008",
+              "journal": "Biochem. J.",
+              "firstPage": "51",
+              "lastPage": "60",
+              "volume": "413"
+            },
+            "referencePositions": [
+              "SELF-ASSOCIATION",
+              "INTERACTION WITH ADRB2; MAPK10; MAPK1 AND MAPK3",
+              "MUTAGENESIS OF 285-LYS-ARG-286 AND LYS-295"
+            ]
+          },
+          {
+            "referenceNumber": 14,
+            "citation": {
+              "id": "19332542",
+              "citationType": "journal article",
+              "authors": [
+                "Namkung Y.",
+                "Dipace C.",
+                "Javitch J.A.",
+                "Sibley D.R."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "19332542"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1074/jbc.m900388200"
+                }
+              ],
+              "title": "G protein-coupled receptor kinase-mediated phosphorylation regulates post-endocytic trafficking of the D2 dopamine receptor.",
+              "publicationDate": "2009",
+              "journal": "J. Biol. Chem.",
+              "firstPage": "15038",
+              "lastPage": "15051",
+              "volume": "284"
+            },
+            "referencePositions": [
+              "FUNCTION IN INTERNALIZATION OF DRD2",
+              "INTERACTION WITH DRD2"
+            ]
+          },
+          {
+            "referenceNumber": 15,
+            "citation": {
+              "id": "37209686",
+              "citationType": "journal article",
+              "authors": [
+                "Maharana J.",
+                "Sarma P.",
+                "Yadav M.K.",
+                "Saha S.",
+                "Singh V.",
+                "Saha S.",
+                "Chami M.",
+                "Banerjee R.",
+                "Shukla A.K."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "37209686"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1016/j.molcel.2023.04.025"
+                }
+              ],
+              "title": "Structural snapshots uncover a key phosphorylation motif in GPCRs driving beta-arrestin activation.",
+              "publicationDate": "2023",
+              "journal": "Mol. Cell",
+              "firstPage": "2091",
+              "lastPage": "2107",
+              "volume": "83"
+            },
+            "referencePositions": [
+              "STRUCTURE BY ELECTRON MICROSCOPY IN COMPLEX WITH C5AR1 AND AVPR2",
+              "FUNCTION"
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007744",
+                "source": "PDB",
+                "id": "8GOC"
+              },
+              {
+                "evidenceCode": "ECO:0007744",
+                "source": "PDB",
+                "id": "8GOO"
+              },
+              {
+                "evidenceCode": "ECO:0007744",
+                "source": "PDB",
+                "id": "8I0Z"
+              },
+              {
+                "evidenceCode": "ECO:0007744",
+                "source": "PDB",
+                "id": "8I10"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 16,
+            "citation": {
+              "id": "38175886",
+              "citationType": "journal article",
+              "authors": [
+                "Maharana J.",
+                "Sano F.K.",
+                "Sarma P.",
+                "Yadav M.K.",
+                "Duan L.",
+                "Stepniewski T.M.",
+                "Chaturvedi M.",
+                "Ranjan A.",
+                "Singh V.",
+                "Saha S.",
+                "Mahajan G.",
+                "Chami M.",
+                "Shihoya W.",
+                "Selent J.",
+                "Chung K.Y.",
+                "Banerjee R.",
+                "Nureki O.",
+                "Shukla A.K."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "38175886"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1126/science.adj3347"
+                }
+              ],
+              "title": "Molecular insights into atypical modes of beta-arrestin interaction with seven transmembrane receptors.",
+              "publicationDate": "2024",
+              "journal": "Science",
+              "firstPage": "101",
+              "lastPage": "108",
+              "volume": "383"
+            },
+            "referencePositions": [
+              "STRUCTURE BY ELECTRON MICROSCOPY IN COMPLEX WITH CHRM2",
+              "FUNCTION"
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007744",
+                "source": "PDB",
+                "id": "8J8R"
+              }
+            ]
+          }
+        ],
+        "uniProtKBCrossReferences": [
+          {
+            "database": "EMBL",
+            "id": "L14641",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "-"
+              },
+              {
+                "key": "Status",
+                "value": "NOT_ANNOTATED_CDS"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "AF051456",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "AAC28615.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "Genomic_DNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "AF051456",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "AAC28616.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "Genomic_DNA"
+              }
+            ]
+          },
+          {
+            "database": "PIR",
+            "id": "A47140",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "A47140"
+              }
+            ]
+          },
+          {
+            "database": "PDB",
+            "id": "3P2D",
+            "properties": [
+              {
+                "key": "Method",
+                "value": "X-ray"
+              },
+              {
+                "key": "Resolution",
+                "value": "3.00 A"
+              },
+              {
+                "key": "Chains",
+                "value": "A/B=1-404"
+              }
+            ]
+          },
+          {
+            "database": "PDB",
+            "id": "5TV1",
+            "properties": [
+              {
+                "key": "Method",
+                "value": "X-ray"
+              },
+              {
+                "key": "Resolution",
+                "value": "2.40 A"
+              },
+              {
+                "key": "Chains",
+                "value": "A=8-404"
+              }
+            ]
+          },
+          {
+            "database": "PDB",
+            "id": "8GO9",
+            "properties": [
+              {
+                "key": "Method",
+                "value": "EM"
+              },
+              {
+                "key": "Resolution",
+                "value": "3.35 A"
+              },
+              {
+                "key": "Chains",
+                "value": "A/F=1-420"
+              }
+            ]
+          },
+          {
+            "database": "PDB",
+            "id": "8GOC",
+            "properties": [
+              {
+                "key": "Method",
+                "value": "EM"
+              },
+              {
+                "key": "Resolution",
+                "value": "4.18 A"
+              },
+              {
+                "key": "Chains",
+                "value": "A/B/C=1-420"
+              }
+            ]
+          },
+          {
+            "database": "PDB",
+            "id": "8GOO",
+            "properties": [
+              {
+                "key": "Method",
+                "value": "EM"
+              },
+              {
+                "key": "Resolution",
+                "value": "4.40 A"
+              },
+              {
+                "key": "Chains",
+                "value": "A/B/C=1-420"
+              }
+            ]
+          },
+          {
+            "database": "PDB",
+            "id": "8I0Z",
+            "properties": [
+              {
+                "key": "Method",
+                "value": "EM"
+              },
+              {
+                "key": "Resolution",
+                "value": "4.33 A"
+              },
+              {
+                "key": "Chains",
+                "value": "A/B/C=1-420"
+              }
+            ]
+          },
+          {
+            "database": "PDB",
+            "id": "8I10",
+            "properties": [
+              {
+                "key": "Method",
+                "value": "EM"
+              },
+              {
+                "key": "Resolution",
+                "value": "3.96 A"
+              },
+              {
+                "key": "Chains",
+                "value": "A/B/C=1-420"
+              }
+            ]
+          },
+          {
+            "database": "PDB",
+            "id": "8J8R",
+            "properties": [
+              {
+                "key": "Method",
+                "value": "EM"
+              },
+              {
+                "key": "Resolution",
+                "value": "2.90 A"
+              },
+              {
+                "key": "Chains",
+                "value": "A/B/C=1-420"
+              }
+            ]
+          },
+          {
+            "database": "PDB",
+            "id": "8J8V",
+            "properties": [
+              {
+                "key": "Method",
+                "value": "EM"
+              },
+              {
+                "key": "Resolution",
+                "value": "3.22 A"
+              },
+              {
+                "key": "Chains",
+                "value": "A/F=1-420"
+              }
+            ]
+          },
+          {
+            "database": "PDB",
+            "id": "8TIL",
+            "properties": [
+              {
+                "key": "Method",
+                "value": "EM"
+              },
+              {
+                "key": "Resolution",
+                "value": "3.80 A"
+              },
+              {
+                "key": "Chains",
+                "value": "A=1-403"
+              }
+            ]
+          },
+          {
+            "database": "PDB",
+            "id": "8TIN",
+            "properties": [
+              {
+                "key": "Method",
+                "value": "EM"
+              },
+              {
+                "key": "Resolution",
+                "value": "4.00 A"
+              },
+              {
+                "key": "Chains",
+                "value": "A=1-403"
+              }
+            ]
+          },
+          {
+            "database": "PDB",
+            "id": "8VJ9",
+            "properties": [
+              {
+                "key": "Method",
+                "value": "EM"
+              },
+              {
+                "key": "Resolution",
+                "value": "3.30 A"
+              },
+              {
+                "key": "Chains",
+                "value": "A=1-392"
+              }
+            ]
+          },
+          {
+            "database": "PDB",
+            "id": "9KY2",
+            "properties": [
+              {
+                "key": "Method",
+                "value": "EM"
+              },
+              {
+                "key": "Resolution",
+                "value": "2.78 A"
+              },
+              {
+                "key": "Chains",
+                "value": "A/F=1-420"
+              }
+            ]
+          },
+          {
+            "database": "AlphaFoldDB",
+            "id": "P32120",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "EMDB",
+            "id": "EMD-34174",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "EMDB",
+            "id": "EMD-34175",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "EMDB",
+            "id": "EMD-34178",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "EMDB",
+            "id": "EMD-35114",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "EMDB",
+            "id": "EMD-35115",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "EMDB",
+            "id": "EMD-36078",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "EMDB",
+            "id": "EMD-36081",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "EMDB",
+            "id": "EMD-41295",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "EMDB",
+            "id": "EMD-41296",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "EMDB",
+            "id": "EMD-43277",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "EMDB",
+            "id": "EMD-62636",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "MDRepo",
+            "id": "P32120",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "SMR",
+            "id": "P32120",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "CORUM",
+            "id": "P32120",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "ELM",
+            "id": "P32120",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "FunCoup",
+            "id": "P32120",
+            "properties": [
+              {
+                "key": "Number of interactors",
+                "value": "1252"
+              }
+            ]
+          },
+          {
+            "database": "STRING",
+            "id": "9913.ENSBTAP00000046840",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "BindingDB",
+            "id": "P32120",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "iPTMnet",
+            "id": "P32120",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PaxDb",
+            "id": "9913-ENSBTAP00000046840",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PeptideAtlas",
+            "id": "P32120",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "eggNOG",
+            "id": "KOG3865",
+            "properties": [
+              {
+                "key": "ToxonomicScope",
+                "value": "Eukaryota"
+              }
+            ]
+          },
+          {
+            "database": "InParanoid",
+            "id": "P32120",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OMA",
+            "id": "AFCAKIQ",
+            "properties": [
+              {
+                "key": "Fingerprint",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "EvolutionaryTrace",
+            "id": "P32120",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Proteomes",
+            "id": "UP000009136",
+            "properties": [
+              {
+                "key": "Component",
+                "value": "Unplaced"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005905",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:clathrin-coated pit"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:UniProtKB-SubCell"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005737",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:cytoplasm"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0030139",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:endocytic vesicle"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005634",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:nucleus"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:UniProtKB-SubCell"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005886",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:plasma membrane"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:UniProtKB-SubCell"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0031701",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:angiotensin receptor binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0031748",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:D1 dopamine receptor binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0001664",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:G protein-coupled receptor binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "37209686"
+              },
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "38175886"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000822",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:inositol hexakisphosphate binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:AgBase"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "10022830"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0035091",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:phosphatidylinositol binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:AgBase"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "10022830"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005547",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:phosphatidylinositol-3,4,5-trisphosphate binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:AgBase"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "10022830"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0002029",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:desensitization of G protein-coupled receptor signaling pathway"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "37209686"
+              },
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "38175886"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0002031",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:G protein-coupled receptor internalization"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0050804",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:modulation of chemical synaptic transmission"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0070374",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of ERK1 and ERK2 cascade"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0002092",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of receptor internalization"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0045880",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of smoothened signaling pathway"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0097499",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:protein localization to non-motile cilium"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0031623",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:receptor internalization"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:AgBase"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "10022830"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0019233",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:sensory perception of pain"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0007165",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:signal transduction"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:InterPro"
+              }
+            ]
+          },
+          {
+            "database": "DisProt",
+            "id": "DP02263",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "DisProt",
+            "id": "DP04163",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ],
+            "isoformId": "P32120-2"
+          },
+          {
+            "database": "FunFam",
+            "id": "2.60.40.640:FF:000003",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "beta-arrestin-1 isoform X1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "2.60.40.840:FF:000001",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "beta-arrestin-1 isoform X1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "2.60.40.640",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "-"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "2.60.40.840",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "-"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR000698",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Arrestin"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR011022",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Arrestin-like_C"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR014752",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Arrestin-like_C_sf"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR011021",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Arrestin-like_N"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR017864",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Arrestin_CS"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR014753",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Arrestin_N"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR014756",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Ig_E-set"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR11792",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "ARRESTIN"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR11792:SF20",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "BETA-ARRESTIN-2"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF02752",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Arrestin_C"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF00339",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Arrestin_N"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PRINTS",
+            "id": "PR00309",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "ARRESTIN"
+              }
+            ]
+          },
+          {
+            "database": "SMART",
+            "id": "SM01017",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Arrestin_C"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF81296",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "E set domains"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "2"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS00295",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "ARRESTINS"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          }
+        ],
+        "sequence": {
+          "value": "MGEKPGTRVFKKSSPNCKLTVYLGKRDFVDHLDKVDPVDGVVLVDPDYLKDRKVFVTLTCAFRYGREDLDVLGLSFRKDLFIANYQAFPPTPNPPRPPTRLQERLLRKLGQHAHPFFFTIPQNLPCSVTLQPGPEDTGKACGVDFEIRAFCAKSLEEKSHKRNSVRLVIRKVQFAPEKPGPQPSAETTRHFLMSDRSLHLEASLDKELYYHGEPLNVNVHVTNNSTKTVKKIKVSVRQYADICLFSTAQYKCPVAQVEQDDQVSPSSTFCKVYTITPLLSNNREKRGLALDGKLKHEDTNLASSTIVKEGANKEVLGILVSYRVKVKLVVSRGGDVSVELPFVLMHPKPHDHIALPRPQSAATHPPTLLPSAVPETDAPVDTNLIEFETNYATDDDIVFEDFARLRLKGLKDEDYDDQFC",
+          "length": 420,
+          "molWeight": 47224,
+          "crc64": "590ECF2D2D29F4D1",
+          "md5": "22639419EE77923DCAC396C96E37A203"
+        },
+        "extraAttributes": {
+          "countByCommentType": {
+            "FUNCTION": 1,
+            "SUBUNIT": 1,
+            "SUBCELLULAR LOCATION": 1,
+            "ALTERNATIVE PRODUCTS": 2,
+            "TISSUE SPECIFICITY": 1,
+            "DOMAIN": 1,
+            "PTM": 3,
+            "SIMILARITY": 1
+          },
+          "countByFeatureType": {
+            "Chain": 1,
+            "Region": 2,
+            "Motif": 1,
+            "Modified residue": 5,
+            "Alternative sequence": 1,
+            "Mutagenesis": 9,
+            "Sequence conflict": 1,
+            "Beta strand": 25,
+            "Helix": 8,
+            "Turn": 2
+          },
+          "uniParcId": "UPI000012607B"
+        }
+      }
+    ]
+  }
+}

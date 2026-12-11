@@ -1,0 +1,1047 @@
+{
+  "retrieved_utc": "2026-12-09T13:18:31.640324+00:00",
+  "url": "https://rest.uniprot.org/uniprotkb/search",
+  "params": {
+    "query": "(gene_exact:PEA15) AND (organism_id:10116) AND (reviewed:true)",
+    "format": "json",
+    "size": 100
+  },
+  "response": {
+    "results": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q5U318",
+        "secondaryAccessions": [
+          "Q78ZC9"
+        ],
+        "uniProtkbId": "PEA15_RAT",
+        "entryAudit": {
+          "firstPublicDate": "2006-10-17",
+          "lastAnnotationUpdateDate": "2026-11-04",
+          "lastSequenceUpdateDate": "2004-12-07",
+          "entryVersion": 125,
+          "sequenceVersion": 1
+        },
+        "annotationScore": 2.0,
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "proteinExistence": "1: Evidence at protein level",
+        "proteinDescription": {
+          "recommendedName": {
+            "fullName": {
+              "value": "Astrocytic phosphoprotein PEA-15"
+            }
+          },
+          "alternativeNames": [
+            {
+              "fullName": {
+                "value": "15 kDa phosphoprotein enriched in astrocytes"
+              }
+            }
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Pea15"
+            }
+          }
+        ],
+        "comments": [
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250"
+                  }
+                ],
+                "value": "Blocks Ras-mediated inhibition of integrin activation and modulates the ERK MAP kinase cascade. Inhibits RPS6KA3 activities by retaining it in the cytoplasm. Inhibits both TNFRSF6- and TNFRSF1A-mediated CASP8 activity and apoptosis. Regulates glucose transport by controlling both the content of SLC2A1 glucose transporters on the plasma membrane and the insulin-dependent trafficking of SLC2A4 from the cell interior to the surface (By similarity)"
+              }
+            ],
+            "commentType": "FUNCTION"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250"
+                  }
+                ],
+                "value": "Binds RPS6KA3, MAPK3 and MAPK1. Interacts with CASP8 and FADD. Transient interaction with PLD1 and PLD2 (By similarity)"
+              }
+            ],
+            "commentType": "SUBUNIT"
+          },
+          {
+            "commentType": "SUBCELLULAR LOCATION",
+            "note": {
+              "texts": [
+                {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250"
+                    }
+                  ],
+                  "value": "Associated with microtubules"
+                }
+              ]
+            },
+            "subcellularLocations": [
+              {
+                "location": {
+                  "value": "Cytoplasm",
+                  "id": "SL-0086"
+                }
+              }
+            ]
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250"
+                  }
+                ],
+                "value": "Phosphorylated by protein kinase C and calcium-calmodulin-dependent protein kinase. These phosphorylation events are modulated by neurotransmitters or hormones (By similarity)"
+              }
+            ],
+            "commentType": "PTM"
+          }
+        ],
+        "features": [
+          {
+            "type": "Chain",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 130,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Astrocytic phosphoprotein PEA-15",
+            "featureId": "PRO_0000252682"
+          },
+          {
+            "type": "Domain",
+            "location": {
+              "start": {
+                "value": 3,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 81,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "DED",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00065"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 98,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 107,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Microtubule-binding",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 122,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 129,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Microtubule-binding",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 61,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 61,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007744",
+                "source": "PubMed",
+                "id": "22673903"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 90,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 90,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007744",
+                "source": "PubMed",
+                "id": "22673903"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 104,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 104,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007744",
+                "source": "PubMed",
+                "id": "22673903"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 116,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 116,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007744",
+                "source": "PubMed",
+                "id": "16641100"
+              },
+              {
+                "evidenceCode": "ECO:0007744",
+                "source": "PubMed",
+                "id": "22673903"
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          {
+            "id": "KW-0053",
+            "category": "Biological process",
+            "name": "Apoptosis"
+          },
+          {
+            "id": "KW-0963",
+            "category": "Cellular component",
+            "name": "Cytoplasm"
+          },
+          {
+            "id": "KW-0903",
+            "category": "Technical term",
+            "name": "Direct protein sequencing"
+          },
+          {
+            "id": "KW-0597",
+            "category": "PTM",
+            "name": "Phosphoprotein"
+          },
+          {
+            "id": "KW-1185",
+            "category": "Technical term",
+            "name": "Reference proteome"
+          },
+          {
+            "id": "KW-0762",
+            "category": "Biological process",
+            "name": "Sugar transport"
+          },
+          {
+            "id": "KW-0813",
+            "category": "Biological process",
+            "name": "Transport"
+          }
+        ],
+        "references": [
+          {
+            "referenceNumber": 1,
+            "citation": {
+              "id": "CI-91HIFL5SN5JK0",
+              "citationType": "submission",
+              "authors": [
+                "Chneiweiss H.M.",
+                "Fauquet M."
+              ],
+              "title": "High conservation of PEA-15 mRNAs among mammals.",
+              "publicationDate": "JUL-1999",
+              "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [MRNA]"
+            ]
+          },
+          {
+            "referenceNumber": 2,
+            "citation": {
+              "id": "15489334",
+              "citationType": "journal article",
+              "authoringGroup": [
+                "The MGC Project Team"
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "15489334"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1101/gr.2596504"
+                }
+              ],
+              "title": "The status, quality, and expansion of the NIH full-length cDNA project: the Mammalian Gene Collection (MGC).",
+              "publicationDate": "2004",
+              "journal": "Genome Res.",
+              "firstPage": "2121",
+              "lastPage": "2127",
+              "volume": "14"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA]"
+            ],
+            "referenceComments": [
+              {
+                "value": "Heart",
+                "type": "TISSUE"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 3,
+            "citation": {
+              "id": "CI-1JHOVG6S9ODB6",
+              "citationType": "submission",
+              "authors": [
+                "Lubec G.",
+                "Chen W.-Q."
+              ],
+              "publicationDate": "APR-2007",
+              "submissionDatabase": "UniProtKB"
+            },
+            "referencePositions": [
+              "PROTEIN SEQUENCE OF 55-83",
+              "IDENTIFICATION BY MASS SPECTROMETRY"
+            ],
+            "referenceComments": [
+              {
+                "value": "Sprague-Dawley",
+                "type": "STRAIN"
+              },
+              {
+                "value": "Hippocampus",
+                "type": "TISSUE"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 4,
+            "citation": {
+              "id": "16641100",
+              "citationType": "journal article",
+              "authors": [
+                "Hoffert J.D.",
+                "Pisitkun T.",
+                "Wang G.",
+                "Shen R.-F.",
+                "Knepper M.A."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "16641100"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1073/pnas.0600895103"
+                }
+              ],
+              "title": "Quantitative phosphoproteomics of vasopressin-sensitive renal cells: regulation of aquaporin-2 phosphorylation at two sites.",
+              "publicationDate": "2006",
+              "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+              "firstPage": "7159",
+              "lastPage": "7164",
+              "volume": "103"
+            },
+            "referencePositions": [
+              "PHOSPHORYLATION [LARGE SCALE ANALYSIS] AT SER-116",
+              "IDENTIFICATION BY MASS SPECTROMETRY [LARGE SCALE ANALYSIS]"
+            ]
+          },
+          {
+            "referenceNumber": 5,
+            "citation": {
+              "id": "22673903",
+              "citationType": "journal article",
+              "authors": [
+                "Lundby A.",
+                "Secher A.",
+                "Lage K.",
+                "Nordsborg N.B.",
+                "Dmytriyev A.",
+                "Lundby C.",
+                "Olsen J.V."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "22673903"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1038/ncomms1871"
+                }
+              ],
+              "title": "Quantitative maps of protein phosphorylation sites across 14 different rat organs and tissues.",
+              "publicationDate": "2012",
+              "journal": "Nat. Commun.",
+              "firstPage": "876",
+              "lastPage": "876",
+              "volume": "3"
+            },
+            "referencePositions": [
+              "PHOSPHORYLATION [LARGE SCALE ANALYSIS] AT SER-61; SER-90; SER-104 AND SER-116",
+              "IDENTIFICATION BY MASS SPECTROMETRY [LARGE SCALE ANALYSIS]"
+            ]
+          }
+        ],
+        "uniProtKBCrossReferences": [
+          {
+            "database": "EMBL",
+            "id": "AJ243949",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "CAB51573.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "BC085766",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "AAH85766.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "RefSeq",
+            "id": "NP_001013249.1",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "NM_001013231.1"
+              }
+            ]
+          },
+          {
+            "database": "AlphaFoldDB",
+            "id": "Q5U318",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "BMRB",
+            "id": "Q5U318",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "SMR",
+            "id": "Q5U318",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "DIP",
+            "id": "DIP-57338N",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "FunCoup",
+            "id": "Q5U318",
+            "properties": [
+              {
+                "key": "Number of interactors",
+                "value": "1131"
+              }
+            ]
+          },
+          {
+            "database": "IntAct",
+            "id": "Q5U318",
+            "properties": [
+              {
+                "key": "Interactions",
+                "value": "2"
+              }
+            ]
+          },
+          {
+            "database": "STRING",
+            "id": "10116.ENSRNOP00000064962",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "iPTMnet",
+            "id": "Q5U318",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PhosphoSitePlus",
+            "id": "Q5U318",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "jPOST",
+            "id": "Q5U318",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PaxDb",
+            "id": "10116-ENSRNOP00000064962",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "GeneID",
+            "id": "364052",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "KEGG",
+            "id": "rno:364052",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "AGR",
+            "id": "RGD:1306055",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "CTD",
+            "id": "8682",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "RGD",
+            "id": "1306055",
+            "properties": [
+              {
+                "key": "GeneName",
+                "value": "Pea15"
+              }
+            ]
+          },
+          {
+            "database": "eggNOG",
+            "id": "KOG3573",
+            "properties": [
+              {
+                "key": "ToxonomicScope",
+                "value": "Eukaryota"
+              }
+            ]
+          },
+          {
+            "database": "HOGENOM",
+            "id": "CLU_159419_0_0_1",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "InParanoid",
+            "id": "Q5U318",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OrthoDB",
+            "id": "17079at9989",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PhylomeDB",
+            "id": "Q5U318",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-RNO-112409",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "RAF-independent MAPK1/3 activation"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-RNO-5673001",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "RAF/MAP kinase cascade"
+              }
+            ]
+          },
+          {
+            "database": "PRO",
+            "id": "PR:Q5U318",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Proteomes",
+            "id": "UP000002494",
+            "properties": [
+              {
+                "key": "Component",
+                "value": "Chromosome 13"
+              }
+            ]
+          },
+          {
+            "database": "Bgee",
+            "id": "ENSRNOG00000046996",
+            "properties": [
+              {
+                "key": "ExpressionPatterns",
+                "value": "Expressed in cerebellum and 20 other cell types or tissues"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005829",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:cytosol"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000165",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:MAPK cascade"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:InterPro"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0046325",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:negative regulation of D-glucose import across plasma membrane"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:1902042",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:negative regulation of extrinsic apoptotic signaling pathway via death domain receptors"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:1902043",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of extrinsic apoptotic signaling pathway via death domain receptors"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISO:RGD"
+              }
+            ]
+          },
+          {
+            "database": "CDD",
+            "id": "cd08338",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "DED_PEA15"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "1.10.533.10:FF:000026",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "astrocytic phosphoprotein PEA-15 isoform X1"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "1.10.533.10",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Death Domain, Fas"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR011029",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "DEATH-like_dom_sf"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR001875",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "DED_dom"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR029546",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "PEA15_DED"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR48169:SF1",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "ASTROCYTIC PHOSPHOPROTEIN PEA-15"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR48169",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "DED DOMAIN-CONTAINING PROTEIN"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF01335",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "DED"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SMART",
+            "id": "SM00031",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "DED"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF47986",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "DEATH domain"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS50168",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "DED"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          }
+        ],
+        "sequence": {
+          "value": "MAEYGTLLQDLTNNITLEDLEQLKSACKEDIPSEKSEEITTGSAWFSFLESHNKLDKDNLSYIEHIFEISRRPDLLTMVVDYRTRVLKISEEDELDTKLTRIPSAKKYKDIIRQPSEEEIIKLAPPPKKA",
+          "length": 130,
+          "molWeight": 15040,
+          "crc64": "8D0F93A40B299FB2",
+          "md5": "C48D1F4113C6160B69BEA4F42C9E6B8A"
+        },
+        "extraAttributes": {
+          "countByCommentType": {
+            "FUNCTION": 1,
+            "SUBUNIT": 1,
+            "SUBCELLULAR LOCATION": 1,
+            "PTM": 1
+          },
+          "countByFeatureType": {
+            "Chain": 1,
+            "Domain": 1,
+            "Region": 2,
+            "Modified residue": 4
+          },
+          "uniParcId": "UPI000006E972"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1163 @@
+{
+  "retrieved_utc": "2026-12-09T13:27:53.228529+00:00",
+  "url": "https://rest.uniprot.org/uniprotkb/search",
+  "params": {
+    "query": "(gene_exact:MYC) AND (organism_id:8355) AND (reviewed:true)",
+    "format": "json",
+    "size": 100
+  },
+  "response": {
+    "results": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P06171",
+        "secondaryAccessions": [
+          "Q8AVZ1",
+          "Q91794"
+        ],
+        "uniProtkbId": "MYC1_XENLA",
+        "entryAudit": {
+          "firstPublicDate": "1988-01-01",
+          "lastAnnotationUpdateDate": "2026-09-02",
+          "lastSequenceUpdateDate": "1988-01-01",
+          "entryVersion": 144,
+          "sequenceVersion": 1
+        },
+        "annotationScore": 3.0,
+        "organism": {
+          "scientificName": "Xenopus laevis",
+          "commonName": "African clawed frog",
+          "taxonId": 8355,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Amphibia",
+            "Batrachia",
+            "Anura",
+            "Pipoidea",
+            "Pipidae",
+            "Xenopodinae",
+            "Xenopus",
+            "Xenopus"
+          ]
+        },
+        "proteinExistence": "2: Evidence at transcript level",
+        "proteinDescription": {
+          "recommendedName": {
+            "fullName": {
+              "value": "Transcriptional regulator Myc-A"
+            }
+          },
+          "alternativeNames": [
+            {
+              "fullName": {
+                "value": "c-Myc I"
+              }
+            }
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "myc-a"
+            },
+            "synonyms": [
+              {
+                "value": "myc"
+              },
+              {
+                "value": "myc1"
+              }
+            ]
+          }
+        ],
+        "comments": [
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P01106"
+                  }
+                ],
+                "value": "Transcription factor that binds DNA in a non-specific manner, yet also specifically recognizes the core sequence 5'-CAC[GA]TG-3'. Activates the transcription of growth-related genes"
+              }
+            ],
+            "commentType": "FUNCTION"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250"
+                  }
+                ],
+                "value": "Efficient DNA binding requires dimerization with another bHLH protein. Binds DNA as a heterodimer with MAX (By similarity)"
+              }
+            ],
+            "commentType": "SUBUNIT"
+          },
+          {
+            "commentType": "SUBCELLULAR LOCATION",
+            "subcellularLocations": [
+              {
+                "location": {
+                  "value": "Nucleus",
+                  "id": "SL-0191"
+                }
+              }
+            ]
+          },
+          {
+            "texts": [
+              {
+                "value": "C-MYC I is active in oocytes, while C-MYC II is active in both oocytes and post-gastrula embryos"
+              }
+            ],
+            "commentType": "DEVELOPMENTAL STAGE"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P01106"
+                  }
+                ],
+                "value": "The 9aaTAD motif is a transactivation domain present in a large number of yeast and animal transcription factors"
+              }
+            ],
+            "commentType": "DOMAIN"
+          }
+        ],
+        "features": [
+          {
+            "type": "Chain",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 419,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Transcriptional regulator Myc-A",
+            "featureId": "PRO_0000127319"
+          },
+          {
+            "type": "Domain",
+            "location": {
+              "start": {
+                "value": 335,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 387,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "bHLH",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255",
+                "source": "PROSITE-ProRule",
+                "id": "PRU00981"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 141,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 166,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 206,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 274,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 319,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 344,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 387,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 415,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Leucine-zipper"
+          },
+          {
+            "type": "Motif",
+            "location": {
+              "start": {
+                "value": 78,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 86,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "9aaTAD",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P01106"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 226,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 245,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Acidic residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 248,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 261,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Basic and acidic residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 319,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 328,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Polar residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 90,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 90,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 6; AAA49906",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "N",
+              "alternativeSequences": [
+                "R"
+              ]
+            }
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 147,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 147,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 2; CAA32911 and 6; AAA49906",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "P",
+              "alternativeSequences": [
+                "R"
+              ]
+            }
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 228,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 228,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 3; CAA37753",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "E",
+              "alternativeSequences": [
+                "G"
+              ]
+            }
+          }
+        ],
+        "keywords": [
+          {
+            "id": "KW-0010",
+            "category": "Molecular function",
+            "name": "Activator"
+          },
+          {
+            "id": "KW-0238",
+            "category": "Molecular function",
+            "name": "DNA-binding"
+          },
+          {
+            "id": "KW-0539",
+            "category": "Cellular component",
+            "name": "Nucleus"
+          },
+          {
+            "id": "KW-1185",
+            "category": "Technical term",
+            "name": "Reference proteome"
+          },
+          {
+            "id": "KW-0804",
+            "category": "Biological process",
+            "name": "Transcription"
+          },
+          {
+            "id": "KW-0805",
+            "category": "Biological process",
+            "name": "Transcription regulation"
+          }
+        ],
+        "references": [
+          {
+            "referenceNumber": 1,
+            "citation": {
+              "id": "3540613",
+              "citationType": "journal article",
+              "authors": [
+                "King M.W.",
+                "Roberts J.M.",
+                "Eisenman R.N."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "3540613"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1128/mcb.6.12.4499-4508.1986"
+                }
+              ],
+              "title": "Expression of the c-myc proto-oncogene during development of Xenopus laevis.",
+              "publicationDate": "1986",
+              "journal": "Mol. Cell. Biol.",
+              "firstPage": "4499",
+              "lastPage": "4508",
+              "volume": "6"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [MRNA]"
+            ]
+          },
+          {
+            "referenceNumber": 2,
+            "citation": {
+              "id": "2686981",
+              "citationType": "journal article",
+              "authors": [
+                "Vriz S.",
+                "Taylor M.",
+                "Mechali M."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "2686981"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1002/j.1460-2075.1989.tb08593.x"
+                }
+              ],
+              "title": "Differential expression of two Xenopus c-myc proto-oncogenes during development.",
+              "publicationDate": "1989",
+              "journal": "EMBO J.",
+              "firstPage": "4091",
+              "lastPage": "4097",
+              "volume": "8"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [MRNA]"
+            ],
+            "referenceComments": [
+              {
+                "value": "Oocyte",
+                "type": "TISSUE"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 3,
+            "citation": {
+              "id": "1945855",
+              "citationType": "journal article",
+              "authors": [
+                "King M.W."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "1945855"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1093/nar/19.20.5777"
+                }
+              ],
+              "title": "Developmentally regulated alternative splicing in the Xenopus laevis c-Myc gene creates an intron-1 containing c-Myc RNA present only in post-midblastula embryos.",
+              "publicationDate": "1991",
+              "journal": "Nucleic Acids Res.",
+              "firstPage": "5777",
+              "lastPage": "5783",
+              "volume": "19"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [GENOMIC DNA]"
+            ]
+          },
+          {
+            "referenceNumber": 4,
+            "citation": {
+              "id": "CI-9QMPDD7GT7ROS",
+              "citationType": "submission",
+              "authoringGroup": [
+                "NIH - Xenopus Gene Collection (XGC) project"
+              ],
+              "publicationDate": "DEC-2002",
+              "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA]"
+            ],
+            "referenceComments": [
+              {
+                "value": "Embryo",
+                "type": "TISSUE"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 5,
+            "citation": {
+              "id": "2057364",
+              "citationType": "journal article",
+              "authors": [
+                "Principaud E.",
+                "Spohr G."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "2057364"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1093/nar/19.11.3081"
+                }
+              ],
+              "title": "Xenopus laevis c-myc I and II genes: molecular structure and developmental expression.",
+              "publicationDate": "1991",
+              "journal": "Nucleic Acids Res.",
+              "firstPage": "3081",
+              "lastPage": "3088",
+              "volume": "19"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [GENOMIC DNA] OF 1-83"
+            ],
+            "referenceComments": [
+              {
+                "value": "Liver",
+                "type": "TISSUE"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 6,
+            "citation": {
+              "id": "3549280",
+              "citationType": "journal article",
+              "authors": [
+                "Taylor M.V.",
+                "Gusse M.",
+                "Evan G.I.",
+                "Dathan N.",
+                "Mechali M."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "3549280"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1002/j.1460-2075.1986.tb04683.x"
+                }
+              ],
+              "title": "Xenopus myc proto-oncogene during development: expression as a stable maternal mRNA uncoupled from cell division.",
+              "publicationDate": "1986",
+              "journal": "EMBO J.",
+              "firstPage": "3563",
+              "lastPage": "3570",
+              "volume": "5"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [MRNA] OF 90-419"
+            ],
+            "referenceComments": [
+              {
+                "value": "Oocyte",
+                "type": "TISSUE"
+              }
+            ]
+          }
+        ],
+        "uniProtKBCrossReferences": [
+          {
+            "database": "EMBL",
+            "id": "M14455",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "AAA49905.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "X14806",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "CAA32911.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "X53717",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "CAA37753.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "Genomic_DNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "BC041189",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "AAH41189.2"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "X56871",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "CAA40195.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "Genomic_DNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "M26285",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "AAA49906.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "PIR",
+            "id": "A25392",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "TVXLMC"
+              }
+            ]
+          },
+          {
+            "database": "AlphaFoldDB",
+            "id": "P06171",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "SMR",
+            "id": "P06171",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "AGR",
+            "id": "Xenbase:XB-GENE-6053022",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Xenbase",
+            "id": "XB-GENE-6053022",
+            "properties": [
+              {
+                "key": "GeneName",
+                "value": "myc.S"
+              }
+            ]
+          },
+          {
+            "database": "Proteomes",
+            "id": "UP000186698",
+            "properties": [
+              {
+                "key": "Component",
+                "value": "Unplaced"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0071943",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:Myc-Max complex"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005634",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:nucleus"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000981",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:DNA-binding transcription factor activity, RNA polymerase II-specific"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0046983",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:protein dimerization activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:InterPro"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000978",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:RNA polymerase II cis-regulatory region sequence-specific DNA binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0008284",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of cell population proliferation"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0006357",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:regulation of transcription by RNA polymerase II"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "CDD",
+            "id": "cd11458",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "bHLHzip_c-Myc"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "4.10.280.10:FF:000019",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Myc proto-oncogene protein"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "4.10.280.10",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Helix-loop-helix DNA-binding domain"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR011598",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "bHLH_dom"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR036638",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "HLH_DNA-bd_sf"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR003327",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Myc-LZ"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR050433",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Myc_transcription_factors"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR002418",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Tscrpt_reg_Myc"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR012682",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Tscrpt_reg_Myc_N"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR45851",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MYC PROTO-ONCOGENE"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF00010",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "HLH"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF02344",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Myc-LZ"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF01056",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Myc_N"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PIRSF",
+            "id": "PIRSF001705",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Myc_protein"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PRINTS",
+            "id": "PR00044",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "LEUZIPPRMYC"
+              }
+            ]
+          },
+          {
+            "database": "SMART",
+            "id": "SM00353",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "HLH"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF47459",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "HLH, helix-loop-helix DNA-binding domain"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS50888",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "BHLH"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          }
+        ],
+        "sequence": {
+          "value": "MPLNANFPSKNYDYDYDLQPCFFFLEEENFYHQQSRLQPPAPSEDIWKKFELLPTPPLSPSRRSSQSSLFPSTADQLEMVTEFLGGDMVNQSFICEADDEALLKSIVIQDCMWSGFSAAAKLEKVVSEKLASYQASRKESALSSSSPCQSQPPPSPLKSPSCHGSLSLGGTHRSSHGFLQDPSSDCVDPSVVFPYPLNDSISNASSPCQDLILETPPISSNSSSSESEEEPEDEDEDCDEEEEIDVVTVEKRQSASKRVESSSHSQPSRPHYSPLVLKRCHVPIHQHNYAASPSTKVDYVSSKRAKLESNIRVLKQISNNRKCASPRSSDSEENDKRKTHNVLERQRRNELKLSFFALRDQVPEVASNEKAPKVVILKKATEYAISLQEDERRLIRETEQLKYRKEQLKQRLQQLRNFV",
+          "length": 419,
+          "molWeight": 47361,
+          "crc64": "61AC1DCBA35246DB",
+          "md5": "D6E7FFB6B718DEA141C846CBA64E571B"
+        },
+        "extraAttributes": {
+          "countByCommentType": {
+            "FUNCTION": 1,
+            "SUBUNIT": 1,
+            "SUBCELLULAR LOCATION": 1,
+            "DEVELOPMENTAL STAGE": 1,
+            "DOMAIN": 1
+          },
+          "countByFeatureType": {
+            "Chain": 1,
+            "Domain": 1,
+            "Region": 4,
+            "Motif": 1,
+            "Compositional bias": 3,
+            "Sequence conflict": 3
+          },
+          "uniParcId": "UPI000012FAED"
+        }
+      }
+    ]
+  }
+}

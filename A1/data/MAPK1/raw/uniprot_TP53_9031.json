@@ -1,0 +1,1339 @@
+{
+  "retrieved_utc": "2026-12-09T13:18:21.755542+00:00",
+  "url": "https://rest.uniprot.org/uniprotkb/search",
+  "params": {
+    "query": "(gene_exact:TP53) AND (organism_id:9031) AND (reviewed:true)",
+    "format": "json",
+    "size": 100
+  },
+  "response": {
+    "results": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P10360",
+        "uniProtkbId": "P53_CHICK",
+        "entryAudit": {
+          "firstPublicDate": "1989-07-01",
+          "lastAnnotationUpdateDate": "2026-11-04",
+          "lastSequenceUpdateDate": "1989-07-01",
+          "entryVersion": 162,
+          "sequenceVersion": 1
+        },
+        "annotationScore": 5.0,
+        "organism": {
+          "scientificName": "Gallus gallus",
+          "commonName": "Chicken",
+          "taxonId": 9031,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Archelosauria",
+            "Archosauria",
+            "Dinosauria",
+            "Saurischia",
+            "Theropoda",
+            "Coelurosauria",
+            "Aves",
+            "Neognathae",
+            "Galloanserae",
+            "Galliformes",
+            "Phasianidae",
+            "Phasianinae",
+            "Gallus"
+          ]
+        },
+        "proteinExistence": "1: Evidence at protein level",
+        "proteinDescription": {
+          "recommendedName": {
+            "fullName": {
+              "value": "Cellular tumor antigen p53"
+            }
+          },
+          "alternativeNames": [
+            {
+              "fullName": {
+                "value": "Tumor suppressor p53"
+              }
+            }
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "TP53"
+            }
+          }
+        ],
+        "comments": [
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250"
+                  }
+                ],
+                "value": "Multifunctional transcription factor that induces cell cycle arrest, DNA repair or apoptosis upon binding to its target DNA sequence. Acts as a tumor suppressor in many tumor types; induces growth arrest or apoptosis depending on the physiological circumstances and cell type. Negatively regulates cell division by controlling expression of a set of genes required for this process. One of the activated genes is an inhibitor of cyclin-dependent kinases. Apoptosis induction seems to be mediated either by stimulation of BAX and FAS antigen expression, or by repression of Bcl-2 expression (By similarity)"
+              }
+            ],
+            "commentType": "FUNCTION"
+          },
+          {
+            "commentType": "COFACTOR",
+            "cofactors": [
+              {
+                "name": "Zn(2+)",
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250"
+                  }
+                ],
+                "cofactorCrossReference": {
+                  "database": "ChEBI",
+                  "id": "CHEBI:29105"
+                }
+              }
+            ],
+            "note": {
+              "texts": [
+                {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250"
+                    }
+                  ],
+                  "value": "Binds 1 zinc ion per subunit."
+                }
+              ]
+            }
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250"
+                  }
+                ],
+                "value": "Binds DNA as a homotetramer"
+              }
+            ],
+            "commentType": "SUBUNIT"
+          },
+          {
+            "commentType": "INTERACTION",
+            "interactions": [
+              {
+                "interactantOne": {
+                  "uniProtKBAccession": "P10360",
+                  "intActId": "EBI-10766704"
+                },
+                "interactantTwo": {
+                  "uniProtKBAccession": "Q77Q71",
+                  "geneName": "R-LORF7",
+                  "intActId": "EBI-10766689"
+                },
+                "numberOfExperiments": 3,
+                "organismDiffer": true
+              }
+            ]
+          },
+          {
+            "commentType": "SUBCELLULAR LOCATION",
+            "subcellularLocations": [
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250"
+                    }
+                  ],
+                  "value": "Cytoplasm",
+                  "id": "SL-0086"
+                }
+              },
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000250"
+                    }
+                  ],
+                  "value": "Nucleus",
+                  "id": "SL-0191"
+                }
+              }
+            ]
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P04637"
+                  }
+                ],
+                "value": "The N-terminal and C-terminal disordered regions undergo liquid-liquid phase separation (LLPS) following homotetramerization and activation. Post-translational modifications, such as phosphorylation or lactylation affect the ability to undergo LLPS"
+              }
+            ],
+            "commentType": "DOMAIN"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P04637"
+                  }
+                ],
+                "value": "The nuclear export signal acts as a transcriptional repression domain. The TADI and TADII motifs (residues 17 to 25 and 48 to 56) correspond both to 9aaTAD motifs which are transactivation domains present in a large number of yeast and animal transcription factors"
+              }
+            ],
+            "commentType": "DOMAIN"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000305"
+                  }
+                ],
+                "value": "Belongs to the p53 family"
+              }
+            ],
+            "commentType": "SIMILARITY"
+          }
+        ],
+        "features": [
+          {
+            "type": "Chain",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 367,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Cellular tumor antigen p53",
+            "featureId": "PRO_0000185716"
+          },
+          {
+            "type": "DNA binding",
+            "location": {
+              "start": {
+                "value": 87,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 278,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 30,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Transcription activation (acidic)"
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 30,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 84,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 259,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 266,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Interaction with DNA",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 275,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 303,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 308,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 339,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Oligomerization"
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 333,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 367,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 347,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 364,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Basic (repression of DNA-binding)"
+          },
+          {
+            "type": "Motif",
+            "location": {
+              "start": {
+                "value": 286,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 302,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Bipartite nuclear localization signal",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ]
+          },
+          {
+            "type": "Motif",
+            "location": {
+              "start": {
+                "value": 322,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 333,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Nuclear export signal",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 46,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 81,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Pro residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 161,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 161,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:29105"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ],
+            "ligand": {
+              "name": "Zn(2+)",
+              "id": "ChEBI:CHEBI:29105"
+            }
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 164,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 164,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:29105"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ],
+            "ligand": {
+              "name": "Zn(2+)",
+              "id": "ChEBI:CHEBI:29105"
+            }
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 224,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 224,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:29105"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ],
+            "ligand": {
+              "name": "Zn(2+)",
+              "id": "ChEBI:CHEBI:29105"
+            }
+          },
+          {
+            "type": "Binding site",
+            "location": {
+              "start": {
+                "value": 228,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 228,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "featureCrossReferences": [
+              {
+                "database": "ChEBI",
+                "id": "CHEBI:29105"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ],
+            "ligand": {
+              "name": "Zn(2+)",
+              "id": "ChEBI:CHEBI:29105"
+            }
+          },
+          {
+            "type": "Site",
+            "location": {
+              "start": {
+                "value": 105,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 105,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Interaction with DNA",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          {
+            "id": "KW-0010",
+            "category": "Molecular function",
+            "name": "Activator"
+          },
+          {
+            "id": "KW-0053",
+            "category": "Biological process",
+            "name": "Apoptosis"
+          },
+          {
+            "id": "KW-0131",
+            "category": "Biological process",
+            "name": "Cell cycle"
+          },
+          {
+            "id": "KW-0963",
+            "category": "Cellular component",
+            "name": "Cytoplasm"
+          },
+          {
+            "id": "KW-0238",
+            "category": "Molecular function",
+            "name": "DNA-binding"
+          },
+          {
+            "id": "KW-0479",
+            "category": "Ligand",
+            "name": "Metal-binding"
+          },
+          {
+            "id": "KW-0539",
+            "category": "Cellular component",
+            "name": "Nucleus"
+          },
+          {
+            "id": "KW-0597",
+            "category": "PTM",
+            "name": "Phosphoprotein"
+          },
+          {
+            "id": "KW-1185",
+            "category": "Technical term",
+            "name": "Reference proteome"
+          },
+          {
+            "id": "KW-0804",
+            "category": "Biological process",
+            "name": "Transcription"
+          },
+          {
+            "id": "KW-0805",
+            "category": "Biological process",
+            "name": "Transcription regulation"
+          },
+          {
+            "id": "KW-0043",
+            "category": "Disease",
+            "name": "Tumor suppressor"
+          },
+          {
+            "id": "KW-0862",
+            "category": "Ligand",
+            "name": "Zinc"
+          }
+        ],
+        "references": [
+          {
+            "referenceNumber": 1,
+            "citation": {
+              "id": "3060861",
+              "citationType": "journal article",
+              "authors": [
+                "Soussi T."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "3060861"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1093/nar/16.23.11383"
+                }
+              ],
+              "title": "Nucleotide sequence of a cDNA encoding the chicken p53 nuclear oncoprotein.",
+              "publicationDate": "1988",
+              "journal": "Nucleic Acids Res.",
+              "firstPage": "11383",
+              "lastPage": "11383",
+              "volume": "16"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [MRNA]"
+            ],
+            "referenceComments": [
+              {
+                "value": "SPAFAS",
+                "type": "STRAIN"
+              }
+            ]
+          }
+        ],
+        "uniProtKBCrossReferences": [
+          {
+            "database": "EMBL",
+            "id": "X13057",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "CAA31456.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "PIR",
+            "id": "S02193",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "S02193"
+              }
+            ]
+          },
+          {
+            "database": "RefSeq",
+            "id": "NP_990595.1",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "NM_205264.1"
+              }
+            ]
+          },
+          {
+            "database": "AlphaFoldDB",
+            "id": "P10360",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "SMR",
+            "id": "P10360",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "BioGRID",
+            "id": "676460",
+            "properties": [
+              {
+                "key": "Interactions",
+                "value": "2"
+              }
+            ]
+          },
+          {
+            "database": "FunCoup",
+            "id": "P10360",
+            "properties": [
+              {
+                "key": "Number of interactors",
+                "value": "1208"
+              }
+            ]
+          },
+          {
+            "database": "IntAct",
+            "id": "P10360",
+            "properties": [
+              {
+                "key": "Interactions",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "GeneID",
+            "id": "396200",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "KEGG",
+            "id": "gga:396200",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "CTD",
+            "id": "7157",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "VEuPathDB",
+            "id": "HostDB:geneid_396200",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "InParanoid",
+            "id": "P10360",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OMA",
+            "id": "AADQDKY",
+            "properties": [
+              {
+                "key": "Fingerprint",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OrthoDB",
+            "id": "5915660at2759",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PhylomeDB",
+            "id": "P10360",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PRO",
+            "id": "PR:P10360",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Proteomes",
+            "id": "UP000000539",
+            "properties": [
+              {
+                "key": "Component",
+                "value": "Unassembled WGS sequence"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000785",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:chromatin"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005737",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:cytoplasm"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005739",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:mitochondrion"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005634",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:nucleus"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:AgBase"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "21110861"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000981",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:DNA-binding transcription factor activity, RNA polymerase II-specific"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0140693",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:molecular condensate scaffold activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:1990841",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:promoter-specific chromatin binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0000978",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:RNA polymerase II cis-regulatory region sequence-specific DNA binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0006974",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:DNA damage response"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0042771",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:intrinsic apoptotic signaling pathway in response to DNA damage by p53 class mediator"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0043065",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of apoptotic process"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IMP:AgBase"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000315",
+                "source": "PubMed",
+                "id": "21110861"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0045944",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:positive regulation of transcription by RNA polymerase II"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "ISS:UniProtKB"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0051262",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:protein tetramerization"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:InterPro"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0042981",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:regulation of apoptotic process"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "CDD",
+            "id": "cd08367",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "P53"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "FunFam",
+            "id": "2.60.40.720:FF:000003",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Cellular tumor antigen p53"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "2.60.40.720",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "-"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Gene3D",
+            "id": "4.10.170.10",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "p53-like tetramerisation domain"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR008967",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "p53-like_TF_DNA-bd_sf"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR012346",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "p53/RUNT-type_TF_DNA-bd_sf"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR057064",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "P53_central_site"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR011615",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "p53_DNA-bd"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR036674",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "p53_tetramer_sf"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR010991",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "p53_tetrameristn"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR002117",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "p53_tumour_suppressor"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR11447",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "CELLULAR TUMOR ANTIGEN P53"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR11447:SF6",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "CELLULAR TUMOR ANTIGEN P53"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF00870",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "P53"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF07710",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "P53_tetramer"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PRINTS",
+            "id": "PR00386",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "P53SUPPRESSR"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF47719",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "p53 tetramerization domain"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "SUPFAM",
+            "id": "SSF49417",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "p53-like transcription factors"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS00348",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "P53"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          }
+        ],
+        "sequence": {
+          "value": "MAEEMEPLLEPTEVFMDLWSMLPYSMQQLPLPEDHSNWQELSPLEPSDPPPPPPPPPLPLAAAAPPPLNPPTPPRAAPSPVVPSTEDYGGDFDFRVGFVEAGTAKSVTCTYSPVLNKVYCRLAKPCPVQVRVGVAPPPGSSLRAVAVYKKSEHVAEVVRRCPHHERCGGGTDGLAPAQHLIRVEGNPQARYHDDETTKRHSVVVPYEPPEVGSDCTTVLYNFMCNSSCMGGMNRRPILTILTLEGPGGQLLGRRCFEVRVCACPGRDRKIEEENFRKRGGAGGVAKRAMSPPTEAPEPPKKRVLNPDNEIFYLQVRGRRRYEMLKEINEALQLAEGGSAPRPSKGRRVKVEGPQPSCGKKLLQKGSD",
+          "length": 367,
+          "molWeight": 40169,
+          "crc64": "FC37D0FCDF9195B6",
+          "md5": "9CE43CB46F1BD6ED876708406E93F5E4"
+        },
+        "extraAttributes": {
+          "countByCommentType": {
+            "FUNCTION": 1,
+            "COFACTOR": 1,
+            "SUBUNIT": 1,
+            "INTERACTION": 1,
+            "SUBCELLULAR LOCATION": 1,
+            "DOMAIN": 2,
+            "SIMILARITY": 1
+          },
+          "countByFeatureType": {
+            "Chain": 1,
+            "DNA binding": 1,
+            "Region": 7,
+            "Motif": 2,
+            "Compositional bias": 1,
+            "Binding site": 4,
+            "Site": 1
+          },
+          "uniParcId": "UPI000013103A"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2182 @@
+{
+  "retrieved_utc": "2026-12-09T13:25:24.660252+00:00",
+  "url": "https://rest.uniprot.org/uniprotkb/search",
+  "params": {
+    "query": "(gene_exact:MBP) AND (organism_id:9913) AND (reviewed:true)",
+    "format": "json",
+    "size": 100
+  },
+  "response": {
+    "results": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P02687",
+        "secondaryAccessions": [
+          "Q9BGM8",
+          "Q9TS63",
+          "Q9TSA6"
+        ],
+        "uniProtkbId": "MBP_BOVIN",
+        "entryAudit": {
+          "firstPublicDate": "1986-07-21",
+          "lastAnnotationUpdateDate": "2026-11-04",
+          "lastSequenceUpdateDate": "1986-07-21",
+          "entryVersion": 164,
+          "sequenceVersion": 1
+        },
+        "annotationScore": 5.0,
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "proteinExistence": "1: Evidence at protein level",
+        "proteinDescription": {
+          "recommendedName": {
+            "fullName": {
+              "value": "Myelin basic protein"
+            },
+            "shortNames": [
+              {
+                "value": "MBP"
+              }
+            ]
+          },
+          "alternativeNames": [
+            {
+              "fullName": {
+                "value": "20 kDa microtubule-stabilizing protein"
+              }
+            },
+            {
+              "fullName": {
+                "value": "Myelin A1 protein"
+              }
+            }
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "MBP"
+            }
+          }
+        ],
+        "comments": [
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250"
+                  }
+                ],
+                "value": "Is, with PLP, the most abundant protein component of the myelin membrane in the CNS. Has a role in both the formation and stabilization of this compact multilayer arrangement of bilayers. Each splice variant and charge isomer may have a specialized function in the assembly of an optimized, biochemically functional myelin membrane (By similarity)"
+              }
+            ],
+            "commentType": "FUNCTION"
+          },
+          {
+            "texts": [
+              {
+                "value": "Homodimer; self-associates in the presence of lysolipid"
+              }
+            ],
+            "commentType": "SUBUNIT"
+          },
+          {
+            "commentType": "INTERACTION",
+            "interactions": [
+              {
+                "interactantOne": {
+                  "uniProtKBAccession": "P02687",
+                  "intActId": "EBI-908215"
+                },
+                "interactantTwo": {
+                  "uniProtKBAccession": "A2A121",
+                  "geneName": "dclk2a",
+                  "intActId": "EBI-9006039"
+                },
+                "numberOfExperiments": 4,
+                "organismDiffer": true
+              },
+              {
+                "interactantOne": {
+                  "uniProtKBAccession": "P02687",
+                  "intActId": "EBI-908215"
+                },
+                "interactantTwo": {
+                  "uniProtKBAccession": "Q5S007",
+                  "geneName": "LRRK2",
+                  "intActId": "EBI-5323863"
+                },
+                "numberOfExperiments": 3,
+                "organismDiffer": true
+              },
+              {
+                "interactantOne": {
+                  "uniProtKBAccession": "P02687",
+                  "intActId": "EBI-908215"
+                },
+                "interactantTwo": {
+                  "uniProtKBAccession": "P28482",
+                  "geneName": "MAPK1",
+                  "intActId": "EBI-959949"
+                },
+                "numberOfExperiments": 2,
+                "organismDiffer": true
+              }
+            ]
+          },
+          {
+            "commentType": "SUBCELLULAR LOCATION",
+            "note": {
+              "texts": [
+                {
+                  "value": "Cytoplasmic side of myelin"
+                }
+              ]
+            },
+            "subcellularLocations": [
+              {
+                "location": {
+                  "value": "Myelin membrane",
+                  "id": "SL-0176"
+                },
+                "topology": {
+                  "value": "Peripheral membrane protein",
+                  "id": "SL-9903"
+                },
+                "orientation": {
+                  "value": "Cytoplasmic side",
+                  "id": "SL-9910"
+                }
+              }
+            ]
+          },
+          {
+            "texts": [
+              {
+                "value": "Found in both the central and the peripheral nervous system"
+              }
+            ],
+            "commentType": "TISSUE SPECIFICITY"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "1700979"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "22420465"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "23828821"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "4994464"
+                  }
+                ],
+                "value": "At least 6 charge isomers; C1 (the most cationic and least modified form), C2, C3, C4, C5 and C6 (the least cationic form); are produced as a result of optional post-translational modifications, such as phosphorylation of serine or threonine residues, deamidation of glutamine or asparagine residues, citrullination and methylation of arginine residues"
+              }
+            ],
+            "commentType": "PTM"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250"
+                  }
+                ],
+                "value": "Phosphorylated by TAOK2, VRK2, MAPK11, MAPK12, MAPK14 and MINK1"
+              }
+            ],
+            "commentType": "PTM"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P02686"
+                  }
+                ],
+                "value": "Proteolytically cleaved in B cell lysosomes by cathepsin CTSG which degrades the major immunogenic MBP epitope and prevents the activation of MBP-specific autoreactive T cells"
+              }
+            ],
+            "commentType": "PTM"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000305"
+                  }
+                ],
+                "value": "Belongs to the myelin basic protein family"
+              }
+            ],
+            "commentType": "SIMILARITY"
+          }
+        ],
+        "features": [
+          {
+            "type": "Chain",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 169,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Myelin basic protein",
+            "featureId": "PRO_0000158987"
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 114,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 43,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 87,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Induces experimental autoimmune encephalomyelitis (EAE) 1"
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 114,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 122,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Induces experimental autoimmune encephalomyelitis (EAE) 2"
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 133,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 169,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Site",
+            "location": {
+              "start": {
+                "value": 89,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 90,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Cleavage; by CTSG",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P02686"
+              }
+            ]
+          },
+          {
+            "type": "Site",
+            "location": {
+              "start": {
+                "value": 113,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 114,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Cleavage; by CTSG",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P02686"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 1,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "N-acetylalanine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "22420465"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 7,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 7,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; in C5 and C6",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "9485392"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 10,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 10,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04370"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 12,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 12,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphotyrosine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P02688"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 17,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 17,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04370"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 18,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 18,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P02688"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 23,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 23,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Citrulline; in form C8b",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "22420465"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 29,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 29,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Citrulline",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 33,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 33,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04370"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 38,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 38,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04370"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 41,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 41,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Citrulline; alternate",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "23828821"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 41,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 41,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Omega-N-methylarginine; alternate",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04370"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 47,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 47,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Citrulline; in form C8b",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "22420465"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 47,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 47,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Omega-N-methylarginine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04370"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 54,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 54,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; in C4, C5 and C6",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "9485392"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 63,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 63,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Citrulline",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "23828821"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 65,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 65,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04370"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 67,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 67,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphotyrosine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P04370"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 94,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 94,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P02688"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 96,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 96,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Citrulline; in form C2, C3, C8a and C8b",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "22420465"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "23828821"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 97,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 97,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine; by MAPK; in C3, C4, C5 and C6",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "1700979"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "22420465"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "9485392"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 102,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 102,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Deamidated glutamine; in form C5",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "22420465"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 106,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 106,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Citrulline; alternate",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "23828821"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 106,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 106,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Omega-N-methylarginine; alternate",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "22420465"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "23828821"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "4994464"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 106,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 106,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Symmetric dimethylarginine; alternate",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "22420465"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "23828821"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "4994464"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 112,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 112,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Citrulline",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "23828821"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 114,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 114,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250",
+                "source": "UniProtKB",
+                "id": "P25274"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 120,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 120,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Deamidated glutamine; in form C3",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "22420465"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 121,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 121,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "N6-acetyllysine",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "22420465"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 129,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 129,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Citrulline",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "23828821"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 146,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 146,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Deamidated glutamine; in form C2",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "9485392"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 158,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 158,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Citrulline",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000250"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 160,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 160,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; in C4 and C6",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "9485392"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 161,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 161,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Citrulline; in form C3",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "22420465"
+              },
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "23828821"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 164,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 164,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; in form C3, C5 and C6",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "9485392"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 168,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 168,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Citrulline",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "23828821"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 169,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 169,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Citrulline",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "23828821"
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          {
+            "id": "KW-0007",
+            "category": "PTM",
+            "name": "Acetylation"
+          },
+          {
+            "id": "KW-0069",
+            "category": "Disease",
+            "name": "Autoimmune encephalomyelitis"
+          },
+          {
+            "id": "KW-1003",
+            "category": "Cellular component",
+            "name": "Cell membrane"
+          },
+          {
+            "id": "KW-0164",
+            "category": "PTM",
+            "name": "Citrullination"
+          },
+          {
+            "id": "KW-0903",
+            "category": "Technical term",
+            "name": "Direct protein sequencing"
+          },
+          {
+            "id": "KW-0472",
+            "category": "Cellular component",
+            "name": "Membrane"
+          },
+          {
+            "id": "KW-0488",
+            "category": "PTM",
+            "name": "Methylation"
+          },
+          {
+            "id": "KW-0597",
+            "category": "PTM",
+            "name": "Phosphoprotein"
+          },
+          {
+            "id": "KW-1185",
+            "category": "Technical term",
+            "name": "Reference proteome"
+          }
+        ],
+        "references": [
+          {
+            "referenceNumber": 1,
+            "citation": {
+              "id": "5096093",
+              "citationType": "journal article",
+              "authors": [
+                "Eylar E.H.",
+                "Brostoff S.W.",
+                "Hashim G.",
+                "Caccam J.",
+                "Burnett P."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "5096093"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1016/s0021-9258(18)61872-1"
+                }
+              ],
+              "title": "Basic A1 protein of the myelin membrane. The complete amino acid sequence.",
+              "publicationDate": "1971",
+              "journal": "J. Biol. Chem.",
+              "firstPage": "5770",
+              "lastPage": "5784",
+              "volume": "246"
+            },
+            "referencePositions": [
+              "PROTEIN SEQUENCE"
+            ]
+          },
+          {
+            "referenceNumber": 2,
+            "citation": {
+              "id": "4129204",
+              "citationType": "journal article",
+              "authors": [
+                "Brostoff S.W.",
+                "Reuter W.",
+                "Hichens M.",
+                "Eylar E.H."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "4129204"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1016/s0021-9258(19)43066-4"
+                }
+              ],
+              "title": "Specific cleavage of the A1 protein from myelin with cathepsin D.",
+              "publicationDate": "1974",
+              "journal": "J. Biol. Chem.",
+              "firstPage": "559",
+              "lastPage": "567",
+              "volume": "249"
+            },
+            "referencePositions": [
+              "SEQUENCE REVISION"
+            ]
+          },
+          {
+            "referenceNumber": 3,
+            "citation": {
+              "id": "CI-F7U6IPB4FFEGJ",
+              "citationType": "submission",
+              "authors": [
+                "Pietrowski D.",
+                "Medugorac I.",
+                "Foerster M."
+              ],
+              "title": "A new MBP allele in Bos taurus is characterized by BseNI PCR-RFLP.",
+              "publicationDate": "JAN-2000",
+              "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [MRNA] OF 4-56"
+            ]
+          },
+          {
+            "referenceNumber": 4,
+            "citation": {
+              "id": "CI-79A9IA2B7AH14",
+              "citationType": "journal article",
+              "authors": [
+                "Shapira R.",
+                "McKneally S.S.",
+                "Chou F.C.-H.",
+                "Kibler R.F."
+              ],
+              "title": "Encephalitogenic fragment of myelin basic protein. Amino acid sequence of bovine, rabbit, guinea pig, monkey, and human fragments.",
+              "publicationDate": "1971",
+              "journal": "J. Biol. Chem.",
+              "firstPage": "4630",
+              "lastPage": "4640",
+              "volume": "246"
+            },
+            "referencePositions": [
+              "PROTEIN SEQUENCE OF 43-87"
+            ]
+          },
+          {
+            "referenceNumber": 5,
+            "citation": {
+              "id": "1382581",
+              "citationType": "journal article",
+              "authors": [
+                "Pirollet F.",
+                "Derancourt J.",
+                "Haiech J.",
+                "Job D.",
+                "Margolis R.L."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "1382581"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1021/bi00152a022"
+                }
+              ],
+              "title": "Ca(2+)-calmodulin regulated effectors of microtubule stability in bovine brain.",
+              "publicationDate": "1992",
+              "journal": "Biochemistry",
+              "firstPage": "8849",
+              "lastPage": "8855",
+              "volume": "31"
+            },
+            "referencePositions": [
+              "PROTEIN SEQUENCE OF 38-58 AND 119-141"
+            ],
+            "referenceComments": [
+              {
+                "value": "Brain",
+                "type": "TISSUE"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 6,
+            "citation": {
+              "id": "8530487",
+              "citationType": "journal article",
+              "authors": [
+                "Prasad K.",
+                "Barouch W.",
+                "Martin B.M.",
+                "Greene L.E.",
+                "Eisenberg E."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "8530487"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1074/jbc.270.51.30551"
+                }
+              ],
+              "title": "Purification of a new clathrin assembly protein from bovine brain coated vesicles and its identification as myelin basic protein.",
+              "publicationDate": "1995",
+              "journal": "J. Biol. Chem.",
+              "firstPage": "30551",
+              "lastPage": "30556",
+              "volume": "270"
+            },
+            "referencePositions": [
+              "PROTEIN SEQUENCE OF 30-42; 74-89 AND 114-129"
+            ]
+          },
+          {
+            "referenceNumber": 7,
+            "citation": {
+              "id": "5442707",
+              "citationType": "journal article",
+              "authors": [
+                "Eylar E.H.",
+                "Caccam J.",
+                "Jackson J.J.",
+                "Westall F.C.",
+                "Robinson A.B."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "5442707"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1126/science.168.3936.1220"
+                }
+              ],
+              "title": "Experimental allergic encephalomyelitis: synthesis of disease-inducing site of the basic protein.",
+              "publicationDate": "1970",
+              "journal": "Science",
+              "firstPage": "1220",
+              "lastPage": "1223",
+              "volume": "168"
+            },
+            "referencePositions": [
+              "SYNTHESIS OF ALLERGIC ENCEPHALOMYELITIS INDUCING REGION"
+            ]
+          },
+          {
+            "referenceNumber": 8,
+            "citation": {
+              "id": "4994464",
+              "citationType": "journal article",
+              "authors": [
+                "Brostoff S.W.",
+                "Eylar E.H."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "4994464"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1073/pnas.68.4.765"
+                }
+              ],
+              "title": "Localization of methylated arginine in the A1 protein from myelin.",
+              "publicationDate": "1971",
+              "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+              "firstPage": "765",
+              "lastPage": "769",
+              "volume": "68"
+            },
+            "referencePositions": [
+              "METHYLATION AT ARG-106"
+            ]
+          },
+          {
+            "referenceNumber": 9,
+            "citation": {
+              "id": "57115",
+              "citationType": "journal article",
+              "authors": [
+                "Chou F.C.-H.",
+                "Chou C.-H.J.",
+                "Shapira R.",
+                "Kibler R.F."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "57115"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1016/s0021-9258(17)33540-8"
+                }
+              ],
+              "title": "Basis of microheterogeneity of myelin basic protein.",
+              "publicationDate": "1976",
+              "journal": "J. Biol. Chem.",
+              "firstPage": "2671",
+              "lastPage": "2679",
+              "volume": "251"
+            },
+            "referencePositions": [
+              "IDENTIFICATION BY MASS SPECTROMETRY"
+            ]
+          },
+          {
+            "referenceNumber": 10,
+            "citation": {
+              "id": "1700979",
+              "citationType": "journal article",
+              "authors": [
+                "Erickson A.K.",
+                "Payne D.M.",
+                "Martino P.A.",
+                "Rossomando A.J.",
+                "Shabanowitz J.",
+                "Weber M.J.",
+                "Hunt D.F.",
+                "Sturgill T.W."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "1700979"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1016/s0021-9258(17)45433-0"
+                }
+              ],
+              "title": "Identification by mass spectrometry of threonine 97 in bovine myelin basic protein as a specific phosphorylation site for mitogen-activated protein kinase.",
+              "publicationDate": "1990",
+              "journal": "J. Biol. Chem.",
+              "firstPage": "19728",
+              "lastPage": "19735",
+              "volume": "265"
+            },
+            "referencePositions": [
+              "PROTEIN SEQUENCE OF 97-104",
+              "PHOSPHORYLATION AT THR-97"
+            ]
+          },
+          {
+            "referenceNumber": 11,
+            "citation": {
+              "id": "9485392",
+              "citationType": "journal article",
+              "authors": [
+                "Zand R.",
+                "Li M.X.",
+                "Jin X.",
+                "Lubman D."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "9485392"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1021/bi972347t"
+                }
+              ],
+              "title": "Determination of the sites of posttranslational modifications in the charge isomers of bovine myelin basic protein by capillary electrophoresis-mass spectroscopy.",
+              "publicationDate": "1998",
+              "journal": "Biochemistry",
+              "firstPage": "2441",
+              "lastPage": "2449",
+              "volume": "37"
+            },
+            "referencePositions": [
+              "DEAMIDATION AT GLN-146",
+              "PHOSPHORYLATION AT SER-7; SER-54; THR-97; SER-160 AND SER-164"
+            ]
+          },
+          {
+            "referenceNumber": 12,
+            "citation": {
+              "id": "6155143",
+              "citationType": "journal article",
+              "authors": [
+                "Smith R."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "6155143"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1021/bi00550a015"
+                }
+              ],
+              "title": "Sedimentation analysis of the self-association of bovine myelin basic protein.",
+              "publicationDate": "1980",
+              "journal": "Biochemistry",
+              "firstPage": "1826",
+              "lastPage": "1831",
+              "volume": "19"
+            },
+            "referencePositions": [
+              "DIMERIZATION"
+            ]
+          },
+          {
+            "referenceNumber": 13,
+            "citation": {
+              "id": "22420465",
+              "citationType": "journal article",
+              "authors": [
+                "Zhang C.",
+                "Walker A.K.",
+                "Zand R.",
+                "Moscarello M.A.",
+                "Yan J.M.",
+                "Andrews P.C."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "22420465"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1021/pr201196e"
+                }
+              ],
+              "title": "Myelin basic protein undergoes a broader range of modifications in mammals than in lower vertebrates.",
+              "publicationDate": "2012",
+              "journal": "J. Proteome Res.",
+              "firstPage": "4791",
+              "lastPage": "4802",
+              "volume": "11"
+            },
+            "referencePositions": [
+              "ACETYLATION AT ALA-1 AND LYS-121",
+              "METHYLATION AT ARG-106",
+              "DEAMIDATION AT GLN-102 AND GLN-120",
+              "CITRULLINATION AT ARG-23; ARG-47; ARG-96 AND ARG-161",
+              "PHOSPHORYLATION AT THR-97"
+            ]
+          },
+          {
+            "referenceNumber": 14,
+            "citation": {
+              "id": "23828821",
+              "citationType": "journal article",
+              "authors": [
+                "Jin Z.",
+                "Fu Z.",
+                "Yang J.",
+                "Troncosco J.",
+                "Everett A.D.",
+                "Van Eyk J.E."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "23828821"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1002/pmic.201300064"
+                }
+              ],
+              "title": "Identification and Characterization of citrulline-modified brain proteins by combining HCD and CID fragmentation.",
+              "publicationDate": "2013",
+              "journal": "Proteomics",
+              "firstPage": "2682",
+              "lastPage": "2691",
+              "volume": "13"
+            },
+            "referencePositions": [
+              "CITRULLINATION AT ARG-41; ARG-63; ARG-96; ARG-106; ARG-112; ARG-129; ARG-158; ARG-161; ARG-168 AND ARG-169",
+              "METHYLATION AT ARG-106"
+            ]
+          }
+        ],
+        "uniProtKBCrossReferences": [
+          {
+            "database": "EMBL",
+            "id": "AF226693",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "AAK00645.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "PIR",
+            "id": "A92089",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MBBOB"
+              }
+            ]
+          },
+          {
+            "database": "AlphaFoldDB",
+            "id": "P02687",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "BMRB",
+            "id": "P02687",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "SASBDB",
+            "id": "P02687",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "SMR",
+            "id": "P02687",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "DIP",
+            "id": "DIP-29967N",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "FunCoup",
+            "id": "P02687",
+            "properties": [
+              {
+                "key": "Number of interactors",
+                "value": "2"
+              }
+            ]
+          },
+          {
+            "database": "IntAct",
+            "id": "P02687",
+            "properties": [
+              {
+                "key": "Interactions",
+                "value": "37"
+              }
+            ]
+          },
+          {
+            "database": "STRING",
+            "id": "9913.ENSBTAP00000074415",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "iPTMnet",
+            "id": "P02687",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "CPTAC",
+            "id": "CPTAC-1475",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PaxDb",
+            "id": "9913-ENSBTAP00000074415",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "eggNOG",
+            "id": "ENOG502S4SJ",
+            "properties": [
+              {
+                "key": "ToxonomicScope",
+                "value": "Eukaryota"
+              }
+            ]
+          },
+          {
+            "database": "InParanoid",
+            "id": "P02687",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OrthoDB",
+            "id": "8862162at2759",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PRO",
+            "id": "PR:P02687",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Proteomes",
+            "id": "UP000009136",
+            "properties": [
+              {
+                "key": "Component",
+                "value": "Unplaced"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0043218",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:compact myelin"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0033269",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:internode region of axon"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0043209",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:myelin sheath"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:CAFA"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "10394626"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0043025",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:neuronal cell body"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0032991",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:protein-containing complex"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:CAFA"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "19855925"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005516",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:calmodulin binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IPI:CAFA"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000353",
+                "source": "PubMed",
+                "id": "19855925"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0008289",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:lipid binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:DisProt"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "10394626"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005543",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:phospholipid binding"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:CAFA"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "10394626"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0019911",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:structural constituent of myelin sheath"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:InterPro"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0061024",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:membrane organization"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0042552",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:myelination"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "DisProt",
+            "id": "DP00047",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR000548",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Myelin_BP"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR11429",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MYELIN BASIC PROTEIN"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR11429:SF0",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MYELIN BASIC PROTEIN"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF01669",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Myelin_MBP"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PRINTS",
+            "id": "PR00212",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MYELINMBP"
+              }
+            ]
+          },
+          {
+            "database": "PROSITE",
+            "id": "PS00569",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "MYELIN_MBP"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          }
+        ],
+        "sequence": {
+          "value": "AAQKRPSQRSKYLASASTMDHARHGFLPRHRDTGILDSLGRFFGSDRGAPKRGSGKDGHHAARTTHYGSLPQKAQGHRPQDENPVVHFFKNIVTPRTPPPSQGKGRGLSLSRFSWGAEGQKPGFGYGGRASDYKSAHKGLKGHDAQGTLSKIFKLGGRDSRSGSPMARR",
+          "length": 169,
+          "molWeight": 18323,
+          "crc64": "8E1157B7A1978484",
+          "md5": "B4D7AABF1CFCDD9F9357251B7E0DFD59"
+        },
+        "extraAttributes": {
+          "countByCommentType": {
+            "FUNCTION": 1,
+            "SUBUNIT": 1,
+            "INTERACTION": 3,
+            "SUBCELLULAR LOCATION": 1,
+            "TISSUE SPECIFICITY": 1,
+            "PTM": 3,
+            "SIMILARITY": 1
+          },
+          "countByFeatureType": {
+            "Chain": 1,
+            "Region": 4,
+            "Site": 2,
+            "Modified residue": 37
+          },
+          "uniParcId": "UPI000012ED38"
+        }
+      }
+    ]
+  }
+}

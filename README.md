@@ -31,6 +31,7 @@ Python.
 |---|---|---|
 | [Lab 1](01/) | Protein Retrieval and Analysis | Completed |
 | [Lab 2](02/) | Pairwise Sequence Alignment | Completed |
+| [Lab 3](03/) | Exact Sequence Matching (Naive & Boyer–Moore) | Completed |
 | [Assignment 1](A1/) | Protein Conservation and Network Connectivity | Completed |
 
 Additional laboratory exercises and assignments will be added
@@ -43,6 +44,7 @@ SECB3103-Bioinformatics-II/
 ├── .streamlit/          # Application configuration
 ├── 01/                  # Laboratory 1
 ├── 02/                  # Laboratory 2
+├── 03/                  # Laboratory 3
 ├── A1/                  # Assignment 1
 ├── .gitignore
 ├── app.py               # Main application entry point
@@ -86,6 +88,12 @@ Run the Lab 2 alignment verification:
 
 ```bash
 python 02/test_alignment.py
+```
+
+Run the Lab 3 sequence matching tests:
+
+```bash
+python -m pytest 03/test_matching.py -v
 ```
 
 ## Documentation

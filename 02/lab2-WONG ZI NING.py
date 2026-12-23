@@ -37,8 +37,19 @@ if str(APP_DIR.parent) not in sys.path:
 import streamlit as st                       # noqa: E402
 
 from A1.conservation.page import render_page as render_assignment
+from importlib.util import module_from_spec, spec_from_file_location
 
 import alignment_core as ac                  # noqa: E402
+
+
+def _load_lab3_render():
+    spec = spec_from_file_location("lab3_page", APP_DIR.parent / "03" / "page.py")
+    mod = module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.render_page
+
+
+render_sequence_matching = _load_lab3_render()
 
 STUDENT = "WONG ZI NING"
 LAB1_FILE = APP_DIR.parent / "01" / "lab1-WONG ZI NING.py"
@@ -126,10 +137,10 @@ h1 {font-size:30px!important;} h2 {font-size:25px!important;} h3 {font-size:20px
 [data-testid="stTabs"] [data-baseweb="tab-highlight"] {background:#087e86;}
 [data-testid="stButton"] button,[data-testid="stDownloadButton"] button {border-radius:8px;min-height:40px;transition:all .15s ease;}
 [data-testid="stButton"] button:hover,[data-testid="stDownloadButton"] button:hover {border-color:#087e86;}
-.st-key-module_card_0 button,.st-key-module_card_1 button,.st-key-module_card_2 button {min-height:78px;width:100%;border-radius:12px!important;box-shadow:0 3px 10px #16344812;font-weight:600;}
-.st-key-module_card_0 button[kind="primary"],.st-key-module_card_1 button[kind="primary"],.st-key-module_card_2 button[kind="primary"] {background:linear-gradient(120deg,#064b65,#008e89)!important;color:white!important;border-color:#087e86!important;}
-.st-key-module_card_0 button[kind="secondary"],.st-key-module_card_1 button[kind="secondary"],.st-key-module_card_2 button[kind="secondary"] {background:white!important;color:#163448!important;border:1px solid #cfdde2!important;}
-.st-key-module_card_0 button:hover,.st-key-module_card_1 button:hover,.st-key-module_card_2 button:hover {transform:translateY(-2px);box-shadow:0 5px 14px #087e8626;}
+[class*="st-key-module_card_"] button {height:78px;min-height:78px;width:100%;border-radius:12px!important;box-shadow:0 3px 10px #16344812;font-weight:600;}
+[class*="st-key-module_card_"] button[kind="primary"] {background:linear-gradient(120deg,#064b65,#008e89)!important;color:white!important;border-color:#087e86!important;}
+[class*="st-key-module_card_"] button[kind="secondary"] {background:white!important;color:#163448!important;border:1px solid #cfdde2!important;}
+[class*="st-key-module_card_"] button:hover {transform:translateY(-2px);box-shadow:0 5px 14px #087e8626;}
 .mx-wrap {max-width:100%;} table.mx,.aln {font-size:14px;}
 
 /* Unified native toolbar: title and controls share one row. */
@@ -480,12 +491,14 @@ MODULES = [
     "Protein Retrieval",
     "Pairwise Sequence Alignment",
     "Conservation & Connectivity",
+    "Sequence Matching",
 ]
 
 MODULE_DESCRIPTIONS = [
     "Protein Sequence and Basic Analysis",
     "Global and Local Sequence Alignment",
     "Protein Networks and Conservation",
+    "Genome Retrieval, Naive & Boyer-Moore Matching",
 ]
 
 if "main_navigation" not in st.session_state:
@@ -521,7 +534,7 @@ st.caption(
 
 
 # Module navigation cards
-module_columns = st.columns(3)
+module_columns = st.columns(len(MODULES))
 
 for index, column in enumerate(module_columns):
     module = MODULES[index]
@@ -531,7 +544,12 @@ for index, column in enumerate(module_columns):
             module,
             key=f"module_card_{index}",
             help=MODULE_DESCRIPTIONS[index],
-            icon=[":material/database:", ":material/format_align_left:", ":material/hub:"][index],
+            icon=[
+                ":material/database:",
+                ":material/format_align_left:",
+                ":material/hub:",
+                ":material/search:",
+            ][index],
             use_container_width=True,
             on_click=change_module,
             args=(module,),
@@ -836,6 +854,10 @@ def render_alignment():
 # Lab 2 - Pairwise Sequence Alignment
 if selected_page == "Pairwise Sequence Alignment":
     render_alignment()
+
+# Lab 3 - Sequence Matching
+elif selected_page == "Sequence Matching":
+    render_sequence_matching()
 
 # Assignment 1 - Conservation & Connectivity
 elif selected_page == "Conservation & Connectivity":

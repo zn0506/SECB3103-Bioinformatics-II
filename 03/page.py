@@ -117,7 +117,7 @@ def _render_genome_tab() -> None:
             st.subheader("Genome Source")
             st.caption("Select a sample phage genome or enter any NCBI nuccore accession.")
 
-            options = list(SAMPLE_GENOMES.keys()) + [CUSTOM_ACCESSION]
+            options = [CUSTOM_ACCESSION] + list(SAMPLE_GENOMES.keys())
             choice = st.selectbox("Organism / Source", options, key="lab3_genome_choice")
 
             if choice == CUSTOM_ACCESSION:
@@ -160,7 +160,6 @@ def _render_genome_tab() -> None:
             st.subheader("Genome Summary")
             genome = st.session_state.get("lab3_genome")
             if not genome:
-                st.info("Choose a sample genome or enter an NCBI accession and click Fetch Genome.")
                 return
 
             st.markdown(f"**Accession:** `{genome['accession']}`")
@@ -178,7 +177,7 @@ def _render_genome_tab() -> None:
 def _render_matching_tab() -> None:
     genome = st.session_state.get("lab3_genome")
     if not genome:
-        st.info("Fetch a genome in **Tab 1 · Genome** first.")
+        st.info("Fetch a genome in **Genome** first.")
         return
 
     with st.container(border=True, key="dashboard_lab3_match_input"):
@@ -330,7 +329,7 @@ def _render_matching_tab() -> None:
 def _render_report_tab() -> None:
     state = st.session_state.get("lab3_match_state")
     if not state:
-        st.info("Run sequence matching in **Tab 2 · Matching** first.")
+        st.info("Run sequence matching in **Matching** first.")
         return
 
     runs = state["runs"]
@@ -393,7 +392,7 @@ def render_page() -> None:
     )
 
     tab1, tab2, tab3 = st.tabs(
-        ["Tab 1 · Genome", "Tab 2 · Matching", "Tab 3 · Report"]
+        ["Genome", "Matching", "Report"]
     )
     with tab1:
         _render_genome_tab()
